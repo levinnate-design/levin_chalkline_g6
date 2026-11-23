@@ -73,10 +73,11 @@ local function course_data()
   local unit_id = here:match("^course/units/([^/]+)/")
                or here:match("^course/summatives/([^/]+)/")
                or here:match("^course/teacher/test%-units/([^/]+)/")
-  local data = { root = string.rep("../", select(2, here:gsub("/", ""))), unit = unit_id, teacher = is_teacher(), units = {}, words = {} }
+  local data = { root = string.rep("../", select(2, here:gsub("/", ""))), unit = unit_id, page = here, teacher = is_teacher(), units = {}, words = {} }
   local packets = read("packets.json") or {}
   for _, u in ipairs(read("units.json") or {}) do
-    table.insert(data.units, { id = u.id, number = u.number, title = u.short, packet = packets[u.id] and packets[u.id].pdf or nil })
+    local pk = packets[u.id]
+    table.insert(data.units, { id = u.id, number = u.number, title = u.short, packet = pk and pk.pdf or nil, items = pk and pk.chapters or nil })
   end
   for _, w in ipairs((read("vocab-terms.json") or {}).terms or {}) do
     table.insert(data.words, { term = w.term, zh = w.zh, def = w.definition, example = w.example, image = w.image, url = w.url, units = w.units })

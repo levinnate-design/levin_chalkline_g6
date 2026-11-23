@@ -23,6 +23,14 @@ Newest entries first.
 - **Who it helps:** probably every Chalkline course.
 - **AI assistant:** Claude
 
+## 2026-11-23: Closeable Slide Countdown Timer & Per-Document Packet Overlay Selector
+- **Asked for:** "Check the packet attachment, the ancient egypt (most recent g6 version) does not show up in the overlay. Furthermore, I want the ability to close the built in timer."
+- **Why:** In multi-lesson units, the P-key Packet overlay only showed the combined unit packet starting at Page 1 (Mesopotamia) with no way to jump directly to or select the Ancient Egypt Reading Booklet & Activity Packet; and the built-in `{{< timer N >}}` slide widget had no close/dismiss button.
+- **Changed:**
+  - `_extensions/chalkline/countdown.html` — added a `✕` Close button (`.cd-close-btn`) in the timer header that stops and dismisses the timer (leaving a small `⏱ Show Timer` chip to reopen it if needed, or press `T`).
+  - `_extensions/chalkline/scripts/catalog.py`, `_extensions/chalkline/filter.lua`, `_extensions/chalkline/toolbox/tools/packet.js` — exported each unit's individual printable chapters (`title` + `pdf`) into `packets.json` and `#chalkline-course`, added a document selector dropdown inside the P-key Packet sidebar, and auto-selected the matching lesson packet for the current slide deck (e.g., opening `Ancient Egypt Reading Booklet & Activity Packet` automatically on Egypt slides).
+- **Who it helps:** Probably every Chalkline course.
+- **AI assistant:** Antigravity
 
 ## 2026-11-02: Slide Design Constraints & Image Layout Clamping (1050x700 Canvas)
 - **Asked for:** "Enact those 4 constraints."

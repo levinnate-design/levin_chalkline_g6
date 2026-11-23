@@ -1,9 +1,10 @@
 <!--
-  Countdown timer for reveal.js slides with Draggable & Follow across slides support.
-  Buttons: Start / Pause, Reset, +1 min. 
+  Countdown timer for reveal.js slides with Draggable, Follow across slides, and Close support.
+  Buttons: Start / Pause, Reset, +1 min, 📌 Follow, Float/Dock, ✕ Close.
   Follow: Toggle 📌 Follow to keep the timer floating and visible across all slides!
+  Close: Click ✕ to dismiss/hide the timer (leaves a small "⏱ Show Timer" chip to reopen if needed).
   Drag: Click & drag the timer header to position it anywhere on screen.
-  Keyboard: T = start/pause timer on the timer slide.
+  Keyboard: T = start/pause timer on the timer slide (or reopen if closed).
 -->
 <style>
   .countdown {
@@ -59,7 +60,7 @@
   .countdown .cd-header-actions {
     display: flex;
     align-items: center;
-    gap: 6px;
+    gap: 5px;
   }
   .countdown .cd-header-btn {
     font-size: 11px;
@@ -71,7 +72,7 @@
     color: var(--brand-navy, #003477);
     cursor: pointer;
     line-height: 1.3;
-    transition: background 0.15s, color 0.15s;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
   }
   .countdown .cd-header-btn:hover {
     background: #eef3f8;
@@ -80,6 +81,34 @@
     background: var(--brand-navy, #003477);
     color: #ffffff;
     border-color: var(--brand-navy, #003477);
+  }
+  .countdown .cd-close-btn {
+    padding: 2px 7px;
+    font-weight: 700;
+    color: #64748b;
+    border-color: rgba(100, 116, 139, 0.35);
+  }
+  .countdown .cd-close-btn:hover {
+    background: #fee2e2;
+    color: #b91c1c;
+    border-color: #fca5a5;
+  }
+  .cd-reopen-btn {
+    display: none;
+    margin: 0.35em auto;
+    font-size: 12px;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 999px;
+    border: 1px dashed rgba(0, 52, 119, 0.35);
+    background: rgba(247, 249, 250, 0.85);
+    color: var(--brand-navy, #003477);
+    cursor: pointer;
+    transition: background 0.15s, border-color 0.15s;
+  }
+  .cd-reopen-btn:hover {
+    background: #eef3f8;
+    border-style: solid;
   }
   .countdown .cd-time {
     font-family: var(--r-heading-font, inherit);
@@ -188,11 +217,17 @@
   document.querySelectorAll(".countdown").forEach(function (el) {
     const total = Math.round(parseFloat(el.dataset.minutes || "5") * 60);
     let left = total, timer = null, endAt = 0, full = total;
-    let isFloating = false, isFollowing = false, savedPos = null;
+    let isFloating = false, isFollowing = false, isClosed = false, savedPos = null;
 
-    // Create placeholder inside slide to reserve docking position
+    // Create placeholder inside slide to reserve docking position & reopen button
     const placeholder = document.createElement("div");
     placeholder.className = "cd-placeholder";
+    const reopenBtn = document.createElement("button");
+    reopenBtn.type = "button";
+    reopenBtn.className = "cd-reopen-btn";
+    reopenBtn.textContent = "⏱ Show Timer (" + fmt(total) + ")";
+    reopenBtn.title = "Reopen timer";
+    placeholder.appendChild(reopenBtn);
     if (el.parentNode) {
       el.parentNode.insertBefore(placeholder, el);
     }
@@ -206,6 +241,7 @@
         '<div class="cd-header-actions">' +
           '<button type="button" class="cd-header-btn cd-follow-btn" title="Pin timer to follow across all slides">📌 Follow</button>' +
           '<button type="button" class="cd-header-btn cd-dock-btn" title="Float / Dock timer">Float</button>' +
+          '<button type="button" class="cd-header-btn cd-close-btn" title="Close timer" aria-label="Close timer">✕</button>' +
         '</div>' +
       '</div>' +
       '<div class="cd-time"></div>' +
@@ -221,7 +257,8 @@
           go = el.querySelector(".cd-go"),
           dragHandle = el.querySelector(".cd-drag-handle"),
           followBtn = el.querySelector(".cd-follow-btn"),
-          dockBtn = el.querySelector(".cd-dock-btn");
+          dockBtn = el.querySelector(".cd-dock-btn"),
+          closeBtn = el.querySelector(".cd-close-btn");
 
     function homeSlide() {
       return placeholder.closest("section");
@@ -262,10 +299,39 @@
       el.classList.remove("cd-floating");
       el.style.left = "";
       el.style.top = "";
-      el.style.display = "block";
+      if (!isClosed) el.style.display = "block";
       isFloating = false;
       dockBtn.textContent = "Float";
     }
+
+    function closeTimer() {
+      if (timer) { clearInterval(timer); timer = null; }
+      isFollowing = false;
+      followBtn.classList.remove("active");
+      if (isFloating) dockBack();
+      isClosed = true;
+      el.style.display = "none";
+      mini.style.display = "none";
+      reopenBtn.style.display = "inline-block";
+      reopenBtn.textContent = "⏱ Show Timer (" + fmt(left > 0 ? left : total) + ")";
+    }
+
+    function reopenTimer() {
+      isClosed = false;
+      reopenBtn.style.display = "none";
+      el.style.display = "block";
+      paint();
+    }
+
+    closeBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      closeTimer();
+    });
+
+    reopenBtn.addEventListener("click", function (e) {
+      e.stopPropagation();
+      reopenTimer();
+    });
 
     // Toggle Follow
     followBtn.addEventListener("click", function (e) {
@@ -344,6 +410,13 @@
     el.querySelector(".cd-header").addEventListener("pointerdown", onPointerDown);
 
     function syncVisibility() {
+      if (isClosed) {
+        el.style.display = "none";
+        mini.style.display = "none";
+        reopenBtn.style.display = "inline-block";
+        return;
+      }
+      reopenBtn.style.display = "none";
       const onHome = onTimerSlide();
       if (isFollowing) {
         // Floating timer follows across slides
@@ -397,7 +470,7 @@
 
     // The toolbox's "Reset for the next class"
     document.addEventListener("chalkline:reset", function (e) {
-      if (e.detail && e.detail.timers) { stop(); left = total; full = total; paint(); }
+      if (e.detail && e.detail.timers) { isClosed = false; stop(); left = total; full = total; paint(); }
     });
 
     el.querySelector(".cd-add").addEventListener("click", function () {
@@ -417,7 +490,10 @@
     if (window.Reveal) {
       Reveal.on("slidechanged", syncVisibility);
       Reveal.addKeyBinding({ keyCode: 84, key: "T", description: "Start/pause timer" }, function () {
-        if (onTimerSlide() || isFollowing) { timer ? stop() : start(); }
+        if (onTimerSlide() || isFollowing) {
+          if (isClosed) { reopenTimer(); return; }
+          timer ? stop() : start();
+        }
       });
     }
 

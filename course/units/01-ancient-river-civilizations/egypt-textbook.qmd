@@ -1,4 +1,5 @@
 ---
+packet: false
 title: "Ancient Egypt Student Textbook 古埃及双语教材"
 type: reference
 description: "Bilingual student reading packet for Chapter 2 Lesson 3: Pyramids on the Nile, with primary sources, visual artifacts, and reading checks."
