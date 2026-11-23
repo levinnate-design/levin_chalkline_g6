@@ -44,7 +44,7 @@ To the west of Mesopotamia in Africa, ancient Egypt grew along the banks of the 
 | **Emergence** (*Peret* · 耕种季) | November – February | Floodwaters receded and fertile black land emerged; farmers plowed the soft soil and planted wheat and barley. |
 | **Harvest** (*Shemu* · 收获季) | March – June | Dry, sunny season; farmers harvested ripe grain, stored food in granaries, and repaired irrigation canals. |
 
-![Figure 1 · Map of Ancient Egypt (3000–2000 B.C.) · 古埃及地理与尼罗河流域图](images/ancient-egypt-map.png){width="55%" fig-alt="Map of Ancient Egypt 3000-2000 B.C. showing Upper Egypt, Lower Egypt, Nile Delta, Memphis, and deserts"}
+![Figure 1 · Map of Ancient Egypt (3000–2000 B.C.) · 古埃及地理与尼罗河流域图](images/egypt-g6/packet_p2_img1_815x600.png){width="55%" fig-alt="Map of Ancient Egypt 3000-2000 B.C. showing Upper Egypt, Lower Egypt, Nile Delta, Memphis, and deserts"}
 
 ### 🛑 Activity 1.1: Working with Maps 地图定位活动
 
@@ -117,7 +117,7 @@ Look at the two artifacts from Ancient Egypt and complete the 3 steps: *([观察
 
 | The Great Pyramid of Giza (胡夫金字塔) | Golden Mask of Tutankhamun (图坦卡蒙黄金面具) |
 | :--- | :--- |
-| ![](images/great-pyramid-giza.png){width="105pt" fig-alt="Great Pyramid of Giza"} | ![](images/tutankhamun-mask.png){width="105pt" fig-alt="Golden Mask of Tutankhamun"} |
+| ![](images/egypt-g6/packet_p4_img1_1200x896.jpeg){width="105pt" fig-alt="Great Pyramid of Giza"} | ![](images/egypt-g6/packet_p4_img2_1200x896.jpeg){width="105pt" fig-alt="Golden Mask of Tutankhamun"} |
 | **Step 1: Observe (观察)** <br>Built from over 2 million huge ______________ blocks stacked into a giant triangle. <br>*（由两百多万块巨型____堆叠而成。）* | **Step 1: Observe (观察)** <br>Crafted from solid ______________ and blue stone, wearing a royal headdress. <br>*（由纯____与宝石精雕而成，佩戴王室头饰。）* |
 | **Step 2: Infer (推断)** <br>Built as an eternal ______________ to protect the pharaoh's soul (*ka*). <br>*（作为保护法老灵魂的永恒____而修建。）* | **Step 2: Infer (推断)** <br>Placed over the mummy so the pharaoh's soul could ______________ his body. <br>*（盖在木乃伊上，让灵魂能____自己的身体。）* |
 | **Step 3: Evidence (实证)** <br>Proves Egypt had strong ______________ power and advanced math/engineering. <br>*（实证古埃及强大的____权力与数学工程水平。）* | **Step 3: Evidence (实证)** <br>Proves Egyptians deeply believed in the ______________ and honored god-kings. <br>*（实证古埃及人坚信____并尊崇神王。）* |
@@ -136,7 +136,7 @@ Look at the two artifacts from Ancient Egypt and complete the 3 steps: *([观察
 
 :::: {.columns}
 ::: {.column width="32%"}
-![Figure 2 · The Rosetta Stone · 罗塞塔石碑](images/rosetta-stone.png){width="95%" fig-alt="The Rosetta Stone"}
+![Figure 2 · The Rosetta Stone · 罗塞塔石碑](images/egypt-g6/packet_p5_img1_896x1200.jpeg){width="95%" fig-alt="The Rosetta Stone"}
 :::
 ::: {.column width="68%"}
 Egyptian scribes invented **hieroglyphics** *([象形文字 — "sacred carvings"]{.zh})*, a writing system where pictures stood for ideas and sounds. Instead of heavy clay tablets like Mesopotamia, Egyptians made lightweight paper sheets from Nile reeds called **papyrus** *([纸莎草]{.zh})*.
