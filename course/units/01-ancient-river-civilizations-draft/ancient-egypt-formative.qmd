@@ -1,0 +1,125 @@
+---
+title: "Ancient Egypt Formative Assessment 古埃及文明课堂形成性评估"
+subtitle: "Grade 6 Mingwan Social Studies (MW Social Studies) · 30 Minutes · 16 Points 六年级明湾社会学科"
+type: worksheet
+description: "30-minute, 16-point Grade 6 Ancient Egypt formative assessment covering Key Terms & Geography (4 pts), Main Ideas & Achievements (4 pts), and a 5-sentence first-person Life in Ancient Egypt role paragraph (8 pts) with Criteria A, C & D rubric."
+order: 50
+audience: [teacher, student]
+doc-type: Assessment
+name-box: true
+format:
+  html: default
+  typst: default
+---
+
+::: {.callout-note title="DIRECTIONS · 答题说明 (30 MINUTES · TOTAL: 16 POINTS)" icon=false}
+Answer each section clearly using complete sentences and words from the **Bilingual Vocabulary List** below. Read the directions for each section carefully so you know how many questions to choose. \
+*([请运用下方双语核心词汇表与完整句子清晰作答。仔细阅读每部分说明，看清选做题数量。]{.zh})*
+:::
+
+## Bilingual Vocabulary List 双语核心词汇表
+
+| Term (词汇) | Meaning (释义) | Term (词汇) | Meaning (释义) |
+| :--- | :--- | :--- | :--- |
+| **Nile River & Delta** <br>尼罗河与三角洲 | World's longest river & fertile triangle at its mouth | **Pyramid (Khufu)** <br>金字塔（胡夫金字塔） | Giant stone tomb built for Old Kingdom pharaohs |
+| **Silt** <br>肥沃淤泥 | Rich black mud left by annual July floods | **Mummification** <br>木乃伊制作 | Drying & wrapping a body for 70 days for the afterlife |
+| **Pharaoh & Narmer** <br>法老与纳尔迈 | Egypt's living god-king; Narmer united Egypt | **Hieroglyphics & Papyrus** <br>象形文字与纸莎草纸 | Sacred picture-writing & lightweight reed paper |
+| **Theocracy** <br>神权政治 | Government where the ruler holds religious & political power | **365-Day Solar Calendar** <br>365天太阳历 | Calendar created by astronomers to predict Nile floods |
+
+## Key Terms & Geography Check 核心词汇与地理选答 (4 Points · Choose 4 任选4题)
+
+**Directions:** Choose **FOUR (4)** of the 6 terms below (**1 point each**). Write **1–2 complete sentences** explaining what the term means and why it was important in Ancient Egypt. *([从以下6个词汇中任选4个，分别用1–2句完整的话写出其含义及在古埃及的重要性。]{.zh})*
+
+1. **Delta & Silt (三角洲与淤泥)** — *Starter: The Nile Delta and fertile silt were important because...* \
+   ______________________________________________________________________________________ \
+   ______________________________________________________________________________________
+
+2. **King Narmer (纳尔迈王)** — *Starter: Around 3000 B.C., King Narmer was important because he...* \
+   ______________________________________________________________________________________ \
+   ______________________________________________________________________________________
+
+3. **Pharaoh & Theocracy (法老与神权政治)** — *Starter: In Egypt's theocracy, the pharaoh was viewed as...* \
+   ______________________________________________________________________________________ \
+   ______________________________________________________________________________________
+
+4. **Great Pyramid of Khufu (胡夫金字塔)** — *Starter: Egyptians built the Great Pyramid of Khufu as...* \
+   ______________________________________________________________________________________ \
+   ______________________________________________________________________________________
+
+{{< pagebreak >}}
+
+5. **Mummification (木乃伊制作)** — *Starter: Egyptians practiced mummification so that...* \
+   ______________________________________________________________________________________ \
+   ______________________________________________________________________________________
+
+6. **Hieroglyphics & Papyrus (象形文字与纸莎草纸)** — *Starter: Egyptian scribes used hieroglyphics and papyrus to...* \
+   ______________________________________________________________________________________ \
+   ______________________________________________________________________________________
+
+## Main Ideas & Achievements 核心概念问答 (4 Points · Choose 2 任选2题)
+
+**Directions:** Choose **TWO (2)** of the 4 questions below (**2 points each**). Answer in **2–3 complete sentences** using details from class. *([从以下4道题中任选2题，结合课堂所学用2–3句完整的话作答。]{.zh})*
+
+- **Question A · The Gift of the Nile & Natural Barriers (尼罗河的赠礼与天然屏障)** \
+  *Why did Herodotus call Egypt the "Gift of the Nile," and how did surrounding deserts help protect Egypt? （为什么希罗多德称埃及为“尼罗河的赠礼”？两侧的沙漠如何保护了埃及？）* \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________
+
+- **Question B · The 365-Day Solar Calendar (365天太阳历)** \
+  *Why did Egyptian astronomers invent the 365-day solar calendar, and how did it help farmers along the Nile? （古埃及天文学家为什么要发明365天太阳历？它如何帮助尼罗河畔的农民？）* \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________
+
+- **Question C · Pyramids & Royal Power (金字塔与王权变化)** \
+  *Why were pyramids important to Old Kingdom pharaohs, and what does the shrinking size of later pyramids show? （为什么金字塔对古王国法老至关重要？后期金字塔越修越小说明了什么？）* \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________
+
+- **Question D · Writing & the Rosetta Stone (象形文字与罗塞塔石碑)** \
+  *How was papyrus better than clay tablets, and why was the Rosetta Stone so important to historians? （纸莎草纸相比泥板有何优势？为什么罗塞塔石碑对历史学家如此重要？）* \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________ \
+  ______________________________________________________________________________________
+
+{{< pagebreak >}}
+
+## Life in Ancient Egypt Paragraph 角色体验五句话写作 (8 Points)
+
+::: {.callout-note title="WRITING PROMPT · 写作任务 (WRITE 5 COMPLETE SENTENCES · 写5句完整的话)" icon=false}
+Imagine you live in **Ancient Egypt**. Circle **ONE** role below and write a **5-sentence paragraph** (*"I am a..."*) describing your daily life. Use at least **3 words** from the Vocabulary List on Page 1. \
+*([想象你生活在古埃及。在下方圈选一个角色，用第一人称 "I am a..." 写一段5句话的段落，描述你的日常生活，并在文中至少使用第1页词汇表中的3个核心词汇。]{.zh})*
+:::
+
+1. **Circle Your Role (圈选你的古埃及身份):** \
+   `[ ] Pharaoh (法老)` &nbsp;|&nbsp; `[ ] Priest or Scribe (祭司或书吏)` &nbsp;|&nbsp; `[ ] Artisan or Trader (工匠或商人)` &nbsp;|&nbsp; `[ ] Peasant Farmer (农民)`
+
+2. **Helpful 5-Sentence Guide (五句话写作支架 — You may use or adapt these starters):**
+   1. **Who I Am (身份与阶层):** *"I am a [chosen role] near the [top / middle / bottom] of Ancient Egypt's social pyramid."*
+   2. **The Nile & Geography (尼罗河与环境):** *"Every summer, the Nile River helps my life by flooding predictably and leaving rich black silt, while deserts..."*
+   3. **Pharaoh & Religion (法老与信仰):** *"In our theocracy, I believe the pharaoh is a living god, and we prepare for the afterlife through [pyramids / mummification]..."*
+   4. **Daily Work & Inventions (日常工作与发明):** *"In my daily work, Egyptian achievements like [the 365-day solar calendar / hieroglyphics / papyrus] help us..."*
+   5. **Summary (总结句):** *"In summary, Ancient Egypt is a [stable / busy / grand] place to live because..."*
+
+\vspace{0.8cm}
+______________________________________________________________________________________
+\vspace{0.7cm}
+______________________________________________________________________________________
+\vspace{0.7cm}
+______________________________________________________________________________________
+\vspace{0.7cm}
+______________________________________________________________________________________
+\vspace{0.7cm}
+______________________________________________________________________________________
+
+**Student Final Self-Check (交卷前自查):** `[ ] Answered 4 Key Terms` · `[ ] Answered 2 Main Idea Questions` · `[ ] Wrote 5 sentences as my chosen role & underlined 3 vocabulary words`
+
+## MW Social Studies Rubric 明湾社会学科评分标准 (Criteria A, C & D)
+
+| Criterion (评估维度) | Level 1–2 (Emerging 起步) | Level 3–4 (Competent 达标) | Level 5–6+ (Substantial 优秀) |
+| :--- | :--- | :--- | :--- |
+| **Criterion A: Knowing & Understanding** <br>*(知识与理解 · 8 pts)* | Identifies 1–2 basic terms or facts about the Nile, pharaohs, or pyramids, with limited accuracy. | Accurately defines chosen vocabulary terms and describes how the Nile or inventions helped Egypt. | Accurately defines 4 key terms, explains 2 main ideas clearly, and integrates 3+ vocabulary words in the paragraph. |
+| **Criterion C: Communicating** <br>*(交流与表达 · 4 pts)* | Writes 1–2 short fragments; first-person voice (*"I am..."*) is unclear or incomplete. | Writes a 3–4 sentence first-person paragraph using sentence starters and basic vocabulary. | Writes a clear, well-organized 5-sentence first-person paragraph with smooth transitions and accurate terms. |
+| **Criterion D: Thinking Critically** <br>*(批判性思维与视角 · 4 pts)* | Mentions a social role but does not connect it to daily life, the Nile, or religious beliefs. | Describes what daily life is like for the chosen role with at least one connection to geography or religion. | Clearly connects the chosen social class to Nile geography, theocracy/afterlife beliefs, and an Egyptian achievement. |

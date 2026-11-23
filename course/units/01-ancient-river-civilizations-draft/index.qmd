@@ -4,13 +4,12 @@ short-title: "Unit 1 Draft · River Civilizations"
 unit: "1-draft"
 format: html
 audience: [teacher, student]
-description: "Grade 6 draft unit: 18-slide 3-period Mesopotamia master deck, paired student reading booklet & activity packet, exit tickets, and tourism poster challenge."
+description: "Grade 6 draft unit: Mesopotamia & Ancient Egypt 3-period slide decks, paired student reading booklets & activity packets, exit tickets, and Ancient Egypt formative assessment."
 objectives:
-  - "I can locate the Tigris and Euphrates rivers and explain how wild floods brought fertile silt to the Fertile Crescent."
-  - "I can explain the causal chain connecting unpredictable floods to collective irrigation, food surplus, and early city-states."
-  - "I can analyze primary artifacts (votive statues and royal grave goods) to explain Sumerian religious beliefs and social classes."
-  - "I can evaluate the Code of Hammurabi to judge whether 'an eye for an eye' was a fair system of justice for all social classes."
-  - "I can design a Mesopotamian tourism poster linking geographic features to ancient inventions using structured sentence starters."
+  - "I can locate the Tigris, Euphrates, and Nile rivers and explain how floods brought fertile silt to early river civilizations."
+  - "I can explain the causal chain connecting river geography to irrigation, solar calendars, food surplus, and early city-states or kingdoms."
+  - "I can analyze primary artifacts (votive statues, Great Pyramid of Khufu, Tutankhamun's Mask, Rosetta Stone) to explain religious beliefs, theocracy, and social classes."
+  - "I can evaluate primary sources (Code of Hammurabi, Herodotus on mummification) and write structured 5-sentence paragraphs using historical evidence."
 listing:
   contents: "*.qmd"
   type: table

@@ -1,0 +1,401 @@
+---
+title: "Ancient Egypt: Gift of the Nile"
+subtitle: "古埃及：尼罗河的赠礼 · 3-Period G6 Slide Deck"
+short-title: "Ancient Egypt Slides (G6)"
+unit: "01-draft"
+type: slides
+order: 30
+audience: [teacher, student]
+description: "Grade 6 3-period Ancient Egypt lesson slides tightly aligned to the Reading Booklet & Activity Packet (P1: Nile & Solar Calendar, P2: Pharaohs, Pyramids & Afterlife, P3: Writing, Primary Sources & 5-Sentence Paragraph)."
+format:
+  revealjs:
+    slide-number: true
+    transition: slide
+    background-transition: fade
+title-slide-attributes:
+  data-background-color: "#003477"
+  data-background-image: images/great-pyramid-giza.png
+  data-background-opacity: "0.22"
+---
+
+# Period 1: Gift of the Nile & Solar Calendar 第 1 课：尼罗河的赠礼与太阳历 {background-color="#003477"}
+
+### [Packet Pages 1–3 · 阅读手册第 1–3 页]{.bi}
+
+::: {.card}
+**Big Question · [核心问题]{.zh}:** \
+Why did Herodotus call Ancient Egypt the **"Gift of the Nile"**? \
+*([为什么希罗多德称古埃及为“尼罗河的赠礼”？]{.zh})*
+:::
+
+---
+
+## Vocabulary Preview · [双语核心词汇 (Packet p. 1)]{.zh}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card}
+- **Nile River (尼罗河):** \
+  Longest river; flows north to the Mediterranean Sea. \
+  *([世界最长河流，自南向北注入地中海。]{.zh})*
+- **{{< vocab "silt" text="Silt" >}} & Delta (淤泥与三角洲):** \
+  Rich black soil and fan-shaped fertile river mouth. \
+  *([洪水留下的肥沃黑土与河口三角洲。]{.zh})*
+:::
+:::
+
+::: {.column width="50%"}
+::: {.card}
+- **Solar Calendar (太阳历):** \
+  365-day calendar tracking Sirius and Nile floods. \
+  *([预测尼罗河泛滥的365天太阳历。]{.zh})*
+- **King Narmer (纳尔迈王):** \
+  United Upper & Lower Egypt around 3000 B.C. \
+  *([约公元前3000年统一上下埃及。]{.zh})*
+:::
+:::
+::::
+
+::: {.callout-tip title="🗣️ Touch & Read Aloud · 手指轻触并大声朗读 (Packet p. 1)" icon=false}
+Read each word aloud with your class before opening Page 2.
+:::
+
+---
+
+## Activity 1.1: Working with Maps · [地图定位活动 (Packet p. 2)]{.zh}
+
+:::: {.columns}
+::: {.column width="52%"}
+![](images/ancient-egypt-map.png){height="260px" fig-alt="Map of Ancient Egypt showing the Nile River, Nile Delta, Upper and Lower Egypt, and surrounding deserts"}
+:::
+
+::: {.column width="48%"}
+### [Map Action · 地图行动]{.label}
+
+1. 🔵 **Circle** the **Nile River** in blue. *([蓝笔圈尼罗河]{.zh})*
+2. 🟢 **Circle** the **Nile Delta** in green. *([绿笔圈三角洲]{.zh})*
+3. ✏️ **Underline** Mediterranean Sea, First Cataract & Memphis.
+
+::: {.callout-note title="📝 Complete the Sentences (Packet p. 2)" icon=false}
+**Word Bank:** `north` · `predictable` · `silt` · `Gift of the Nile`
+:::
+
+{{< timer 4 >}}
+:::
+::::
+
+---
+
+## Three Nile Seasons · [古埃及三季 (Packet p. 2)]{.zh}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+### [1. Inundation 泛滥季]{.label}
+**Akhet · July – Oct**
+
+Floods covered fields and left rich black {{< vocab "silt" text="silt" >}}. Farmers helped build royal tombs. \
+*([洪水留下黑土，农民修建金字塔。]{.zh})*
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+### [2. Emergence 耕种季]{.label}
+**Peret · Nov – Feb**
+
+Floodwaters receded; farmers plowed soft soil and planted wheat and barley. \
+*([洪水退去，农民耕地播种。]{.zh})*
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+### [3. Harvest 收获季]{.label}
+**Shemu · Mar – June**
+
+Dry, sunny season; farmers harvested ripe grain and repaired canals. \
+*([收割粮食、储存并修缮水渠。]{.zh})*
+:::
+:::
+::::
+
+---
+
+## Activity 1.2: Nile Challenges & Solutions · [地理与智慧连线 (Packet p. 3)]{.zh}
+
+:::: {.columns}
+::: {.column width="50%"}
+### [⚠️ Geographic Challenge 挑战]{.label}
+
+1. **Annual Flood Timing:** Needed to know when the Nile would rise.
+2. **Erased Farm Borders:** Floods washed away boundary markers.
+3. **Deserts & Cataracts:** Vast sand to east/west; rapids to south.
+:::
+
+::: {.column width="50%"}
+### [💡 Egyptian Solution 智慧方案]{.label}
+
+- **C. 365-Day Solar Calendar:** Tracked star Sirius (3 seasons).
+- **A. Geometry & Surveying:** Measured & redrew field lines.
+- **B. Natural Defense:** Blocked invaders for 3,000 years.
+:::
+::::
+
+::: {.callout-tip title="✏️ Packet p. 3 · Draw Lines & Cause/Effect Sentences" icon=false}
+Match 1–3 to A–C, then complete the two Cause & Effect frames. {{< timer 4 >}}
+:::
+
+---
+
+## Exit Ticket ET-1 · [当堂检测 1 (Packet p. 3)]{.zh}
+
+::: {.card}
+### [Closed Notes · 不看笔记独立作答]{.label}
+
+1. **{{< vocab "explain" text="Explain" >}}:** Why did Herodotus call Egypt the "Gift of the Nile"? \
+   *([为什么希罗多德称埃及为“尼罗河的赠礼”？]{.zh})*
+2. **{{< vocab "identify" text="Identify" >}}:** Name the **three Nile seasons** in order: `(1) → (2) → (3)`
+3. **{{< vocab "identify" text="Identify" >}}:** Name **one natural barrier** that protected Ancient Egypt from invaders.
+:::
+
+{{< timer 3 >}}
+
+---
+
+# Period 2: Pharaohs, Pyramids & Afterlife 第 2 课：法老、金字塔与来世信仰 {background-color="#003477"}
+
+### [Packet Pages 3–4 · 阅读手册第 3–4 页]{.bi}
+
+::: {.card}
+**Big Question · [核心问题]{.zh}:** \
+How did Egypt's {{< vocab "theocracy" text="theocracy" >}} and afterlife beliefs shape society and monuments? \
+*([神权政治与来世信仰如何塑造古埃及社会与建筑？]{.zh})*
+:::
+
+---
+
+## Pharaohs & Theocracy · [法老与神权政治 (Packet p. 3)]{.zh}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card}
+### [👑 Political Leader 政治最高统治者]{.label}
+
+- {{< vocab "pharaoh" text="Pharaoh" >}} united Upper & Lower Egypt.
+- Controlled land, taxes, and irrigation canals.
+- Commanded armies and pyramid builders.
+:::
+:::
+
+::: {.column width="50%"}
+::: {.card}
+### [⚖️ Religious Authority 神圣宗教权威]{.label}
+
+- Worshipped as a **living god** on earth.
+- Believed to make the sun rise and Nile flood.
+- Political + religious power = **{{< vocab "theocracy" text="Theocracy" >}}** *([神权政治]{.zh})*.
+:::
+:::
+::::
+
+---
+
+## Activity 2.1: The 4-Tier Social Pyramid · [埃及社会金字塔 (Packet p. 4)]{.zh}
+
+:::: {.columns}
+::: {.column width="42%"}
+![](images/egyptian-social-pyramid.png){height="260px" fig-alt="4-tier Ancient Egyptian social pyramid"}
+:::
+
+::: {.column width="58%"}
+### [Label Tiers 1–4 in Your Packet]{.label}
+
+1. **Tier 1 (顶层):** Pharaoh & Royal Family *([法老与王室]{.zh})*
+2. **Tier 2 (上层):** Priests, Nobles & Officials *([祭司、贵族与官员]{.zh})*
+3. **Tier 3 (中层):** Merchants & Artisans *([商人与工匠]{.zh})*
+4. **Tier 4 (底层 · Largest):** Peasant Farmers & Laborers *([农民与劳工]{.zh})*
+
+{{< timer 3 >}}
+:::
+::::
+
+---
+
+## Activity 2.2 · Artifact 1: Great Pyramid of Khufu · [胡夫金字塔 (Packet p. 4)]{.zh}
+
+:::: {.columns}
+::: {.column width="46%"}
+![](images/great-pyramid-giza.png){height="250px" fig-alt="Great Pyramid of Giza"}
+:::
+
+::: {.column width="54%"}
+### [3-Step Artifact Investigation 史料研读三步法]{.label}
+
+1. **Observe (观察):** Over 2 million huge **stone** blocks; guarded by the Great Sphinx.
+2. **Infer (推断):** Built as an eternal **tomb** ({{< vocab "pyramid" text="pyramid" >}}) to protect the pharaoh's {{< vocab "ka" text="soul (ka)" >}}.
+3. **Evidence (实证):** Proves strong **royal** power and math/engineering.
+
+::: {.callout-note title="📉 Historical Clue · 历史规律" icon=false}
+Later pyramids grew **smaller**, showing the gradual **decline of royal power** *([后期金字塔越修越小，反映王权衰落]{.zh})*.
+:::
+:::
+::::
+
+---
+
+## Activity 2.2 · Artifact 2: Tutankhamun's Mask · [图坦卡蒙黄金面具 (Packet p. 4)]{.zh}
+
+:::: {.columns}
+::: {.column width="44%"}
+![](images/tutankhamun-mask.png){height="255px" fig-alt="Golden Mask of Tutankhamun"}
+:::
+
+::: {.column width="56%"}
+### [3-Step Artifact Investigation 史料研读三步法]{.label}
+
+1. **Observe (观察):** Crafted from solid **gold** and blue stone, wearing a royal headdress.
+2. **Infer (推断):** Placed over the mummy so the pharaoh's soul could **recognize** his body.
+3. **Evidence (实证):** Proves deep belief in the **afterlife** (*[来世]{.zh}*) and god-kings.
+
+{{< timer 4 >}}
+:::
+::::
+
+---
+
+## Exit Ticket ET-2 · [当堂检测 2 (Packet p. 4)]{.zh}
+
+::: {.card}
+### [Closed Notes · 不看笔记独立作答]{.label}
+
+1. **{{< vocab "describe" text="Define" >}}:** What is a **{{< vocab "theocracy" text="theocracy" >}}**? \
+   *("A theocracy is a government where the ruler has both political and ______ power.")*
+2. **{{< vocab "explain" text="Explain" >}}:** Why did Egyptians build pyramids and practice **{{< vocab "mummification" text="mummification" >}}**?
+3. **{{< vocab "analyse" text="Analyze" >}}:** What does the shrinking size of later pyramids show about royal power?
+:::
+
+{{< timer 3 >}}
+
+---
+
+# Period 3: Writing, Primary Sources & Legacy 第 3 课：文字、史料与古埃及遗产 {background-color="#003477"}
+
+### [Packet Pages 5–6 · 阅读手册第 5–6 页]{.bi}
+
+::: {.card}
+**Big Question · [核心问题]{.zh}:** \
+How do Egyptian writing and primary sources help historians understand Ancient Egypt? \
+*([古埃及文字与第一手史料如何帮助历史学家了解古埃及？]{.zh})*
+:::
+
+---
+
+## Hieroglyphics, Papyrus & Rosetta Stone · [文字与罗塞塔石碑 (Packet p. 5)]{.zh}
+
+:::: {.columns}
+::: {.column width="42%"}
+![](images/rosetta-stone.png){height="260px" fig-alt="The Rosetta Stone"}
+:::
+
+::: {.column width="58%"}
+::: {.card}
+- **{{< vocab "hieroglyphics" text="Hieroglyphics" >}} (象形文字):** \
+  Picture-writing ("sacred carvings") for ideas and sounds.
+- **{{< vocab "papyrus" text="Papyrus" >}} (纸莎草纸):** \
+  Lightweight paper sheets made from Nile reeds — much lighter than clay tablets!
+- **{{< vocab "Rosetta Stone" text="Rosetta Stone" >}} (1799 / 1822):** \
+  3 scripts (hieroglyphics, demotic, Greek) let Champollion unlock Egyptian writing.
+:::
+:::
+::::
+
+---
+
+## Activity 3.1: Reading a Historical Source · [研读历史史料 (Packet p. 5)]{.zh}
+
+::: {.callout-note title="📜 Herodotus on Mummification (c. 450 B.C.) · 希罗多德《历史》节选" icon=false}
+*"First, embalmers remove the internal organs and fill the body with sweet-smelling spices. Then they cover the body in **natron** [a natural salt] and leave it to dry for **70 days**. At the end of 70 days, they wash the body and wrap it from head to toe in fine **linen** bandages."*
+:::
+
+::: {.card}
+- **Quick Check:** Did mummification take only 1–2 days? Circle **YES / NO** on Packet p. 5.
+- **Complete:** Embalmers used `______` salt for `______` days and wrapped the body in `______` bandages.
+:::
+
+{{< timer 3 >}}
+
+---
+
+## Activity 3.2: 5-Sentence Paragraph Writing · [五句话段落写作 (Packet p. 5)]{.zh}
+
+### [Prompt: "Why is Ancient Egypt called the 'Gift of the Nile'?" ]{.label}
+
+::: {.card}
+1. **Main Idea (中心句):** Ancient Egypt is called the "Gift of the Nile" because ______.
+2. **Geography (地理细节):** Every summer, the Nile ______ and left behind ______.
+3. **Invention (科学成就):** To track the ______, Egyptians invented ______.
+4. **Writing & Culture (文化成就):** Along the river, Egyptians used ______ to make ______ for ______.
+5. **Conclusion (总结句):** In summary, without the Nile River, Ancient Egypt ______.
+:::
+
+{{< timer 8 >}}
+
+---
+
+## Exit Ticket ET-3 & Rubric Goal · [当堂检测 3 与评分标准 (Packet p. 6)]{.zh}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card}
+### [📝 Exit Ticket ET-3 (Packet p. 6)]{.label}
+
+1. What plant made lightweight paper?
+2. Why was the **Rosetta Stone** important to historians?
+3. Name **two** major achievements of Ancient Egypt.
+:::
+:::
+
+::: {.column width="50%"}
+::: {.callout-tip title="🎯 Proficient Target (Level 4–6)" icon=false}
+- **Criterion A:** Accurately identify Nile geography, fertile silt, pyramids, hieroglyphics, and solar calendar.
+- **Criterion D:** Write a clear 5-sentence paragraph linking the Nile's gifts to Egyptian achievements.
+:::
+
+{{< timer 4 >}}
+:::
+::::
+
+---
+
+## Next Up: Formative Assessment · [课堂形成性评估准备]{.zh}
+
+::: {.card}
+### [30 Minutes · 16 Points · Three Parts]{.label}
+
+1. **Key Terms & Geography (4 pts):** Choose **4 of 6** terms and write 1–2 complete sentences each.
+2. **Main Ideas & Achievements (4 pts):** Choose **2 of 4** questions (Nile & Deserts, Solar Calendar, Pyramids & Power, Papyrus & Rosetta Stone).
+3. **Life in Ancient Egypt Paragraph (8 pts):** Pick **1 social role** (Pharaoh, Priest/Scribe, Artisan/Trader, or Farmer) and write a **5-sentence** first-person paragraph using **3+ vocab words**.
+:::
+
+---
+
+## [Credits | 来源]{.bi} {#credits .credits}
+
+:::: {.columns}
+::: {.column width="50%"}
+### Pictures
+- Ancient Egypt Map — `images/ancient-egypt-map.png`
+- Egyptian Social Pyramid — `images/egyptian-social-pyramid.png`
+- Great Pyramid of Giza — `images/great-pyramid-giza.png`
+- Golden Mask of Tutankhamun — `images/tutankhamun-mask.png`
+- The Rosetta Stone — `images/rosetta-stone.png`
+:::
+
+::: {.column width="50%"}
+### Sources
+- Herodotus, *The Histories* (c. 450 B.C.), Book II (excerpt adapted for Grade 6)
+- Mingwan School Grade 6 Social Studies · Ancient Egypt Reading Booklet & Activity Packet
+- IB MYP Individuals & Societies Guide (Criteria A, C & D)
+:::
+::::
