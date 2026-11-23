@@ -184,6 +184,27 @@ How did Egypt's {{< vocab "theocracy" text="theocracy" >}} and afterlife beliefs
 :::
 ::::
 
+## Video: Mummification · [木乃伊制作 (p. 4)]{.zh}
+
+:::: {.columns}
+::: {.column width="54%"}
+{{< video https://www.youtube.com/watch?v=9gD0K7oH92U width="520" height="293" >}}
+:::
+
+::: {.column width="46%"}
+::: {.card}
+**Guiding Question · [引导问题]{.zh}:** \
+**"What is your assigned social tier's role in the {{< vocab "mummification" text="mummification" >}} process?"** \
+*([你所代表的那一社会阶层在木乃伊制作过程中扮演什么角色？]{.zh})*
+:::
+
+1. **Tier 1:** Pharaoh & Royal Family
+2. **Tier 2:** Priests, Nobles & Officials
+3. **Tier 3:** Merchants & Artisans
+4. **Tier 4:** Peasant Farmers & Laborers
+:::
+::::
+
 ## Artifact 1: Great Pyramid · [胡夫金字塔 (p. 4)]{.zh}
 
 :::: {.columns}
@@ -325,6 +346,7 @@ How do Egyptian writing and primary sources help historians understand Ancient E
 **Sources**
 
 - Herodotus, *The Histories* (c. 450 B.C.), Book II
+- TED-Ed, *"How to make a mummy"* — Len Bloch (YouTube)
 - Mingwan School G6 Ancient Egypt Reading Booklet & Activity Packet
 - IB MYP Individuals & Societies Guide (Criteria A, C & D)
 :::
