@@ -29,6 +29,7 @@ Newest entries first.
 - **Changed:**
   - `_extensions/chalkline/countdown.html` — added a `✕` Close button (`.cd-close-btn`) in the timer header that stops and dismisses the timer (leaving a small `⏱ Show Timer` chip to reopen it if needed, or press `T`).
   - `_extensions/chalkline/scripts/catalog.py`, `_extensions/chalkline/filter.lua`, `_extensions/chalkline/toolbox/tools/packet.js` — exported each unit's individual printable chapters (`title` + `pdf`) into `packets.json` and `#chalkline-course`, added a document selector dropdown inside the P-key Packet sidebar, and auto-selected the matching lesson packet for the current slide deck (e.g., opening `Ancient Egypt Reading Booklet & Activity Packet` automatically on Egypt slides).
+  - `_extensions/chalkline/typst/typst-template.typ`, `_extensions/chalkline/scripts/packets.py` — added `layout: pdf` support so external PDFs embedded with `{{< pdf "..." >}}` render full-bleed (`margin: 0pt, header: none, footer: none`) without extra Typst title banners or extra chapter-heading pages in unit packets.
 - **Who it helps:** Probably every Chalkline course.
 - **AI assistant:** Antigravity
 
