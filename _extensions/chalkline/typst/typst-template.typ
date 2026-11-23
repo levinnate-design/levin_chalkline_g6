@@ -325,7 +325,7 @@
 
   // --- Full-bleed embedded PDF layout (layout: pdf) ------------------------
   } else if layout == "pdf" {
-    set page(margin: 0pt, header: none, footer: none)
+    set page(margin: 0pt, header: none, footer: none, background: none, foreground: none)
     doc
 
   // --- Playful layout (layout: playful) -------------------------------------

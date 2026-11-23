@@ -302,7 +302,7 @@ return {
     if quarto.doc.is_format("typst") then
       local out = {}
       for _, n in ipairs(pages) do
-        out[#out + 1] = '#page(margin: 0pt, header: none, footer: none)[#image("/' .. rel ..
+        out[#out + 1] = '#page(margin: 0pt, header: none, footer: none, background: none, foreground: none)[#image("/' .. rel ..
           '", page: ' .. n .. ', width: 100%, height: 100%, fit: "contain")]'
       end
       return pandoc.RawBlock("typst", table.concat(out, "\n"))
