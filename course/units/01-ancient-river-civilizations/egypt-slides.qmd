@@ -169,7 +169,7 @@ How did Egypt's {{< vocab "theocracy" text="theocracy" >}} and afterlife beliefs
 
 :::: {.columns}
 ::: {.column width="40%"}
-![](images/egyptian-social-pyramid.png){height="240px" fig-alt="4-tier Ancient Egyptian social pyramid"}
+![](images/egypt-g6/packet_p4_social_pyramid.png){height="240px" fig-alt="4-tier Ancient Egyptian social pyramid from Activity 2.1"}
 :::
 
 ::: {.column width="60%"}
@@ -336,7 +336,7 @@ How do Egyptian writing and primary sources help historians understand Ancient E
 **Pictures**
 
 - Map of Ancient Egypt — `images/egypt-g6/packet_p2_img1_815x600.png`
-- Social Pyramid — `images/egyptian-social-pyramid.png`
+- Social Pyramid — `images/egypt-g6/packet_p4_social_pyramid.png`
 - Great Pyramid — `images/egypt-g6/packet_p4_img1_1200x896.jpeg`
 - Tutankhamun's Mask — `images/egypt-g6/packet_p4_img2_1200x896.jpeg`
 - Rosetta Stone — `images/egypt-g6/packet_p5_img1_896x1200.jpeg`
