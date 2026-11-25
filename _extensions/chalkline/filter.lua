@@ -410,6 +410,7 @@ local function Meta(meta)
       { path = "toolbox/tools/stopwatch.js", afterBody = true },
       { path = "toolbox/tools/vocab.js", afterBody = true },
       { path = "toolbox/tools/packet.js", afterBody = true },
+      { path = "toolbox/tools/annotate.js", afterBody = true },
       { path = "toolbox/tools/qr.js", afterBody = true },
       { path = "toolbox/tools/music.js", afterBody = true },
       { path = "toolbox/tools/dice.js", afterBody = true },

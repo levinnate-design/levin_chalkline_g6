@@ -275,7 +275,7 @@
     ["People", ["picker", "groups", "scoreboard"]],
     ["Attention", ["voice", "traffic", "spotlight"]],
     ["Time", ["clock", "stopwatch"]],
-    ["This unit", ["vocab", "packet", "qr"]],
+    ["This unit", ["vocab", "packet", "annotate", "qr"]],
     ["More", ["music", "dice", "slide"]],
   ];
   // Slides: a row of icons for running the slides, at the bottom: View source, and reveal.js's own
@@ -361,7 +361,7 @@
       { key: "games", label: "Games: Snowman, Jeopardy, quick-fire…", on: true, show: has(".cg-game") },
       { key: "polls", label: "Poll votes", on: true, show: has(".poll") },
       { key: "timers", label: "Timers", on: true, show: has(".countdown") },
-      { key: "ink", label: "Pen marks on this deck's PDFs (worksheets)", on: false, show: has(".pdfv") },
+      { key: "ink", label: "Pen marks on slides and PDFs (worksheets)", on: false, show: true },
       { key: "tools", label: "Toolbox: scores, noise count, stopwatch, picked names", on: false, show: true },
       { key: "first", label: "Go back to the first slide", on: true, show: !!window.Reveal },
     ].filter(function (i) { return i.show; });

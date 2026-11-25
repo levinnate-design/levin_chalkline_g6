@@ -23,6 +23,15 @@ Newest entries first.
 - **Who it helps:** probably every Chalkline course.
 - **AI assistant:** Claude
 
+## 2026-11-25: Slide Annotation Tool (`Annotate` / Key `A`) Matching Packet Annotations
+- **Asked for:** "Create a tool for annotating slides similar to the annotation tool for the packets."
+- **Why:** To allow teachers to draw, highlight, type text, erase, undo, and clear annotations directly on Reveal.js slides with the same floating pen bar and per-slide persistence as the PDF packet viewer.
+- **Changed:**
+  - `_extensions/chalkline/toolbox/tools/annotate.js` — new classroom toolbox tool (`Annotate`, shortcut `A`) with Hand (drawing off), Red/Blue/Green/Black pens, Highlighter, Text tool (`T`), Eraser, Undo, and Clear, rendering onto a high-DPI canvas locked to `.reveal .slides` (`1050×700`) and saved per slide in `localStorage`.
+  - `_extensions/chalkline/filter.lua`, `_extensions/chalkline/toolbox/toolbox.js` — registered `annotate.js` in the classroom toolbox (`This unit` menu group, next to `Vocab` and `Packet`) and connected `"Reset for the next class…"` to clear slide pen marks.
+- **Who it helps:** Probably every Chalkline course.
+- **AI assistant:** Antigravity
+
 ## 2026-11-23: Closeable Slide Countdown Timer & Per-Document Packet Overlay Selector
 - **Asked for:** "Check the packet attachment, the ancient egypt (most recent g6 version) does not show up in the overlay. Furthermore, I want the ability to close the built in timer."
 - **Why:** In multi-lesson units, the P-key Packet overlay only showed the combined unit packet starting at Page 1 (Mesopotamia) with no way to jump directly to or select the Ancient Egypt Reading Booklet & Activity Packet; and the built-in `{{< timer N >}}` slide widget had no close/dismiss button.
