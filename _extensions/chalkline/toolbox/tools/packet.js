@@ -77,6 +77,23 @@
         } });
       head.append(key);
     }
+    const fullBtn = h("button", {
+      class: "ui-btn ui-small ct-packet-full",
+      title: "Pop out packet full screen with annotation tools",
+      onclick: function () {
+        const u = units.find(function (x) { return x.id === unit; }) || units[0];
+        const pdfPath = selectedPdf || u.packet;
+        const itemObj = (u.items || []).find(function (it) { return it.pdf === pdfPath; });
+        const label = itemObj ? itemObj.title : (u.title + (teacher ? " · Teacher edition" : " · Packet"));
+        const src = new URL(resolveSrc(pdfPath), document.baseURI).href;
+        if (window.PdfViewer && window.PdfViewer.openPopup) {
+          window.PdfViewer.openPopup(src, label, 1, true);
+        } else {
+          window.open(src, "_blank", "noopener");
+        }
+      }
+    }, icon("maximize"), h("span", { text: " Full screen" }));
+    head.append(fullBtn);
     const pages = h("div", { class: "ct-packet-pages ct-nodrag" });
     body.append(head, pages);
 

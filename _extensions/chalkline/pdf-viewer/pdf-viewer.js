@@ -566,7 +566,8 @@ class Gallery {
     this.thumbs = [];
     const head = el("div", "pdfv-bar");
     this.count = el("span", "pdfv-count");
-    head.append(el("span", "pdfv-title", this.title), this.count, downloadMenu(() => this.url));
+    const fullBtn = button("big", "Full screen pop-out", () => popup.open(this.url, this.title, 1, true));
+    head.append(el("span", "pdfv-title", this.title), this.count, fullBtn, downloadMenu(() => this.url));
     root.replaceChildren(this.strip, head);
   }
   async start() {
@@ -603,13 +604,15 @@ const popup = {
     this.count = el("span", "pdfv-count");
     this.prev = button("prev", "Previous page", () => this.go(this.n - 1));
     this.next = button("next", "Next page", () => this.go(this.n + 1));
+    this.fullBtn = button("big", "Toggle full screen", () => this.toggleFull());
+    this.tabBtn = button("open", "Pop out in new tab", () => { if (this.url) window.open(this.url, "_blank", "noopener"); });
     const head = el("div", "pdfv-bar pdfv-head");
-    head.append(this.title, this.prev, this.count, this.next, button("close", "Close (Esc)", () => this.close()));
+    head.append(this.title, this.prev, this.count, this.next, this.fullBtn, this.tabBtn, button("close", "Close (Esc)", () => this.close()));
     this.stage = el("div", "pdfv-stage");
     this.page = new PageView(null, this);
     this.stage.append(this.page.el);
-    head.insertBefore(zoomBar(this), head.lastChild);
-    head.insertBefore(downloadMenu(() => this.url), head.lastChild);
+    head.insertBefore(zoomBar(this), this.fullBtn);
+    head.insertBefore(downloadMenu(() => this.url), this.fullBtn);
     const grip = el("div", "pdfv-grip");
     grip.title = "Drag to resize";
     root.append(head, penBar(this), this.stage, grip);
@@ -664,13 +667,16 @@ const popup = {
       e.stopImmediatePropagation();   // reveal.js doesn't change slides meanwhile
     }, true);
   },
-  async open(url, title, n) {
+  async open(url, title, n, fullscreen = false) {
     if (!this.root) this.build();
     const root = this.root;
     if (!this.isOpen) {   // large and in the middle each time it opens
       const h = innerHeight * 0.9, w = Math.min(innerWidth * 0.94, h * 0.8);
       Object.assign(root.style, { width: w + "px", height: h + "px", left: (innerWidth - w) / 2 + "px", top: (innerHeight - h) / 2 + "px" });
     }
+    this.isFull = !!fullscreen;
+    root.classList.toggle("pdfv-fullscreen", this.isFull);
+    if (this.fullBtn) this.fullBtn.setAttribute("aria-pressed", String(this.isFull));
     // it sits outside the slides, so borrow their font
     root.style.fontFamily = getComputedStyle(document.querySelector(".reveal") || document.body).fontFamily;
     root.classList.add("pdfv-open");
@@ -680,9 +686,17 @@ const popup = {
     this.doc = await loadPdf(url);
     this.go(n);
   },
+  toggleFull() {
+    if (!this.root) return;
+    this.isFull = !this.isFull;
+    this.root.classList.toggle("pdfv-fullscreen", this.isFull);
+    if (this.fullBtn) this.fullBtn.setAttribute("aria-pressed", String(this.isFull));
+    this.go(this.n);
+  },
   close() {
     this.isOpen = false;
-    this.root.classList.remove("pdfv-open");
+    this.isFull = false;
+    this.root.classList.remove("pdfv-open", "pdfv-fullscreen");
   },
   async go(n) {
     if (!this.doc || !this.isOpen) return;
@@ -724,7 +738,10 @@ if (PRINT || !("IntersectionObserver" in window)) {
 }
 
 // Boxes added later (the classroom toolbox's Packet) start through this
-window.PdfViewer = { start: start };
+window.PdfViewer = {
+  start: start,
+  openPopup: (url, title, n = 1, fullscreen = true) => popup.open(url, title, n, fullscreen),
+};
 document.dispatchEvent(new Event("pdf-viewer-ready"));
 
 // Redraw sharp after the window (and so reveal.js's slide scale) changes size

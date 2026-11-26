@@ -23,6 +23,15 @@ Newest entries first.
 - **Who it helps:** probably every Chalkline course.
 - **AI assistant:** Claude
 
+## 2026-11-26: Full Screen Pop-Out Button in Packet Overlay & PDF Viewer Popup
+- **Asked for:** "Can a full screen pop out button be added to the packet overlay?"
+- **Why:** To let teachers pop out the currently selected packet from the `P`-key sidebar directly into a full-screen interactive PDF viewer (with pens, zoom, page navigation, and new-tab pop-out).
+- **Changed:**
+  - `_extensions/chalkline/toolbox/tools/packet.js` — added a `⛶ Full screen` button (`.ct-packet-full`) in the Packet sidebar header that opens the selected packet directly in the full-screen PDF viewer popup.
+  - `_extensions/chalkline/pdf-viewer/pdf-viewer.js`, `_extensions/chalkline/pdf-viewer/pdf-viewer.css` — added `window.PdfViewer.openPopup(url, title, n, fullscreen)`, a `⛶` full-screen button in the gallery bar, a `⛶` full-screen toggle button and `↗` pop-out-in-new-tab button in the popup header, and `.pdfv-popup.pdfv-fullscreen` styling above toolbox sidebars (`z-index: 99950`).
+- **Who it helps:** Probably every Chalkline course.
+- **AI assistant:** Antigravity
+
 ## 2026-11-25: Slide Annotation Tool (`Annotate` / Key `A`) Matching Packet Annotations
 - **Asked for:** "Create a tool for annotating slides similar to the annotation tool for the packets."
 - **Why:** To allow teachers to draw, highlight, type text, erase, undo, and clear annotations directly on Reveal.js slides with the same floating pen bar and per-slide persistence as the PDF packet viewer.
