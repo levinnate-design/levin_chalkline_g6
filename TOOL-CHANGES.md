@@ -29,6 +29,7 @@ Newest entries first.
 - **Changed:**
   - `_extensions/chalkline/toolbox/tools/packet.js` — added a `⛶ Full screen` button (`.ct-packet-full`) in the Packet sidebar header that opens the selected packet directly in the full-screen PDF viewer popup.
   - `_extensions/chalkline/pdf-viewer/pdf-viewer.js`, `_extensions/chalkline/pdf-viewer/pdf-viewer.css` — added `window.PdfViewer.openPopup(url, title, n, fullscreen)`, a `⛶` full-screen button in the gallery bar, a `⛶` full-screen toggle button and `↗` pop-out-in-new-tab button in the popup header, and `.pdfv-popup.pdfv-fullscreen` styling above toolbox sidebars (`z-index: 99950`).
+  - `_extensions/chalkline/down-arrow.html` — added `setupVerticalSubslides()` so any slide tagged `{.subslide}` automatically nests vertically underneath the preceding slide and displays the bouncing `↓` down-arrow button.
 - **Who it helps:** Probably every Chalkline course.
 - **AI assistant:** Antigravity
 

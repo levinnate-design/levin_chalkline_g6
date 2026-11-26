@@ -1,7 +1,10 @@
 <!--
-  Down arrow for reveal.js slides: when the slide has another slide below it (a column of
-  slides: a # heading with ## slides under it), a bouncing ↓ shows at the bottom of the screen.
-  Click it or press ↓ to go down. Added to every deck by filter.lua; turn off with `down-arrow: false`.
+  Down arrow & vertical subslides (.subslide) for reveal.js slides:
+  - Any slide marked `{.subslide}` (e.g. `## Title {.subslide}`) is nested vertically under the
+    preceding slide so pressing ↓ (or clicking the bouncing blue ↓ button) drills down to it, while
+    pressing → advances to the next horizontal topic.
+  - When a slide has another slide below it, a bouncing ↓ shows at the bottom of the screen.
+  Added to every deck by filter.lua; turn off with `down-arrow: false`.
 -->
 <style>
   #down-hint {
@@ -33,6 +36,31 @@
 
 <script>
 (function () {
+  function setupVerticalSubslides() {
+    const container = document.querySelector(".reveal .slides");
+    if (!container) return;
+    const subs = Array.from(container.querySelectorAll(":scope > section.subslide"));
+    if (!subs.length) return;
+    subs.forEach(function (sub) {
+      const prev = sub.previousElementSibling;
+      if (!prev) return;
+      if (prev.classList.contains("stack")) {
+        prev.appendChild(sub);
+      } else {
+        const stack = document.createElement("section");
+        stack.className = "stack";
+        container.insertBefore(stack, prev);
+        stack.appendChild(prev);
+        stack.appendChild(sub);
+      }
+    });
+    if (window.Reveal && Reveal.isReady && Reveal.isReady() && Reveal.sync) {
+      Reveal.sync();
+    }
+  }
+
+  setupVerticalSubslides();
+
   // Speaker view shows slide previews with "receiver" in the address; the PDF export uses print-pdf.
   if (/[?&](receiver|print-pdf)/.test(window.location.search) || !window.Reveal) return;
   const hint = document.createElement("button");
@@ -45,6 +73,7 @@
   hint.addEventListener("click", function () { hint.blur(); Reveal.down(); });
   document.body.appendChild(hint);
   function update() {
+    setupVerticalSubslides();
     hint.hidden = !(Reveal.availableRoutes().down) || Reveal.isOverview();
   }
   Reveal.on("ready", update);

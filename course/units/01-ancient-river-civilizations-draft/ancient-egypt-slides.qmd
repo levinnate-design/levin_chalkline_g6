@@ -288,13 +288,58 @@ How do Egyptian writing and primary sources help historians understand Ancient E
 
 ## Activity 3.2: "Gift of the Nile" · [段落写作 (p. 5)]{.zh}
 
-1. **Main Idea:** Ancient Egypt is called the "Gift of the Nile" because ______.
-2. **Geography:** Every summer, the Nile ______ and left behind ______.
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card}
+1. **Main Idea:** Egypt is the "Gift of the Nile" because ______.
+2. **Geography:** Every summer, the Nile ______ and left ______.
 3. **Invention:** To track the ______, Egyptians invented ______.
 4. **Writing:** Along the river, Egyptians used ______ to make ______.
-5. **Conclusion:** In summary, without the Nile River, Ancient Egypt ______.
+5. **Conclusion:** Without the Nile, Ancient Egypt ______.
+:::
+:::
 
+::: {.column width="38%"}
 {{< timer 8 >}}
+:::
+::::
+
+::: {.card}
+**📚 Bilingual Vocabulary Bank · [双语核心词库 (↓ Press Down for EN/CN Frames)]{.zh}** \
+🌊 **flooded predictably** (规律泛滥) · 🌱 **fertile {{< vocab "silt" text="silt" >}}** (肥沃淤泥) · ☀️ **365-day solar calendar** (太阳历) · 📜 **{{< vocab "papyrus" text="papyrus" >}} paper** (纸莎草纸) · ✏️ **{{< vocab "hieroglyphics" text="hieroglyphics" >}}** (象形文字) · 🏛️ **thrived 3,000 years** (繁荣三千年)
+:::
+
+## Activity 3.2: EN/CN Frames · [双语写作支架 (p. 5)]{.zh} {.subslide}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card}
+**1. Main Idea · [中心句]{.zh}** \
+Ancient Egypt is called the "Gift of the Nile" because **the river gave water and rich soil**. \
+*([古埃及被称为“尼罗河的赠礼”，因为河流提供了水源与肥沃土壤。]{.zh})*
+
+**2. Geography · [地理细节]{.zh}** \
+Every summer, the Nile **flooded predictably** and left behind **fertile black {{< vocab "silt" text="silt" >}}**. \
+*([每年夏天，尼罗河规律泛滥，并留下肥沃的黑色淤泥。]{.zh})*
+
+**3. Invention · [科学成就]{.zh}** \
+To track the **annual floods**, Egyptians invented **the 365-day solar calendar**. \
+*([为了追踪洪水周期，古埃及人发明了365天太阳历。]{.zh})*
+:::
+:::
+
+::: {.column width="50%"}
+::: {.card}
+**4. Writing & Culture · [文化成就]{.zh}** \
+Along the river, Egyptians used **{{< vocab "papyrus" text="papyrus" >}} reeds** to make **paper** for **{{< vocab "hieroglyphics" text="hieroglyphics" >}}**. \
+*([在河畔，古埃及人用纸莎草制作纸张来书写象形文字。]{.zh})*
+
+**5. Conclusion · [总结句]{.zh}** \
+In summary, without the Nile River, Ancient Egypt **could not survive in the desert for 3,000 years**. \
+*([总之，没有尼罗河，古埃及文明就无法在沙漠中延续三千年。]{.zh})*
+:::
+:::
+::::
 
 ## Exit Ticket ET-3 & Rubric · [检测与标准 (p. 6)]{.zh}
 
