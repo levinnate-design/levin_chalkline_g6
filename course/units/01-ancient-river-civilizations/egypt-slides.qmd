@@ -289,20 +289,54 @@ How do Egyptian writing and primary sources help historians understand Ancient E
 ## Video: Rosetta Stone · [罗塞塔石碑 (p. 5)]{.zh}
 
 :::: {.columns}
-::: {.column width="52%"}
-{{< video https://www.youtube.com/watch?v=Z8dZSySRX_g width="500" height="281" >}}
+::: {.column width="50%"}
+{{< video https://www.youtube.com/watch?v=Z8dZSySRX_g width="480" height="270" >}}
+
+::: {.card}
+![](images/RIV-025.svg){height="22px"} **3 Scripts · [三种文字]{.zh}:** \
+🦅 Hieroglyphics (神圣象形) · ✍️ Demotic (日常文) · 🏛️ Greek (希腊文)
+:::
 :::
 
-::: {.column width="48%"}
+::: {.column width="50%"}
 ::: {.card}
-**Guiding Questions · [视频引导问题]{.zh}**
+**Guiding Questions · [视频引导问题 (↓ Frames)]{.zh}**
 
-1. **Why were there 3 languages on the {{< vocab "Rosetta Stone" text="Rosetta Stone" >}}?** \
+1. 🗣️📜 **Why were there 3 languages on the {{< vocab "Rosetta Stone" text="Rosetta Stone" >}}?** \
    *([为什么罗塞塔石碑上刻有三种语言/文字？]{.zh})*
-2. **What facts did the Rosetta Stone tell historians about Egypt?** \
+2. 👑⚖️ **What facts did the Rosetta Stone tell historians about Egypt?** \
    *([罗塞塔石碑告诉了历史学家哪些关于埃及的事实？]{.zh})*
-3. **Why was the writing on the Rosetta Stone so important to understanding history?** \
+3. 🔑📖 **Why was the writing on the Rosetta Stone so important to understanding history?** \
    *([为什么石碑上的文字对理解历史如此重要？]{.zh})*
+:::
+:::
+::::
+
+## Rosetta Stone: Frames · [罗塞塔石碑答题支架 (p. 5)]{.zh} {.subslide}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.card}
+**1️⃣ 🗣️📜 Why 3 Languages? · [为何有三种文字？]{.zh}** \
+There were **3 scripts** (🦅 **{{< vocab "hieroglyphics" text="hieroglyphics" >}}**, ✍️ **demotic**, and 🏛️ **Ancient Greek**) so that **priests, officials, and Greek rulers** could all read the king's decree. \
+*([石碑刻有三种文字，以便祭司、埃及官员与希腊统治者都能读懂国王诏书。]{.zh})*
+
+**2️⃣ 👑⚖️ What Facts About Egypt? · [揭示了哪些史实？]{.zh}** \
+It recorded **King Ptolemy V's royal laws, temple taxes, and priests' honors**, showing how Egypt was governed. \
+*([记录了国王托勒密五世的法令、神庙税收与祭司荣誉，展现埃及的统治方式。]{.zh})*
+:::
+:::
+
+::: {.column width="50%"}
+::: {.card}
+**3️⃣ 🔑📖 Why So Important? · [为何对历史如此重要？]{.zh}** \
+Because scholars could read 🏛️ **Ancient Greek**, **Champollion** used the {{< vocab "Rosetta Stone" text="Rosetta Stone" >}} as a 🔑 **key to unlock {{< vocab "hieroglyphics" text="hieroglyphics" >}}** in 1822—letting us read 3,000 years of Egyptian history! \
+*([学者借助古希腊文，于1822年以此石碑为钥匙破译了象形文字，让世人得以读懂三千年古埃及历史！]{.zh})*
+:::
+
+::: {.card}
+![](images/RIV-023.svg){height="22px"} **Word Bank · [关键词库]{.zh}:** \
+🦅 **hieroglyphics** · 🏛️ **Ancient Greek** · 👑 **royal decree (国王诏书)** · 🔑 **unlock / decipher (破译)**
 :::
 :::
 ::::
