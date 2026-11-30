@@ -286,6 +286,27 @@ How do Egyptian writing and primary sources help historians understand Ancient E
 
 {{< timer 3 >}}
 
+## Video: Rosetta Stone · [罗塞塔石碑 (p. 5)]{.zh}
+
+:::: {.columns}
+::: {.column width="52%"}
+{{< video https://www.youtube.com/watch?v=Z8dZSySRX_g width="500" height="281" >}}
+:::
+
+::: {.column width="48%"}
+::: {.card}
+**Guiding Questions · [视频引导问题]{.zh}**
+
+1. **Why were there 3 languages on the {{< vocab "Rosetta Stone" text="Rosetta Stone" >}}?** \
+   *([为什么罗塞塔石碑上刻有三种语言/文字？]{.zh})*
+2. **What facts did the Rosetta Stone tell historians about Egypt?** \
+   *([罗塞塔石碑告诉了历史学家哪些关于埃及的事实？]{.zh})*
+3. **Why was the writing on the Rosetta Stone so important to understanding history?** \
+   *([为什么石碑上的文字对理解历史如此重要？]{.zh})*
+:::
+:::
+::::
+
 ## Activity 3.2: "Gift of the Nile" · [段落写作 (p. 5)]{.zh}
 
 :::: {.columns}
