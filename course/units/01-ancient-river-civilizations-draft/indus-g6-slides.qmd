@@ -129,32 +129,32 @@ GQ 4 What evidence shows the Harappan cities were planned?
 Cities also stood on brick platforms above floods.  Image: McDougal Littell, World History: Patterns of Interaction.
 :::
 
-## Plumbing & Sewers at Mohenjo-Daro 摩亨佐-达罗的排水与下水道
+## Plumbing & Sewers 排水与下水道 {.smaller}
 
 :::: {.columns}
-::: {.column width="55%"}
+::: {.column width="58%"}
 
 **Private Bathrooms 私人浴室**  
-[Almost every house had a bathroom and toilet. | 几乎每户都有浴室和厕所。]{.bi}
+[Almost every house had a bathroom. | 几乎每户都有浴室。]{.bi}
 
 **Underground Sewers 地下下水道**  
-[Brick sewers ran under streets, with manholes. | 街下有砖砌下水道和检修孔。]{.bi}
+[Brick sewers ran under the streets. | 街下有砖砌下水道。]{.bi}
 
 **Proof 证据**  
-[City-wide plumbing shows a strong, organized government. | 全城排水系统说明政府组织严密。]{.bi}
+[City-wide plumbing shows organized government. | 全城排水说明政府严密。]{.bi}
 
 :::
-::: {.column width="45%"}
+::: {.column width="42%"}
 
-![](indus-g6-images/plumbing.png){height="260px"}
+![](indus-g6-images/plumbing.png){height="200px"}
 :::
 ::::
 
-::: {.callout-note title="Guiding Question 引导问题"}
-GQ 5 What does the plumbing tell us about the Harappan government?  
+::: {.callout-note title="GQ 5 引导问题"}
+What does the plumbing tell us about the Harappan government?  
 排水系统说明哈拉帕政府有什么特点？
 
-**Sentence Frame 句型:** Almost every house had a ______ connected to ______ under the streets. This shows ________.  
+**Frame 句型:** Almost every house had a ______ connected to ______ under the streets. This shows ________.  
 几乎每户都有______，连接街下的______。这说明______。
 :::
 
