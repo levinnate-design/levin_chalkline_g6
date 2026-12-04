@@ -96,37 +96,37 @@ GQ 3 How did the monsoons both help and hurt farmers?
 Image: McDougal Littell, World History: Patterns of Interaction.
 :::
 
-## Planned Cities: Harappa & Mohenjo-Daro 规划城市：哈拉帕与摩亨佐-达罗（约前2500年）
+## Planned Cities 规划城市 {.smaller}
 
 :::: {.columns}
-::: {.column width="55%"}
+::: {.column width="58%"}
 
 **Grid Streets 网格街道**  
-[Streets crossed at 90°, unlike Mesopotamia’s winding alleys. | 街道呈直角相交，不像美索不达米亚的弯曲街巷。]{.bi}
+[Streets crossed at 90°. | 街道呈直角相交。]{.bi}
 
 **Standard Bricks 标准砖**  
-[Same-size baked bricks show a strong government. | 统一的烘烧砖说明政府强大。]{.bi}
+[Same-size baked bricks. | 统一的烘烧砖。]{.bi}
 
 **Citadel 城堡**  
-[A fortified citadel guarded the Great Bath and granary. | 设防城堡保护大浴场与谷仓。]{.bi}
+[A fortified hill guarded the Great Bath. | 设防高地保护大浴场。]{.bi}
 
 :::
-::: {.column width="45%"}
+::: {.column width="42%"}
 
-![](indus-g6-images/citadel.png){height="260px"}
+![](indus-g6-images/citadel.png){height="200px"}
 :::
 ::::
 
-::: {.callout-note title="Guiding Question 引导问题"}
-GQ 4 What evidence shows the Harappan cities were planned?  
+::: {.callout-note title="GQ 4 引导问题"}
+What evidence shows the Harappan cities were planned?  
 什么证据说明哈拉帕城市经过规划？
 
-**Sentence Frame 句型:** One proof is the ______ system (streets cross at ___°). Another is ______ bricks. A third is the ______.  
+**Frame 句型:** One proof is the ______ system (streets cross at ___°). Another is ______ bricks. A third is the ______.  
 一项证据是______系统（街道呈___°相交）；另一项是______砖；第三项是______。
 :::
 
 ::: notes
-Cities also stood on brick platforms above floods.  Image: McDougal Littell, World History: Patterns of Interaction.
+Harappa and Mohenjo-Daro, c. 2500 B.C. Streets crossed at 90°, unlike Mesopotamia's winding alleys. Same-size baked bricks show a strong government. A fortified citadel guarded the Great Bath and granary. Cities also stood on brick platforms above floods. Image: McDougal Littell, World History: Patterns of Interaction.
 :::
 
 ## Plumbing & Sewers 排水与下水道 {.smaller}
