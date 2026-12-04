@@ -1,7 +1,9 @@
 ---
 title: "Indus Valley: Geography, Cities & Decline 印度河流域"
+short-title: "Indus Valley Slides (G6)"
+unit: "01-draft"
 type: slides
-order: 12
+order: 50
 audience: [teacher, student]
 description: "Grade 6 bilingual deck: geography, monsoons, planned cities, plumbing, trade and seals, and decline. One guiding question and sentence frame per slide, matched to the reading packet."
 format:
