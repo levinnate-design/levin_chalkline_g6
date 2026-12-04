@@ -185,11 +185,14 @@ PDF_SHORTCODE = re.compile(r'(\{\{<\s*pdf\s+")(?!/)([^"]+)(")')
 
 def root_relative_pdfs(build):
     """In the scratch copy, turn {{< pdf "sheet.pdf" >}} into {{< pdf "/course/.../sheet.pdf" >}}.
-    A book renders as one document, so the shortcode can't tell which folder a chapter is in."""
+    A book renders as one document, so the shortcode can't tell which folder a chapter is in.
+    Also strip title/subtitle from layout: pdf wrapper chapters so the book doesn't add an extra heading page."""
     for qmd in (build / "course").rglob("*.qmd"):
         text = qmd.read_text(encoding="utf-8")
         folder = qmd.parent.relative_to(build).as_posix()
         fixed = PDF_SHORTCODE.sub(lambda m: f"{m[1]}/{folder}/{m[2]}{m[3]}", text)
+        if re.search(r"^layout:\s*pdf\s*$", fixed, re.M):
+            fixed = re.sub(r"^(title|subtitle):.*\n", "", fixed, flags=re.M)
         if fixed != text:
             qmd.write_text(fixed, encoding="utf-8")
 

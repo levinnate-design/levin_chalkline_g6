@@ -323,6 +323,11 @@
     }
     if poster-center { block(height: 100%, width: 100%, align(horizon, doc)) } else { doc }
 
+  // --- Full-bleed embedded PDF layout (layout: pdf) ------------------------
+  } else if layout == "pdf" {
+    set page(margin: 0pt, header: none, footer: none)
+    doc
+
   // --- Playful layout (layout: playful) -------------------------------------
   // For younger students: handwriting fonts, a hand-drawn double frame, a dashed "cloud" title,
   // a big Name line, and room to work. Teacher copies still get the orange corner tab.

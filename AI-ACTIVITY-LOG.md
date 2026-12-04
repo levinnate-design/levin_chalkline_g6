@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-04 13:41] COMPLETED — Publish Indus G6 slides + reading packet to live G6 site
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** course/units/01-ancient-river-civilizations-draft/indus-g6-*, _extensions/chalkline/typst/typst-template.typ, _extensions/chalkline/scripts/packets.py, TOOL-CHANGES.md
+- **Notes:** Cherry-picked the 4 Indus commits onto origin/main plus the layout: pdf tool hunks from 8a9a043 and pushed. The 13 Egypt/tool commits (Nov 6-30) are still local only.
 ### [2026-12-04 03:13] COMPLETED — Indus G6 bilingual slides + 3-page reading packet (Draft unit)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED

@@ -16,6 +16,14 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-04: Publish `layout: pdf` support ahead of the Egypt work
+- **Asked for:** "Push the recent updates to Indus to G6 Chalkline (live)", only the Indus commits.
+- **Why:** the Indus G6 handout uses `layout: pdf`. Without it, its printable PDF had a blank title page and the site header/footer over the packet pages.
+- **Changed:** `_extensions/chalkline/typst/typst-template.typ` and `_extensions/chalkline/scripts/packets.py`: the same `layout: pdf` hunks as the local Antigravity commit 8a9a043 (full-bleed embedded PDFs, no extra chapter heading in packets), published on their own.
+- **Who it helps:** probably every Chalkline course.
+- **AI assistant:** Claude
+
+
 ## 2026-11-02: Slide Design Constraints & Image Layout Clamping (1050x700 Canvas)
 - **Asked for:** "Enact those 4 constraints."
 - **Why:** To eliminate vertical overflow, image blowouts, dark-on-dark contrast failures, and broken slide layouts across all slide decks created or edited by AI assistants.
