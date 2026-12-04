@@ -1,0 +1,227 @@
+---
+title: "Indus Valley: Geography, Cities & Decline 印度河流域"
+type: slides
+order: 12
+audience: [teacher, student]
+description: "Grade 6 bilingual deck: geography, monsoons, planned cities, plumbing, trade and seals, and decline. One guiding question and sentence frame per slide, matched to the reading packet."
+format:
+  revealjs: default
+---
+
+## The Indus Valley Civilization 印度河流域文明
+
+[Grade 6 Social Studies | 六年级社会学科]{.bi}
+
+Big Question: How did geography shape the Indus cities, and what happened to them?
+
+核心问题：地理如何塑造了印度河城市？它们后来怎样了？
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 1 Where was the Indus Valley civilization, and what were its two largest cities?  
+印度河流域文明位于哪里？它最大的两座城市是什么？
+
+**Sentence Frame 句型:** It began around ______ B.C. on the ____________. Its largest cities were ________ and ________.  
+约在公元前______年兴起于__________。最大的两座城市是______和______。
+:::
+
+::: notes
+Roadmap: geography, monsoons, planned cities, plumbing, trade and seals, decline. GQ numbers match the handout. Image: McDougal Littell, World History: Patterns of Interaction.
+:::
+
+## Geography: Mountains, Rivers & Plains 地理：山脉、河流与平原
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Mountain Wall 山脉屏障**  
+[Himalayas and Hindu Kush wall it off. | 喜马拉雅山等高山把它隔开。]{.bi}
+
+**Two Rivers 两条大河**  
+[Indus flows southwest; Ganges flows east. | 印度河向西南流，恒河向东流。]{.bi}
+
+**Plain & Plateau 平原与高原**  
+[Rich silt in the north; dry Deccan south. | 北部淤泥肥沃，南部德干高原干旱。]{.bi}
+
+:::
+::: {.column width="45%"}
+
+![](indus-g6-images/map.png){height="260px"}
+:::
+::::
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 2 How did mountains and rivers shape the Indus Valley?  
+山脉与河流如何塑造了印度河流域？
+
+**Sentence Frame 句型:** The ______ and ______ mountains separate the subcontinent. Snow feeds the ______ and ______ rivers, so ________.  
+______和______山脉隔开次大陆。融雪滋养______河和______河，所以______。
+:::
+
+::: notes
+Image: McDougal Littell, World History: Patterns of Interaction.
+:::
+
+## Monsoons: A Gift and a Danger 季风：恩赐与危险
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Winter 冬季 · Oct–Feb**  
+[Northeast wind: cool, dry, little rain. | 东北风：凉爽干燥，少雨。]{.bi}
+
+**Summer 夏季 · Jun–Oct**  
+[Southwest wind: heavy rain for crops. | 西南风：带来农作物所需的大雨。]{.bi}
+
+**Danger 风险**  
+[Too little rain: drought. Too much: floods. | 雨太少：干旱；雨太多：洪灾。]{.bi}
+
+:::
+::: {.column width="45%"}
+
+![](indus-g6-images/map.png){height="260px"}
+:::
+::::
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 3 How did the monsoons both help and hurt farmers?  
+季风如何既帮助又伤害了农民？
+
+**Sentence Frame 句型:** Summer rain helped because ________, but too little caused ______ and too much caused ______.  
+夏季雨水有益，因为______；雨太少导致______，太多导致______。
+:::
+
+::: notes
+Image: McDougal Littell, World History: Patterns of Interaction.
+:::
+
+## Planned Cities: Harappa & Mohenjo-Daro 规划城市：哈拉帕与摩亨佐-达罗（约前2500年）
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Grid Streets 网格街道**  
+[Streets crossed at 90°, unlike Mesopotamia’s winding alleys. | 街道呈直角相交，不像美索不达米亚的弯曲街巷。]{.bi}
+
+**Standard Bricks 标准砖**  
+[Same-size baked bricks show a strong government. | 统一的烘烧砖说明政府强大。]{.bi}
+
+**Citadel 城堡**  
+[A fortified citadel guarded the Great Bath and granary. | 设防城堡保护大浴场与谷仓。]{.bi}
+
+:::
+::: {.column width="45%"}
+
+![](indus-g6-images/citadel.png){height="260px"}
+:::
+::::
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 4 What evidence shows the Harappan cities were planned?  
+什么证据说明哈拉帕城市经过规划？
+
+**Sentence Frame 句型:** One proof is the ______ system (streets cross at ___°). Another is ______ bricks. A third is the ______.  
+一项证据是______系统（街道呈___°相交）；另一项是______砖；第三项是______。
+:::
+
+::: notes
+Cities also stood on brick platforms above floods.  Image: McDougal Littell, World History: Patterns of Interaction.
+:::
+
+## Plumbing & Sewers at Mohenjo-Daro 摩亨佐-达罗的排水与下水道
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Private Bathrooms 私人浴室**  
+[Almost every house had a bathroom and toilet. | 几乎每户都有浴室和厕所。]{.bi}
+
+**Underground Sewers 地下下水道**  
+[Brick sewers ran under streets, with manholes. | 街下有砖砌下水道和检修孔。]{.bi}
+
+**Proof 证据**  
+[City-wide plumbing shows a strong, organized government. | 全城排水系统说明政府组织严密。]{.bi}
+
+:::
+::: {.column width="45%"}
+
+![](indus-g6-images/plumbing.png){height="260px"}
+:::
+::::
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 5 What does the plumbing tell us about the Harappan government?  
+排水系统说明哈拉帕政府有什么特点？
+
+**Sentence Frame 句型:** Almost every house had a ______ connected to ______ under the streets. This shows ________.  
+几乎每户都有______，连接街下的______。这说明______。
+:::
+
+::: notes
+Image: McDougal Littell, World History: Patterns of Interaction.
+:::
+
+## Trade, Seals & the Unread Script 贸易、印章与尚未破译的文字
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Peaceful Traders 和平商人**  
+[Few weapons; they traded cotton and gems. | 武器很少；贸易棉布与宝石。]{.bi}
+
+**Seals in Sumer 苏美尔的印章**  
+[Seals found in Sumer prove trade. | 在苏美尔发现的印章证明了贸易。]{.bi}
+
+**Unread Script 未破译文字**  
+[About 400 symbols; no Rosetta Stone found. | 约400个符号；没有罗塞塔石碑。]{.bi}
+
+:::
+::: {.column width="45%"}
+
+![](indus-g6-images/seals.png){height="260px"}
+:::
+::::
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 6 How do we know the Harappans traded, even though we cannot read their writing?  
+我们读不懂文字，如何知道哈拉帕人进行贸易？
+
+**Sentence Frame 句型:** Harappan ______ were found in ______, which proves ______. We cannot read the writing because ______.  
+哈拉帕的______在______出土，证明了______。读不懂文字是因为______。
+:::
+
+::: notes
+Image: McDougal Littell, World History: Patterns of Interaction.
+:::
+
+## Decline of the Indus Cities 印度河城市的衰落（约前1750—前1500年）
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Earthquakes & Floods 地震与洪水**  
+[The Indus shifted; the Saraswati dried up. | 印度河改道，萨拉斯瓦蒂河干涸。]{.bi}
+
+**Soil Exhaustion 土壤耗竭**  
+[Over-farming reduced the food supply. | 过度耕种使粮食减少。]{.bi}
+
+**Aryan Migration 雅利安人迁入**  
+[Nomads entered India around 1500 B.C. | 约前1500年游牧民族迁入印度。]{.bi}
+
+:::
+::: {.column width="45%"}
+
+![](indus-g6-images/map.png){height="260px"}
+:::
+::::
+
+::: {.callout-note title="Guiding Question 引导问题"}
+GQ 7 What may have caused the Indus cities to decline?  
+印度河城市衰落的可能原因是什么？
+
+**Sentence Frame 句型:** Three possible causes: ______, ______ and ______. Historians say “possible” because ______.  
+三个可能的原因：______、______和______。史学家说“可能”，因为______。
+:::
+
+::: notes
+Historians still debate the causes.  Image: McDougal Littell, World History: Patterns of Interaction.
+:::

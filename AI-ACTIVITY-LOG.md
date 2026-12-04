@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-04 03:13] COMPLETED — Indus G6 bilingual slides + 3-page reading packet (Draft unit)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** course/units/01-ancient-river-civilizations-draft/indus-g6-slides.qmd, indus-g6-handout.qmd, indus-g6-reading-packet.pdf, indus-g6-images/; moved duplicates to _to_delete/
+- **Notes:** Local only, not committed or pushed to GitHub (per user). Not yet rendered.
 ### [2026-11-05 18:40] COMPLETED — Update G6 Mesopotamia draft slide deck to streamlined 18-slide 3-period lesson deck
 - **AI Assistant:** Antigravity
 - **Status:** COMPLETED
