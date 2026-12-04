@@ -8,6 +8,10 @@ audience: [teacher, student]
 description: "Grade 6 bilingual deck: geography, monsoons, planned cities, plumbing, trade and seals, and decline. One guiding question and sentence frame per slide, matched to the reading packet."
 format:
   revealjs: default
+title-slide-attributes:
+  data-background-color: "#003477"
+  data-background-image: indus-g6-images/map.png
+  data-background-opacity: "0.22"
 ---
 
 ## The Indus Valley Civilization 印度河流域文明
@@ -30,10 +34,10 @@ GQ 1 Where was the Indus Valley civilization, and what were its two largest citi
 Roadmap: geography, monsoons, planned cities, plumbing, trade and seals, decline. GQ numbers match the handout. Image: McDougal Littell, World History: Patterns of Interaction.
 :::
 
-## Geography: Mountains, Rivers & Plains 地理：山脉、河流与平原
+## Geography: Mountains, Rivers & Plains 地理：山脉、河流与平原 {.smaller}
 
 :::: {.columns}
-::: {.column width="55%"}
+::: {.column width="58%"}
 
 **Mountain Wall 山脉屏障**  
 [Himalayas and Hindu Kush wall it off. | 喜马拉雅山等高山把它隔开。]{.bi}
@@ -45,17 +49,17 @@ Roadmap: geography, monsoons, planned cities, plumbing, trade and seals, decline
 [Rich silt in the north; dry Deccan south. | 北部淤泥肥沃，南部德干高原干旱。]{.bi}
 
 :::
-::: {.column width="45%"}
+::: {.column width="42%"}
 
-![](indus-g6-images/map.png){height="260px"}
+![](indus-g6-images/map.png){height="200px"}
 :::
 ::::
 
-::: {.callout-note title="Guiding Question 引导问题"}
-GQ 2 How did mountains and rivers shape the Indus Valley?  
+::: {.callout-note title="GQ 2 引导问题"}
+How did mountains and rivers shape the Indus Valley?  
 山脉与河流如何塑造了印度河流域？
 
-**Sentence Frame 句型:** The ______ and ______ mountains separate the subcontinent. Snow feeds the ______ and ______ rivers, so ________.  
+**Frame 句型:** The ____ and ____ mountains separate the subcontinent. Snow feeds the ____ and ____, so ____.  
 ______和______山脉隔开次大陆。融雪滋养______河和______河，所以______。
 :::
 
@@ -162,10 +166,10 @@ What does the plumbing tell us about the Harappan government?
 Image: McDougal Littell, World History: Patterns of Interaction.
 :::
 
-## Trade, Seals & the Unread Script 贸易、印章与尚未破译的文字
+## Trade, Seals & the Unread Script 贸易、印章与尚未破译的文字 {.smaller}
 
 :::: {.columns}
-::: {.column width="55%"}
+::: {.column width="58%"}
 
 **Peaceful Traders 和平商人**  
 [Few weapons; they traded cotton and gems. | 武器很少；贸易棉布与宝石。]{.bi}
@@ -177,17 +181,17 @@ Image: McDougal Littell, World History: Patterns of Interaction.
 [About 400 symbols; no Rosetta Stone found. | 约400个符号；没有罗塞塔石碑。]{.bi}
 
 :::
-::: {.column width="45%"}
+::: {.column width="42%"}
 
-![](indus-g6-images/seals.png){height="260px"}
+![](indus-g6-images/seals.png){height="200px"}
 :::
 ::::
 
-::: {.callout-note title="Guiding Question 引导问题"}
-GQ 6 How do we know the Harappans traded, even though we cannot read their writing?  
+::: {.callout-note title="GQ 6 引导问题"}
+How do we know the Harappans traded, even though we cannot read their writing?  
 我们读不懂文字，如何知道哈拉帕人进行贸易？
 
-**Sentence Frame 句型:** Harappan ______ were found in ______, which proves ______. We cannot read the writing because ______.  
+**Frame 句型:** Harappan ____ were found in ____, which proves ____. We cannot read the writing because ____.  
 哈拉帕的______在______出土，证明了______。读不懂文字是因为______。
 :::
 
@@ -195,10 +199,10 @@ GQ 6 How do we know the Harappans traded, even though we cannot read their writi
 Image: McDougal Littell, World History: Patterns of Interaction.
 :::
 
-## Decline of the Indus Cities 印度河城市的衰落（约前1750—前1500年）
+## Decline of the Indus Cities 印度河城市的衰落（约前1750—前1500年） {.smaller}
 
 :::: {.columns}
-::: {.column width="55%"}
+::: {.column width="58%"}
 
 **Earthquakes & Floods 地震与洪水**  
 [The Indus shifted; the Saraswati dried up. | 印度河改道，萨拉斯瓦蒂河干涸。]{.bi}
@@ -210,17 +214,17 @@ Image: McDougal Littell, World History: Patterns of Interaction.
 [Nomads entered India around 1500 B.C. | 约前1500年游牧民族迁入印度。]{.bi}
 
 :::
-::: {.column width="45%"}
+::: {.column width="42%"}
 
-![](indus-g6-images/map.png){height="260px"}
+![](indus-g6-images/map.png){height="200px"}
 :::
 ::::
 
-::: {.callout-note title="Guiding Question 引导问题"}
-GQ 7 What may have caused the Indus cities to decline?  
+::: {.callout-note title="GQ 7 引导问题"}
+What may have caused the Indus cities to decline?  
 印度河城市衰落的可能原因是什么？
 
-**Sentence Frame 句型:** Three possible causes: ______, ______ and ______. Historians say “possible” because ______.  
+**Frame 句型:** Three possible causes: ______, ______ and ______. Historians say “possible” because ______.  
 三个可能的原因：______、______和______。史学家说“可能”，因为______。
 :::
 
