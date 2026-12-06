@@ -89,7 +89,8 @@ def main():
         return   # the student site's PDFs are already student editions
 
     wanted = [a for a in sys.argv[1:] if not a.startswith("--")]
-    files = [p for p in sorted((ROOT / "course").rglob("*.qmd")) if is_printable(p)]
+    files = [p for p in sorted((ROOT / "course").rglob("*.qmd")) if is_printable(p)
+             and "guide" not in p.relative_to(ROOT / "course").parts[:1]]   # the Chalkline guide is teacher-only, copied in at build time
     if wanted:
         files = [p for p in files if any(w in p.as_posix() for w in wanted)]
 

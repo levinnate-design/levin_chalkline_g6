@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 03:30] COMPLETED — Merge conflict-free upstream Chalkline v1.0.1 updates (branch upstream-v1.0.1-clean-merge, PR)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** _extensions/chalkline/, _quarto.yml, _quarto-teacher.yml, .gitignore, course/guide/_metadata.yml, scripts/student_copies.py, TOOL-CHANGES.md
+- **Notes:** Conflicting files and the packet kit held back for Nate's approval (classic-pdf: true). Full student and teacher renders checked; same PDFs as main.
 ### [2026-12-04 13:41] COMPLETED — Publish Indus G6 slides + reading packet to live G6 site
 - **AI Assistant:** Claude
 - **Status:** COMPLETED
