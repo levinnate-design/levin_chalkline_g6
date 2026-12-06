@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 06:07] COMPLETED — Visible Style button for slide theme (PR 2)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** _extensions/chalkline/scheme-picker.html, _extensions/chalkline/filter.lua, TOOL-CHANGES.md
+- **Notes:** Style button on both sites, remembers deck and all-decks choice in browser. Pushed to slides-john-style-popout (PR 2, unmerged).
 ### [2026-12-06 05:58] COMPLETED — Picture pop-out, slide fit, John's slide styles, slide formatting pass (PR)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED

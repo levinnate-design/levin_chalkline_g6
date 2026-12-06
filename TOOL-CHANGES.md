@@ -8,6 +8,13 @@ Newest entries first.
 
 <!-- Entries go below this line. Copy this template:
 
+## 2026-12-06: Visible "Style" button that remembers the slide theme
+- **Asked for:** "There's still no style button to use to set the slide theme."
+- **Why:** the colour-scheme palette was a faint icon, only on the teacher site, hidden under the clock, and forgot the choice on reload.
+- **Changed:** `_extensions/chalkline/scheme-picker.html`: labelled "Style" button above the clock; "Every slide" choices are remembered for the deck in this browser; new "Keep for all decks" makes a choice the default for every deck; Reset clears this deck's choice and the all-decks default. `_extensions/chalkline/filter.lua`: the palette shows on the student site too (still off with `palette: false`).
+- **Who it helps:** probably every Chalkline course (teachers who present from the public site).
+- **AI assistant:** Claude
+
 ## YYYY-MM-DD: short title
 - **Asked for:** what the teacher wanted, in their words if they gave them.
 - **Why:** the reason they gave, or "not given".

@@ -5,15 +5,18 @@
   slide. It only changes classes on the slides, the same ones you'd write in the file: {.scheme-night}.
   Nothing is saved; reload to undo, or press Reset. Copy gives the classes to paste onto a slide's title.
   On every deck in the teacher site (filter.lua); turn it off for a deck, or the course, with `palette: false`.
+  G6 change (2026-12-06): a labelled "Style" button, on the student site too, above the clock; "Every slide"
+  choices are remembered in this browser for the deck, and "Keep for all decks" makes them the default for
+  every deck in this browser. Reset clears both. The files are not changed.
 -->
 <style>
   /* the palette sits where the language switch was; the switch moves left to make room */
-  .bi-switch { right: 100px !important; }
-  .kit-style { position: fixed; top: 8px; right: 64px; z-index: 31; font: 600 14px/1 "Source Sans 3", system-ui, sans-serif; color: #52606D; }
+  .bi-switch { right: 150px !important; }
+  .kit-style { position: fixed; top: 8px; right: 64px; z-index: 100500; font: 600 14px/1 "Source Sans 3", system-ui, sans-serif; color: #52606D; }
   .kit-style > button {
     all: unset; box-sizing: border-box; display: inline-flex; align-items: center; justify-content: center;
-    width: 30px; height: 26px; border: 1px solid rgba(82, 96, 109, 0.45); border-radius: 999px;
-    background: rgba(255, 255, 255, 0.85); cursor: pointer; opacity: 0.4; transition: opacity 0.15s;
+    height: 26px; padding: 0 10px; gap: 5px; border: 1px solid rgba(82, 96, 109, 0.45); border-radius: 999px;
+    background: rgba(255, 255, 255, 0.9); cursor: pointer; opacity: 0.8; transition: opacity 0.15s; font-size: 13px;
   }
   .kit-style > button:hover, .kit-style > button:focus-visible, .kit-style.open > button { opacity: 1; color: #1F2933; }
   .kit-style > button:focus-visible { outline: 2px solid #0087ff; outline-offset: 1px; }
@@ -87,6 +90,15 @@
     '<circle cx="7.5" cy="10.5" r="1"/><circle cx="12" cy="7.5" r="1"/><circle cx="16.5" cy="10.5" r="1"/></svg>';
 
   var all = false;   // this slide, or every slide
+  // remembered choices (this browser only): this deck's, then the default for every deck
+  var KEY_DECK = "chalkline-style:" + location.pathname.replace(/[^/]*$/, "") + (location.pathname.split("/").pop() || "index.html");
+  var KEY_ALL = "chalkline-style:all-decks";
+  function load(k) { try { return JSON.parse(localStorage.getItem(k) || "null"); } catch (e) { return null; } }
+  function store(k, v) { try { if (v) localStorage.setItem(k, JSON.stringify(v)); else localStorage.removeItem(k); } catch (e) {} }
+  function deckChoice() {
+    var s = slides()[0] || Reveal.getCurrentSlide();
+    return { scheme: current(s, "scheme-"), look: current(s, "look-") };
+  }
   var saved = new Map();   // each slide's classes and background as the file made them, for Reset
 
   function slides() {
@@ -123,10 +135,12 @@
       // a slide with its own picture or video keeps it; the others get the new paper (schemes.html)
       if (window.ChalklineSchemes && !ChalklineSchemes.ownPicture(s)) ChalklineSchemes.paint(s);
     });
+    if (all) store(KEY_DECK, deckChoice());   // every slide: remembered for this deck
     Reveal.layout();
     draw();
   }
   function reset() {
+    store(KEY_DECK, null); store(KEY_ALL, null);
     var reveal = document.querySelector(".reveal");
     if (deckClass) reveal.classList.add(deckClass);
     deckClass = null;
@@ -167,6 +181,12 @@
       option("Every slide", all, function () { all = true; draw(); }),
       option("Reset", false, reset),
     ]);
+    var keep = option(load(KEY_ALL) ? "Kept for all decks ✓" : "Keep for all decks", false, function () {
+      if (all) store(KEY_ALL, deckChoice()); else { all = true; set("scheme-", scheme); set("look-", look); store(KEY_ALL, deckChoice()); }
+      draw();
+    });
+    keep.title = "Use this look in every deck (in this browser)";
+    panel.lastChild.append(keep);
     var classes = [scheme && ".scheme-" + scheme, look && ".look-" + look].filter(Boolean).join(" ");
     var code = document.createElement("div"); code.className = "kit-style-code";
     var c = document.createElement("code");
@@ -198,7 +218,7 @@
     box = document.createElement("div");
     box.className = "kit-style";
     var b = document.createElement("button");
-    b.type = "button"; b.innerHTML = PALETTE; b.title = "Try colour schemes (nothing is saved)";
+    b.type = "button"; b.innerHTML = PALETTE + "<span>Style</span>"; b.title = "Slide style: colours and looks";
     b.setAttribute("aria-label", b.title); b.setAttribute("aria-expanded", "false");
     b.addEventListener("click", function (e) { e.stopPropagation(); toggle(panel.hidden); });
     panel = document.createElement("div");
@@ -213,6 +233,15 @@
     document.querySelector(".reveal").append(box);
     document.addEventListener("click", function () { if (!panel.hidden) toggle(false); });
     Reveal.on("slidechanged", draw);
+    var choice = load(KEY_DECK) || load(KEY_ALL);   // a remembered look comes back on every slide
+    if (choice && (choice.scheme || choice.look)) {
+      var hadDeck = !!load(KEY_DECK);
+      all = true;
+      if (choice.scheme) set("scheme-", choice.scheme);
+      if (choice.look) set("look-", choice.look);
+      if (!hadDeck) store(KEY_DECK, null);   // following the all-decks default, not a choice for this deck
+      all = false;
+    }
   }
   if (Reveal.isReady()) start(); else Reveal.on("ready", start);
 })();
