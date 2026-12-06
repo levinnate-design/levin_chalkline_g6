@@ -1,326 +1,904 @@
 ---
-title: "Mesopotamia: The Land Between Two Rivers"
-subtitle: "美索不达米亚：两河之间的土地 · 40-Minute Lesson"
+title: "City-States in Mesopotamia"
+subtitle: "美索不达米亚的城邦 · 3-Period G6 Slide Deck"
+short-title: "Mesopotamia Slides (G6)"
 type: slides
-description: "Grade 6 lesson on Mesopotamian geography, Sumerian inventions (wheel and cuneiform), and King Hammurabi's Code, with Year 1 MYP scaffolding."
 order: 2
-audience: [teacher, student, parent]
-format: revealjs
+audience: [teacher, student]
+description: "Grade 6 EAL 3-period deck matched to the Mesopotamia Reading Booklet & Activity Packet: P1 Environment & City-States, P2 Sumerian Culture & Beliefs, P3 Empires & Hammurabi's Code. Exit Tickets ET-1/2/3 and a Challenge Corner each period."
+format:
+  revealjs:
+    slide-number: true
+    transition: slide
+    background-transition: fade
 title-slide-attributes:
   data-background-color: "#003477"
-  data-background-image: images/stele-of-hammurabi.png
-  data-background-opacity: "0.35"
+  data-background-image: images/meso-g6/fertile-crescent-2500bc.jpg
+  data-background-opacity: "0.2"
 ---
 
-```{python}
-import sys; sys.path.append("scripts")
-from vocab import load_unit, pick, card_grid
-terms = load_unit(1)
-```
+## Period 1: Environment & City-States {background-color="#003477"}
 
-# Chapter 1 · Mesopotamia 第1章 · 美索不达米亚 {background-color="#003477"}
-
-**Big Question · [核心问题]{.zh}:** Where were the world's first cities, and what did they invent? \
-*([世界上最早的城市在哪里？他们发明了什么？]{.zh})*
-
-## Today's Flow · [今日流程]{.zh} (40 min)
+[第 1 节：环境与城邦]{.zh}
 
 :::: {.columns}
-::: {.column width="50%"}
-### [Stage 1 & 2]{.label}
-1. **[Warm-up 导入 (5′)]{.bi}**
-   - Welcome & Map observation \
-     *([欢迎与地图观察]{.zh})*
-2. **[Direct Instruction 讲授 (15′)]{.bi}**
-   - Rivers, Sumerians & Hammurabi \
-     *([河流、苏美尔人与汉谟拉比]{.zh})*
-:::
-::: {.column width="50%"}
-### [Stage 3 & 4]{.label}
-3. **[Learning Activity 学习活动 (15′)]{.bi}**
-   - Packet Activities 1.1, 1.2 & 1.3 \
-     *([学习单活动 1.1、1.2、1.3]{.zh})*
-4. **[Closure 总结 (5′)]{.bi}**
-   - What I have learnt & Exit Ticket \
-     *([我学到了什么与当堂检测]{.zh})*
-:::
-::::
-
-::: notes
-**Teacher Pacing (40 min total):**
-- Stage 1 (5′): Map prompt & pair share to activate prior knowledge.
-- Stage 2 (15′): Deliver direct instruction in 3 short chunks (5′ each) interspersed with quick check-ins.
-- Stage 3 (15′): Students complete Activities 1.1–1.3 in their learning packets.
-- Stage 4 (5′): Choral read closure takeaways and collect packets for formative check.
-:::
-
-## Warm-up: Welcome to Mesopotamia! 导入：欢迎来到美索不达米亚！
-
-:::: {.columns}
-::: {.column width="50%"}
-![](images/fertile-crescent-map.png){fig-alt="Map of Fertile Crescent and Mesopotamia"}
-
-::: {.small-note}
-Figure 1 · The {{< vocab "Fertile Crescent" >}} and the two rivers.
-:::
-:::
-::: {.column width="50%"}
-Look at the map on your packet:
-
-- [Where is the green land? Why is it green? | 绿色的土地在哪里？它为什么是绿色的？]{.bi}
-
-::: {.callout-note title="Think & Turn and Talk · 思考与同桌讨论" icon=false}
-Turn to your partner and finish this sentence: \
-👉 **"I think people live near rivers because ________."** \
-*([我认为人们住在河边是因为 ________。]{.zh})*
-:::
-
-{{< timer 3 >}}
-:::
-::::
-
-::: notes
-**Stage 1 Look-Fors (MYP Criterion A: Vocab in Context):**
-- Prompt students to point with their fingers to the green arc on their packet map.
-- Sentence starter on board helps ELL students practice expressing cause-and-effect ("because it gives water/food/farming").
-:::
-
-## 1. The Land Between Two Rivers 两河之间的土地
-
-:::: {.columns}
-::: {.column width="48%"}
-![](images/fertile-crescent-map.png){fig-alt="Tigris and Euphrates Rivers flowing to Persian Gulf"}
-:::
-::: {.column width="52%"}
-- **[{{< vocab "Mesopotamia" >}} | 美索不达米亚]{.bi}**
-  - In Greek, it means *"the land between the rivers."* \
-    *([在希腊语中，意思是“两河之间的土地”。]{.zh})*
-
-- **[Two Big Rivers | 两条大河]{.bi}**
-  1. **Tigris River** *([底格里斯河]{.zh})*
-  2. **Euphrates River** *([幼发拉底河]{.zh})*
-
-- **[{{< vocab "Fertile Crescent" >}} | 新月沃地]{.bi}**
-  - Green land that is very good for growing food! \
-    *([非常适合种植粮食的绿色土地。]{.zh})*
-:::
-::::
-
-::: notes
-Emphasize the geographic shape: a crescent moon curving from the Persian Gulf to the Mediterranean.
-Ask: "What two things does a river give farmers?" (Water and rich silt for soil).
-:::
-
-## Activity 1.1: Observing the Map 观察地图
-
-:::: {.columns}
-::: {.column width="45%"}
-![](images/fertile-crescent-map.png){fig-alt="Map of Mesopotamia and Fertile Crescent"}
-:::
-::: {.column width="55%"}
-### [✏️ In Your Packet 在学习单上]{.label}
-
-1. Mesopotamia is the land between two ____________________. \
-   *([美索不达米亚是两条____________________之间的土地。]{.zh})*
-2. The names of the two rivers are the ____________________ and the ____________________. \
-   *([这两条河的名字是____________________和____________________。]{.zh})*
-3. The green land that is good for farming is called the ____________________ Crescent. \
-   *([适合种地的绿色土地被称为____________________沃地。]{.zh})*
-
-{{< timer 3 >}}
-:::
-::::
-
-::: notes
-Circulate to check spelling of Tigris, Euphrates, rivers, and Fertile.
-Answer key: 1. rivers (河流); 2. Tigris, Euphrates (底格里斯河, 幼发拉底河); 3. Fertile (新月).
-:::
-
-## 2. The Sumerians 苏美尔人
-
-:::: {.columns}
-::: {.column width="50%"}
-![](images/ziggurat-diagram.png){fig-alt="Mesopotamian Ziggurat and Sumerian City"}
-
-::: {.small-note}
-A Sumerian city with tall walls and a {{< vocab "ziggurat" >}} temple.
-:::
-:::
-::: {.column width="50%"}
-The first people to build cities here were the **{{< vocab "Sumerians" >}}** *([苏美尔人]{.zh})*.
-
-### [Key Inventions 重要发明]{.label}
-1. **The Wheel** *([车轮]{.zh})* — for heavy carts and farming wagons.
-2. **Writing** *([文字]{.zh})* — to keep count of grain, taxes, and trade!
-
-> [The Sumerians did not have paper or modern machines. They built great cities using mud bricks and clever ideas! | 苏美尔人没有纸和现代机器，他们用泥砖和聪明智慧建造了大城市！]{.bi}
-:::
-::::
-
-::: notes
-Highlight the connection: food surplus -> people don't all need to farm -> craftspeople invent the wheel and scribes invent writing!
-:::
-
-## The First Writing: Cuneiform 最早的文字：楔形文字
-
-:::: {.columns}
-::: {.column width="45%"}
-![](images/RIV-014.svg){width="180px" fig-alt="Cuneiform symbol"}
-![](images/sumerian-votive-statue.png){width="220px" fig-alt="Sumerian statue"}
-
-::: {.small-note}
-Sumerian scribes carved wedge marks on clay.
-:::
-:::
-::: {.column width="55%"}
-Their writing system is called **{{< vocab "cuneiform" >}}** *([楔形文字]{.zh})*.
-
-- **[No Paper | 没有纸张]{.bi}:** They wrote on tablets made of **soft clay** *([软泥板]{.zh})*.
-- **[Reed Stylus | 芦苇尖笔]{.bi}:** They pressed a sharpened reed stick into the clay.
-- **[Wedge Shapes | 楔子形状]{.bi}:** Marks look like little triangles and lines ($\nabla \rhd$).
-- **[Permanent Records | 永久保存]{.bi}:** When the clay baked in the hot sun, it turned hard as stone!
-:::
-::::
-
-::: notes
-Demonstrate pressing the edge of a ruler or pencil tip into playdough or an eraser to show how a wedge mark is made.
-Ask: "Why was clay better than paper in a dry, river environment?" (Plenty of mud/clay along riverbanks, lasts thousands of years).
-:::
-
-## Activity 1.2: Match the Words 连线题
-
-Draw lines on your packet to connect each word to its Chinese meaning: \
-*([在学习单上画线，将每个英文单词连接到对应的中文含义：]{.zh})*
-
-:::: {.columns}
-::: {.column width="48%"}
-### [English Terms 英文词汇]{.label}
-- **1. Sumerians**
-- **2. Cuneiform**
-- **3. Wheel**
-:::
-::: {.column width="48%"}
-### [Chinese Meaning 中文含义]{.label}
-- **A.** [楔形文字 (The first writing on soft clay)]{.zh}
-- **B.** [车轮 (A circle that helps carts move)]{.zh}
-- **C.** [苏美尔人 (The first people to build cities)]{.zh}
-:::
-::::
-
-{{< timer 2 >}}
-
-::: notes
-Activity 1.2 is a quick diagnostic check for Criterion A (vocabulary recognition).
-Answers: 1 -> C, 2 -> A, 3 -> B.
-:::
-
-## 3. King Hammurabi & His Laws 汉谟拉比国王与他的法律
-
-:::: {.columns}
-::: {.column width="40%"}
-![](images/stele-of-hammurabi.png){fig-alt="Stele of Hammurabi"}
-
-::: {.small-note}
-The Stele of Hammurabi: a 2-meter tall black stone pillar.
-:::
-:::
 ::: {.column width="60%"}
-- **[King Hammurabi | 汉谟拉比国王]{.bi}**
-  - Ruled the ancient kingdom of **Babylon** *([古巴比伦]{.zh})*.
+::: {.card}
+**Big Question · [核心问题]{.zh}:** \
+Why did {{< vocab "city-state" text="city-states" >}} emerge in {{< vocab "Mesopotamia" >}}? \
+*([城邦为何在两河流域出现？]{.zh})*
+:::
 
-- **[The First Written Code | 第一套成文法典]{.bi}**
-  - He carved **282 laws** onto tall black stone pillars for all to see.
-  - Known as the **{{< vocab "Code of Hammurabi" >}}** *([《汉谟拉比法典》]{.zh})*.
+**Unit story · [本单元故事线]{.zh}:** \
+Environment 环境 → City-States 城邦 → Beliefs 信仰 → Empire & Law 帝国与法律
+:::
 
-- **[Why Carve on Stone? | 为什么刻在石头上？]{.bi}**
-  - So rules could not be easily changed or forgotten!
+::: {.column width="40%"}
+![Stele of Hammurabi (top) · Louvre](images/meso-g6/stele-of-hammurabi-top.jpg){height="190px" fig-alt="Top of the Stele of Hammurabi: the king stands before the seated god Shamash"}
 :::
 ::::
 
 ::: notes
-Point out the top carving on the stele: King Hammurabi receiving the laws directly from Shamash, the sun god and god of justice.
-This showed the people that the laws had religious authority.
+UNIT OVERVIEW 教师总览
+
+Source: Holt McDougal, World History, Ch.2 'City-States in Mesopotamia', pp.28-34. Aligned to the G6 Mesopotamia Packet (Objectives p.1).
+
+Packet objectives this deck covers (Packet p.1 'I can...' statements):
+
+1. Locate the Tigris & Euphrates and explain how wild floods brought fertile silt to the Fertile Crescent.
+
+2. Explain the causal chain: unpredictable floods -> collective irrigation -> food surplus -> city-states.
+
+3. Analyze primary artifacts (votive statue, royal grave goods) to explain beliefs and social classes.
+
+4. Evaluate the Code of Hammurabi - was 'an eye for an eye' fair for all social classes?
+
+This deck is organized in 3 periods (3 lessons). Every period ends with an Exit Ticket matching the packet (ET-1/2/3). A gold CHALLENGE CORNER slide after each Exit Ticket contains extension tasks for advanced learners, because the core packet tasks are below their ceiling.
+
+Lesson 1 flow (45 min): Warm-up 5' -> Direct instruction 15' -> Map activity 18' (chunked) -> Exit ticket 5' -> Challenge corner for early finishers.
 :::
 
-## "An Eye for an Eye" “以眼还眼”
+## Warm-up: Why Rivers? · [为什么是河流？(1.1)]{.zh}
 
-The most famous rule from Hammurabi's Code: \
-*([《汉谟拉比法典》中最著名的一条规则：]{.zh})*
+:::: {.columns}
+::: {.column width="55%"}
+![The Fertile Crescent, c. 2500 B.C. © Encyclopædia Britannica](images/meso-g6/fertile-crescent-2500bc.jpg){height="300px" fig-alt="Map of the Fertile Crescent around 2500 B.C. with the Tigris, Euphrates, Persian Gulf and Ur"}
+:::
 
-> ### *"An eye for an eye, a tooth for a tooth."*
-> ### *“以眼还眼，以牙还牙。”*
+::: {.column width="45%"}
+**Look and Predict · [看图预测]{.zh}**
+
+1. Why do people want to live near a river? \
+   *([人们为什么想住在河流附近？]{.zh})*
+2. What problems could a river cause? \
+   *([河流可能带来什么问题？]{.zh})*
+
+::: {.callout-tip title="Support · 句型支架" icon=false}
+People want to live near a river because ... \
+A river could cause ...
+:::
+
+{{< timer 1 >}}
+:::
+::::
+
+::: notes
+BACKGROUND (Holt pp.28-29): Two rivers flow from the mountains of present-day Turkey, down through Syria and Iraq, to the Persian Gulf. The Tigris and Euphrates flooded Mesopotamia AT LEAST ONCE A YEAR. As floodwater receded it left thick mud called SILT - the key to farming wheat and barley. The curved arc of rich farmland is the FERTILE CRESCENT.
+
+FACILITATION: Give pairs exactly 1 minute. Cold-call two pairs. Expected predictions - BENEFITS: water, food, farming, transport, fishing. PROBLEMS: floods destroy homes/crops, drought, disease. Do NOT confirm or correct yet - tell students we will test predictions with real evidence.
+
+EAL: model the sentence frames aloud twice; accept one-word completions from newcomers.
+
+ADVANCED students: ask them to ALSO predict why the ancient coastline of the Persian Gulf (blue line on Britannica map) differs from today - silt carried by the rivers filled in the shallow northern gulf (Holt p.30 Geography Skillbuilder Q2). Seed now, harvest in the Challenge Corner (Slide 8, Task 3).
+:::
+
+## 5 Core Words · [5 个核心词汇 (p. 2–3)]{.zh}
+
+:::: {.columns .card-grid}
+::: {.column}
+::: {.card}
+🏙️ **{{< vocab "city-state" text="City-state" >}}** \
+[城邦]{.zh}
+
+A city and its farmland.
+:::
+:::
+
+::: {.column}
+::: {.card}
+⚡ **{{< vocab "polytheism" text="Polytheism" >}}** \
+[多神信仰]{.zh}
+
+Believing in many gods.
+:::
+:::
+
+::: {.column}
+::: {.card}
+👑 **{{< vocab "empire" text="Empire" >}}** \
+[帝国]{.zh}
+
+Many cities under one ruler.
+:::
+:::
+
+::: {.column}
+::: {.card}
+✏️ **{{< vocab "cuneiform" text="Cuneiform" >}}** \
+[楔形文字]{.zh}
+
+First writing on clay.
+:::
+:::
+
+::: {.column}
+::: {.card}
+⚖️ **{{< vocab "Hammurabi" >}}** \
+[汉谟拉比]{.zh}
+
+King with the first written laws.
+:::
+:::
+::::
+
+::: {.callout-tip title="🗣️ Say it, touch it, read it aloud · 手指轻触并大声朗读" icon=false}
+Vocabulary Vault in your packet (p. 2–3). *([双语核心词汇库]{.zh})*
+:::
+
+::: notes
+ROUTINE (from the packet 'Vocabulary Vault'): before reading, students TOUCH each word and read it aloud with the class. Do choral repetition 2x English, 1x Chinese.
+
+PRONUNCIATION DANGER ZONES: Mesopotamia (meh-suh-puh-TAY-mee-uh), Euphrates (yoo-FRAY-teez), cuneiform (kyoo-NEE-uh-form), Hammurabi (ham-oo-RAH-bee), polytheism (PAH-lee-thee-ism).
+
+DEPTH FROM TEXTBOOK: each word maps to a period - city-state & empire = Period 1 & 3; polytheism = Period 2; cuneiform & Hammurabi = Period 3. Tell students: by the end of 3 lessons, you will be able to teach all 5 words to someone else.
+
+QUICK CHECK: point at a card, class shouts the meaning in Chinese; then reverse - you say Chinese, they shout English.
+:::
+
+## From River to City · [因果链 (1.2)]{.zh}
+
+:::: {.columns .card-grid}
+::: {.column}
+::: {.card}
+🌊 **1. Floods** [洪水]{.zh}
+
+Bring good soil ({{< vocab "silt" >}}), but are dangerous.
+:::
+:::
+
+::: {.column}
+::: {.card}
+🚜 **2. {{< vocab "irrigation" text="Irrigation" >}}** [灌溉]{.zh}
+
+Controls the water.
+:::
+:::
+
+::: {.column}
+::: {.card}
+🌾 **3. Food {{< vocab "surplus" text="Surplus" >}}** [余粮]{.zh}
+
+More people can eat.
+:::
+:::
+
+::: {.column}
+::: {.card}
+🏛️ **4. City-State** [城邦]{.zh}
+
+Is built!
+:::
+:::
+::::
+
+::: {.callout-note title="Say it in a sentence · 用句型说因果" icon=false}
+**Because** the floods were unpredictable, farmers dug irrigation canals, **so** they produced a food surplus, **and** city-states grew.
+:::
+
+::: notes
+BACKGROUND (Holt p.29, 'Solving Problems Through Organization'): To provide water, Sumerians dug irrigation ditches that carried river water to fields and produced a SURPLUS of crops. These projects required organization, cooperation and leadership - leaders planned and supervised the digging, and laws were needed to settle disputes over land and water. This was the beginning of organized government - and eventually of civilization.
+
+TEACHING MOVE: reveal the chain one box at a time (cover later boxes with a blank shape if presenting in PowerPoint). Choral-read the green sentence twice. Then pairs retell the chain in Chinese in 30 seconds, then attempt it in English using the sentence frame.
+
+MISCONCEPTION WATCH: students often think floods were only BAD. Stress the paradox - the same flood that destroys ALSO deposits the silt that feeds civilization. This paradox is exactly what Period 2's 'angry gods' grow out of.
+
+ADVANCED: hand them the reverse question early - 'Which link could you remove to make the whole chain collapse?' (Slide 8 Task 2 gives it structure.)
+:::
+
+## Challenges & Solutions · [挑战与解决 (1.2)]{.zh}
+
+| Problem · [挑战]{.zh} | Solution · [解决]{.zh} |
+| :--- | :--- |
+| 🌊 Unpredictable floods [难以预测的洪水]{.zh} | **Irrigation canals** [灌溉水道]{.zh} · dug channels to store and direct floodwater |
+| 🧱 No natural walls [没有天然屏障]{.zh} | **Mud-brick city walls** [泥砖城墙]{.zh} · sun-dried bricks built into thick walls |
+| 🪵 No wood or stone [缺乏木材和石头]{.zh} | **Trade food for them** [用食物交换]{.zh} · grain & cloth for wood & metal |
+
+::: {.callout-important title="Teamwork → leaders → laws" icon=false}
+Each solution needed teamwork → teamwork needed leaders → leaders needed **laws**. \
+*([每个方案都需要合作 → 合作需要领袖 → 领袖需要法律。]{.zh})*
+:::
+
+::: notes
+BACKGROUND (Holt p.29): Sumer's three disadvantages: (1) unpredictable flooding combined with periods of little or no rain - the land sometimes became almost a desert; (2) no natural barriers - villages were nearly defenseless; (3) limited natural resources - building materials were scarce. Solutions: irrigation ditches; mud-brick city walls; trade of grain, cloth and crafted tools with the peoples of the mountains and desert for stone, wood and metal.
+
+ACTIVITY LINK: this slide mirrors Packet Activity 1.2 (matching challenge to solution) plus the cause & effect language frames: 'Because Mesopotamia lacked natural barriers, Sumerians built \_\_\_' / 'Because river floods were unpredictable, farmers dug \_\_\_'. Have students complete both frames orally before writing.
+
+THE FOOTER LINE IS THE BRIDGE: organization -> leadership -> LAWS is the seed of Period 3 (Hammurabi). Plant it now; students will recognize it 2 lessons later.
+:::
+
+## Map Mission · [地图定位 (1.1)]{.zh}
+
+:::: {.columns}
+::: {.column width="52%"}
+![Find these on the big map and on your worksheet map. © Encyclopædia Britannica](images/meso-g6/fertile-crescent-2500bc.jpg){height="270px" fig-alt="Map of the Fertile Crescent around 2500 B.C."}
+:::
+
+::: {.column width="48%"}
+**Your Task · [任务：标注 4 个地方]{.zh}**
+
+1. Tigris River [底格里斯河]{.zh} · circle in 🔵 blue
+2. Euphrates River [幼发拉底河]{.zh} · circle in 🟢 green
+3. Persian Gulf [波斯湾]{.zh}
+4. Ur [乌尔城]{.zh}
+
+**Go further · [再进一步]{.zh}:** label Uruk and Babylon too.
+
+**Frame 1:** Mesopotamia is located between the \_\_\_\_ and \_\_\_\_ rivers.
+
+{{< timer 5 >}}
+:::
+::::
+
+::: notes
+RUN IT IN CHUNKS (as in the G7 deck): Chunk 1 (5 min) - geographic features: Tigris, Euphrates, Persian Gulf, Fertile Crescent. Chunk 2 (6 min) - cities: Ur, Uruk, Babylon. Challenge (5 min) - explain the relationship between the cities and the region's geographic features (cities grew where rivers met the gulf / where irrigation was possible).
+
+PACKET LINK: Activity 1.1 'Map Action' - blue circle for Tigris, green for Euphrates; point to the Fertile Crescent and Persian Gulf; then complete Language Frame 1 and Frame 2 (silt / wheat word bank).
+
+KEY TEACHING POINT: all three famous cities (Ur, Uruk, Babylon) sit BETWEEN or beside the two rivers - that is why 'Mesopotamia' means 'land between the rivers'.
+
+COMMON ERROR: students swap the Tigris and Euphrates. Mnemonic: the TIGRIS is To the east - 'T for Top-east'.
+:::
+
+## Exit Ticket 1 · [当堂检测 1 (ET-1)]{.zh}
+
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card}
+**Write short answers from memory · [不看笔记写出简答]{.zh}**
+
+1. What does "Mesopotamia" mean? *([“Mesopotamia” 是什么意思？]{.zh})*
+2. {{< vocab "identify" text="Identify" >}} ONE environmental challenge. *([写出一个环境挑战。]{.zh})*
+3. {{< vocab "identify" text="Identify" >}} ONE solution they invented. *([写出一个他们发明的解决方案。]{.zh})*
+:::
+:::
+
+::: {.column width="38%"}
+**Word Bank · [词库：先配对！]{.zh}** \
+Mesopotamia · Mud-brick walls · \
+Unpredictable floods · Irrigation
+
+**Frame:** "In Greek, Mesopotamia means 'the land between the \_\_\_'."
+
+{{< timer 5 >}}
+:::
+::::
+
+::: notes
+ANSWERS: Q1 - 'land between the rivers' (Greek). Q2 - any of: unpredictable floods, no natural barriers, few resources. Q3 - irrigation canals, mud-brick walls, or trade.
+
+ADMIN: 5 minutes, no notes, hand in at the door. Word bank is scaffolding only - students may use it to MATCH ideas but should write answers in their own words. Packet ET-1 provides sentence frames for Q1-Q3 if students need them.
+
+QUICK MARK: Q1 correct = secure location & meaning; Q2+Q3 paired correctly (challenge matched to its solution) = secure the causal logic. Anything else -> 2-minute re-teach next lesson using Slide 5.
+
+WHILE OTHERS WRITE: point fast finishers to the Challenge Corner (next slide).
+:::
+
+## ★ Challenge Corner · [进阶挑战 · 第 1 节]{.zh}
+
+For fast finishers · [学得快的同学请挑战]{.zh}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+**1 · Two Rivers, Two Futures** [两条河，两种未来]{.zh}
+
+The Nile flooded gently and on time. The Tigris & Euphrates flooded violently. **Predict:** how might their gods and rulers be different?
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**2 · Break the Chain** [拆链实验]{.zh}
+
+Remove ONE link: floods → irrigation → surplus → city-state. Which removal would end Sumer? {{< vocab "justify" text="Justify" >}} it.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**3 · The Vanishing Coastline** [消失的海岸线]{.zh}
+
+In 2500 B.C. the Persian Gulf reached further north. Why? *Hint: what do rivers carry every year?*
+:::
+:::
+::::
+
+**How to win · [获胜标准]{.zh}:** use the causal chain as evidence, not a guess.
+
+::: notes
+DESIGN RATIONALE: the core packet tasks (word-bank matching, sentence frames) sit at Bloom's 'understand/apply'. These three tasks push advanced learners to 'analyze' and 'evaluate' while using the SAME causal-chain concept - no new content needed.
+
+TASK 1 - EXPECTED: violent, unpredictable floods -> angry, powerful gods (Enlil as 'the raging flood that has no rival', Holt p.31) and strong kings/war-leaders needed in crisis; gentle reliable Nile -> kinder gods and stable, unbroken kingship (foreshadows Egypt unit). Accept any reasoned chain; reward explicit cause-effect language, not 'correct' predictions.
+
+TASK 2 - THERE IS NO SINGLE RIGHT LINK, that is the point. Strongest arguments: remove irrigation -> no surplus -> no specialists/cities; remove floods -> no silt -> no farming at all. Watch for students who discover the paradox: Sumer DEPENDED on the thing that also threatened it.
+
+TASK 3 - ANSWER: rivers deposit silt at the mouths; over 4,500 years the delta filled the shallow head of the Gulf (Holt p.30). Modern parallels: Yellow River delta, Mississippi, Netherlands' land reclamation.
+
+LOGISTICS: these can be done in the journal (written) or as a 2-minute partner challenge. Do NOT require all three - one, defended well, is the bar.
+:::
+
+## Period 2: Sumerian Culture & Beliefs {background-color="#003477"}
+
+[第 2 节：苏美尔文化与信仰]{.zh}
+
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card}
+**Big Question · [核心问题]{.zh}:** \
+How did beliefs reflect a hard environment? \
+*([信仰如何反映严酷的环境？]{.zh})*
+:::
+
+**Today's evidence · [本课史料]{.zh}:** two real artifacts from Sumer \
+Votive Statue [还愿雕像]{.zh} (Louvre) · Gold Ram of Ur [乌尔金羊]{.zh} (Penn Museum)
+:::
+
+::: {.column width="38%"}
+![Votive statue of Iku-Shamagen, King of Mari · Louvre](images/meso-g6/votive-statue-iku-shamagen.jpg){height="280px" fig-alt="Stone votive statue of a Sumerian king with folded hands and large eyes"}
+:::
+::::
+
+::: notes
+BRIDGE FROM PERIOD 1: 'Last lesson, environment created city-states. Today: what did that same harsh environment do to people's MINDS - their gods, their fears, their social ladder?'
+
+SKILL OF THE DAY: reading primary sources with a 3-step method - Observe -> Infer -> Evidence (Packet Activity 2.2, MYP Criterion D). Students will reuse this exact method on Hammurabi's stele next period - sell that preview.
+
+FLOW (45 min): Warm-up 'Predict the Land' 5' (where would MOST people live on the map? where almost none? why?) -> Direct instruction 13' (polytheism + social pyramid) -> Artifact analysis 17' (Packet Activity 2.2) -> Exit ticket 5' -> Challenge Corner for fast finishers.
+
+WARM-UP ANSWER: most people farmed the rivers' floodplain (water + silt); almost nobody lived in the Syrian/Arabian deserts (no water). Keep students' marked maps - test against artifacts today.
+:::
+
+## Gods of a Harsh Land · [严酷之地的众神 (p. 6)]{.zh}
+
+:::: {.columns}
+::: {.column width="55%"}
+- **{{< vocab "polytheism" text="Polytheism" >}}** [多神信仰]{.zh}: Sumerians believed in many gods.
+- **Harsh environment** [严酷环境]{.zh}: Floods were violent, so they believed the gods were angry.
+- **{{< vocab "ziggurat" text="Ziggurat" >}}** [塔庙]{.zh}: A giant temple to make the gods happy.
+
+::: {.callout-tip title="Think · 思考" icon=false}
+Why were Sumerian gods powerful and **angry**, not gentle? *([提示：回看因果链。]{.zh})*
+:::
+:::
+
+::: {.column width="45%"}
+![Ziggurat of Ur (reconstruction) · Wikimedia Commons, CC BY-SA 3.0](images/meso-g6/ziggurat-of-ur-reconstruction.jpg){height="230px" fig-alt="Drawing of the stepped Ziggurat of Ur with stairways to the temple on top"}
+
+Ziggurat = temple + city hall [塔庙 = 神庙 + 市政厅]{.zh}
+:::
+::::
+
+::: notes
+BACKGROUND (Holt pp.31-32): Sumerians believed many gods controlled the forces of nature - POLYTHEISM. Enlil, god of storms and air, was feared as 'the raging flood that has no rival'. Gods were immortal and all-powerful; at any moment their anger might send fire, flood, or an enemy. To keep them happy, Sumerians built ZIGGURATS and offered sacrifices of animals, food and wine.
+
+KEY STRUCTURE TO TEACH: harsh environment -> powerful, angry gods -> priests & ziggurat at the city centre.
+
+ZIGGURAT WAS MORE THAN A TEMPLE (Holt p.30): it was also the 'city hall' - priests managed the IRRIGATION SYSTEM from the ziggurat and collected a share of every farmer's crop as TAXES. This detail powers Challenge Corner Task 3 (water + gods = power).
+
+THINK BOX ANSWER: their world really was violent and unpredictable (Period 1), so their gods mirrored it. A society's beliefs mirror its environment - that is today's big idea.
+:::
+
+## The Social Pyramid · [社会金字塔 (2.1)]{.zh}
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.card}
+👑 **Top · Kings & Priests** [国王与祭司]{.zh} \
+Spoke to the gods · ruled the city
+:::
+
+::: {.card}
+🌾 **Middle · Workers** [工人]{.zh} \
+Farmers, artisans and merchants
+:::
+
+::: {.card}
+⛓️ **Bottom · Slaves** [奴隶]{.zh} \
+War captives (Packet: Enslaved People)
+:::
+
+Power & status decrease downwards. *([权力与地位自上而下递减。]{.zh})*
+:::
+
+::: {.column width="45%"}
+::: {.callout-tip title="Think · 思考" icon=false}
+Why were priests at the **very top**? Who did people believe could protect the harvest?
+:::
+
+::: {.callout-note title="Spotlight: Women · 女性的地位" icon=false}
+- Could own property & run shops
+- Could **not** attend school
+- Marriages arranged by parents
+:::
+:::
+::::
+
+::: notes
+BACKGROUND (Holt p.32): Kings, landholders and some priests at the top; wealthy merchants next; the vast majority worked fields and workshops; slaves at the bottom - war captives OR Sumerians sold into slavery as children to pay their parents' debts. DEBT SLAVES could hope to buy their freedom - worth saying, it complicates the simple pyramid.
+
+PACKET LINK: Activity 2.1 asks students to fill the 3 tiers from a word bank (Kings & Priests / Farmers, Artisans & Traders / Enslaved People) and complete the three sentence frames. Note the packet uses the modern term 'Enslaved People' - teach both labels.
+
+THINK BOX ANSWER: priests were believed to speak to the gods who controlled floods AND they managed irrigation + collected taxes from the ziggurat (Holt p.30). Religious + economic power = top of the pyramid.
+
+DISCRIMINATION NOTE: kings could be women in early Sumer (e.g., Ku-Baba of Kish), and women held property - more rights than in many LATER civilizations (Holt p.32). Use the Spotlight box to complicate 'pyramid = men on top'.
+:::
+
+## Artifact Detectives · [史料分析 (2.2)]{.zh}
+
+:::: {.columns}
+::: {.column width="22%"}
+![Source A · Votive Statue · Louvre](images/meso-g6/votive-statue-iku-shamagen.jpg){height="250px" fig-alt="Votive statue of Iku-Shamagen"}
+:::
+
+::: {.column width="22%"}
+![Source B · Gold Ram of Ur · Penn Museum](images/meso-g6/ram-in-a-thicket-ur.jpg){height="250px" fig-alt="The Ram in a Thicket: a gold and lapis goat standing on its hind legs"}
+:::
+
+::: {.column width="56%"}
+**1 · Observe** [观察]{.zh} → What do you see? \
+**2 · Infer** [推断]{.zh} → What does it mean? \
+**3 · Evidence** [证据]{.zh} → Prove it!
+
+::: {.callout-tip title="Sentence starters · 句型支架" icon=false}
+I infer that the king wanted to ... \
+This shows that Sumerians believed ... \
+My evidence is ...
+:::
+:::
+::::
+
+::: notes
+RUN PACKET ACTIVITY 2.2 (17 min). Model once on Source A, then students complete Source B in pairs.
+
+ARTIFACT FACTS FOR THE TEACHER -
+
+Source A (Votive Statue): Iku-Shamagen (also spelled Iku-Shamagan), king of Mari. Gypsum statue from the Temple of Ninni-Zaza. The oversized EYES are inlaid shell & lapis - symbols of eternal wakefulness: the statue stares at the god forever. VOTIVE = offered to fulfill a vow; it 'stands in' for the donor, praying continuously, even after death (Holt p.31 photo caption).
+
+Source B (Ram in a Thicket): one of a PAIR from the 'Great Death Pit' (PG 1237) of the Royal Cemetery of Ur, excavated by Leonard Woolley, 1928-29. Head & legs = gold leaf over wood; fleece = shell; shoulders/horns = LAPIS LAZULI from Afghanistan - proof of long-distance trade! It likely supported a bowl; buried as grave goods for the afterlife.
+
+FACILITATION (Observe -> Infer -> Evidence): 'Observe' answers must be only what is VISIBLE (folded hands, wide eyes / gold, blue stone, goat on its hind legs). Push 'Infer' claims to cite a detail as 'Evidence'. Sentence starters on the slide scaffold EAL output.
+
+ANSWERS: statue proves polytheism + fear of gods + kings' piety; ram proves wealth, skilled artisans, distinct social classes, belief in an afterlife equipped with precious objects.
+
+ADVANCED EARLY FINISHERS: Challenge Corner (next slide), especially Task 2.
+:::
+
+## Detective Questions · [侦探问题 (2.2)]{.zh}
 
 :::: {.columns}
 ::: {.column width="50%"}
-### [What it Means 含义]{.label}
-- If you hurt someone, **the exact same punishment** happens to you. \
-  *([如果你伤害了别人，相同的伤害将作为惩罚施加于你。]{.zh})*
+::: {.card}
+**Source A · Votive Statue** [还愿雕像]{.zh}
+
+Why was the statue placed in the temple? What does "votive" mean? \
+*([为何放入神庙？“还愿”何意？]{.zh})*
 :::
+:::
+
 ::: {.column width="50%"}
-### [Social Rank Rule 阶层差异]{.label}
-- In Babylon, punishments also depended on whether you were a noble, a commoner, or an enslaved person! \
-  *([在古巴比伦，惩罚还取决于人的社会等级！]{.zh})*
+::: {.card}
+**Source B · Gold Ram of Ur** [乌尔金羊]{.zh}
+
+The ram came from a **royal tomb**. What does that tell us about beliefs about death? \
+*([金羊出土于王陵，说明怎样的死亡观？]{.zh})*
+:::
+:::
+::::
+
+{{< timer 10 >}}
+
+::: notes
+Model once on Source A, then pairs complete Source B. See the notes on the previous slide for the artifact facts and answers.
+:::
+
+## Exit Ticket 2 · [当堂检测 2 (ET-2)]{.zh}
+
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card}
+**Write short answers from memory · [不看笔记写出简答]{.zh}**
+
+1. What is polytheism? *([什么是多神信仰？]{.zh})*
+2. Why did they build ziggurats? *([他们为什么建塔庙？]{.zh})*
+3. Who was at the top of the social pyramid? *([谁在社会金字塔的顶端？]{.zh})*
+:::
+:::
+
+::: {.column width="38%"}
+**Support · [支架 (ET-2 句型)]{.zh}** \
+"Polytheism is the belief in \_\_\_ gods." \
+"Built as a temple to \_\_\_ the gods."
+
+{{< timer 5 >}}
 :::
 ::::
 
 ::: notes
-Criterion D prompt preparation: Discuss whether this was fair.
-In ancient times, this stopped unlimited revenge (blood feuds) because punishment was limited to the injury done. But it also favored rich nobles over commoners.
+ANSWERS: Q1 - belief in MANY gods (accept: gods who control nature). Q2 - as a temple to please / worship the gods (bonus: also the city's administrative centre where priests managed irrigation and taxes). Q3 - Kings & Priests.
+
+Packet ET-2 Q3 additionally asks students to list all three classes top to bottom - use the word bank there for EAL support.
+
+MARKING FOCUS: if a student writes 'to please the gods' for Q2, they have connected religion to environment (the lesson's big idea). If they write only 'it is a temple', probe: 'why did pleasing the gods matter SO much in Sumer?' -> re-teach Slide 10's THINK box next lesson.
+
+Fast finishers: Challenge Corner, next slide.
 :::
 
-## Activity 1.3: Think and Think! 思考与思考！
+## ★ Challenge Corner · [进阶挑战 · 第 2 节]{.zh}
 
-Read the law again: *"An eye for an eye."* \
-*([再读一遍这条法律：“以眼还眼，以牙还牙。”]{.zh})*
+For fast finishers · [学得快的同学请挑战]{.zh}
 
-### [Is this law fair today? 在今天，这条法律公平吗？]{.label}
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+**1 · Museum Curator** [博物馆策展人]{.zh}
+
+Write a museum label (max 40 words) for ONE artifact: who made it, why, and what it proves. Swap and check a partner's label.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**2 · Land of No Return** [不归之地]{.zh}
+
+A Sumerian poem says the dead eat "dust and clay". Why would Sumerians imagine such a bleak afterlife? Compare Egypt.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**3 · The Power Puzzle** [权力之谜]{.zh}
+
+Priests managed **irrigation** and collected **taxes**. Why does controlling water + gods give more power than any soldier?
+:::
+:::
+::::
+
+**Historian's habit · [史家习惯]{.zh}:** one artifact = one clue. Connect it to the big picture.
+
+::: notes
+TASK 1 - CURATOR: raises precision. A strong label names the patron (King Iku-Shamagen of Mari), the place (temple / ziggurat), the function (perpetual prayer in his place), and the inference (kings claimed closeness to gods; polytheism). Partner check adds peer feedback - MYP Criterion D in miniature.
+
+TASK 2 - 'DUST IS THEIR FARE': expected reasoning - a land of violent floods, little joy, constant anxiety about nature -> gloomy underworld where even souls 'eat dust'. Contrast with Egypt (reliable Nile -> cheerful afterlife with fields and feasting) - this is the payoff of Challenge P1 Task 1. No 'right' answer; reward explicit environment->belief chains.
+
+TASK 3 - POWER PUZZLE: priestly power = (a) monopoly on communicating with the gods who control floods, (b) practical control of the irrigation network every farm depends on, (c) taxation legitimized by religion. Seed for Period 3: when war leaders took permanent control (Holt p.30), kings inherited this hybrid sacred-economic authority - Hammurabi's 'divine kingship' on the stele is exactly this.
+
+LOGISTICS: journal work or paired mini-presentation; one task done deeply > all three rushed.
+:::
+
+## Period 3: Empires & Hammurabi's Code {background-color="#003477"}
+
+[第 3 节：帝国与汉谟拉比法典]{.zh}
+
+:::: {.columns}
+::: {.column width="58%"}
+::: {.card}
+**Big Question · [核心问题]{.zh}:** \
+Was Hammurabi's Code fair? \
+*([汉谟拉比法典公平吗？]{.zh})*
+:::
+
+**Today's evidence · [本课史料]{.zh}:** the stele + 3 laws \
+**Skill:** argument writing with evidence [论证写作]{.zh}
+:::
+
+::: {.column width="42%"}
+![Hammurabi (standing) receives the law from Shamash, god of justice (seated) · Louvre](images/meso-g6/stele-of-hammurabi-top.jpg){height="190px" fig-alt="Top of the Stele of Hammurabi"}
+:::
+::::
+
+::: notes
+BRIDGE: 'Two lessons ago, solutions to a hard environment created cooperation, leaders and laws. Today we meet the most famous LAWS of the ancient world - and put them on trial.'
+
+FLOW (45 min): Warm-up law quick-judge 5' (vote on §196) -> Direct instruction 13' (city-states -> Sargon -> Hammurabi; reading the stele) -> Argument paragraph 17' (Packet Activity 3.2, MYP Criterion C) -> Exit ticket 5' -> Challenge Corner.
+
+YOUR VERDICT MUST HAVE EVIDENCE: every claim in today's writing must cite a specific law number (§8, §196, §199...). Model the difference between opinion and evidenced argument.
+
+HOOK FROM THE TEXTBOOK (p.28 'Examining the Issues'): the harvest failed; your cousin steals a temple pig to feed his family; §8 says repay 30x - he cannot, so he is sentenced to death. Tell this story during the warm-up: 'Are there times when laws should be broken?'
+:::
+
+## Rules in Our Classroom · [我们教室里的规则]{.zh}
+
+::: {.card}
+1. Write **ONE** rule we follow in our classroom. *([写出一条我们班共同遵守的规则。]{.zh})*
+2. **WHO** made this rule? *([这条规则是谁制定的？]{.zh})*
+3. **WHAT** happens if someone breaks it? *([如果有人违反，会发生什么？]{.zh})*
+:::
+
+**1 · Think** [想一想]{.zh} → **2 · Pair** [说一说]{.zh} → **3 · Share** [分享]{.zh}: post it on the board.
+
+3,800 years ago, King Hammurabi wrote rules for a whole **empire**. Today you will read his laws and write your own paragraph. \
+*([约 3800 年前，汉谟拉比为整个帝国写下法典。]{.zh})*
+
+{{< timer 5 >}}
+
+::: notes
+TEACHER NOTES · PERIOD 3 WARM-UP (5-6 min) · Slide purpose: bridge from students own experience (classroom rules) to Hammurabi's Code paragraph activity.
+
+1) THINK (1 min): Students silently write ONE classroom rule on a mini-whiteboard or sticky note. EAL support - display sentence frame: "In our class, we ______." 在我们班，我们______。 Low-proficiency students may draw the rule instead.
+
+2) PAIR (2 min): Partners compare rules and answer two questions: Who made this rule? What happens if someone breaks it? Listen for: the teacher / the class voted together / the school. Consequences: warning / lose recess / phone call home.
+
+3) SHARE (2 min): Collect 4-5 rules and post them on the board. Ask the key question: Are our rules WRITTEN down? What happens when people forget the rules or disagree? (Students realise: rules must be written and public.)
+
+TRANSITION LINE: "Every classroom needs rules to keep people safe and fair. 3,800 years ago, King Hammurabi needed rules for a whole EMPIRE - millions of people, many cities, many languages. His 282 laws were carved on a giant stone stele so everyone could see them. This was Hammurabi's Code. Now, just like you judged your own classroom rules, you will read his laws, decide if they are fair, and write your paragraph." -> continue to next slide (Quick Judge: Law 196, Packet 活动 3.1).
+
+DIFFERENTIATION / CHALLENGE CORNER: Fast finishers write a second rule AND invent a fair consequence for breaking it, then compare with a real Hammurabi law on the next slide. Word bank for support: rule 规则, fair 公平, punishment 惩罚, king 国王, empire 帝国, law code 法典.
+
+ANSWERS TO LISTEN FOR (rule source): teacher, class agreement, school administration; (consequences): warnings, losing privileges. If students say rules are unwritten, highlight the link: Hammurabi made laws WRITTEN and PUBLIC - that is why the stele matters.
+:::
+
+## Quick Judge: Law §196 · [律法快评 (3.1)]{.zh}
+
+::: {.card}
+**Law §196:** "If a man puts out the eye of another man, his eye shall be put out." \
+*([若人毁他人之眼，其眼亦当被毁。——“以眼还眼，以牙还牙”]{.zh})*
+:::
 
 :::: {.columns}
 ::: {.column width="50%"}
-1. **Circle ONE on your packet:**
-   - **YES** (公平)  or  **NO** (不公平)
-2. **Write ONE reason using this sentence frame:**
-   - 👉 *"I think it is ________ because ________."* \
-     *([我认为它________，因为________。]{.zh})*
+::: {.callout-tip title="FAIR · 公平" icon=false}
+✋ Raise your hand. *([举手]{.zh})*
 :::
-::: {.column width="50%"}
-::: {.callout-tip title="Word Bank for Your Reason · 常用理由词汇" icon=false}
-- **fair** (公平的) · **unfair** (不公平的)
-- **hurts people** (伤害他人) · **protects victims** (保护受害者)
-- **violence** (暴力) · **teaches a lesson** (吸取教训)
 :::
 
-{{< timer 4 >}}
+::: {.column width="50%"}
+::: {.callout-important title="UNFAIR · 不公平" icon=false}
+✋ Raise your hand. *([举手]{.zh})*
+:::
+:::
+::::
+
+Be ready to give ONE reason. No right answer yet: today we test opinions against evidence. \
+*([准备好说出一个理由。今天用史料检验观点。]{.zh})*
+
+::: notes
+RUN THE VOTE: read the law aloud twice; count hands for FAIR and UNFAIR; write the tally on the board - you will RETURN to this tally after Slide 18 (§196 vs §199) to show how evidence changed minds.
+
+EXPECTED REASONS: fair - 'same injury, same punishment', simple, certain, no bribes; unfair - too violent, what about accidents, what if the accused is blind already, does it apply to everyone equally? Do NOT resolve the inequality issue yet - students only have the text of §196, which by itself looks perfectly equal. The §196/§199 contrast on Slide 18 does the dramatic work.
+
+TEXTBOOK DRAMATIZATION (p.28): optionally tell the temple-pig story (§8, cousin sentenced to death) to add a second data point: 'What should laws mainly do - punish bad behavior or promote good behavior?'
+
+EAL: gesture 'eye for an eye' physically; rehearse the pronunciation of §196 ('section one-niner-six').
+:::
+
+## City-States to Empire · [从城邦到帝国]{.zh}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+**c. 3300 B.C.** \
+**Sumerian city-states** [苏美尔城邦]{.zh}
+
+Many independent cities, each with its own ruler.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**c. 2330 B.C.** \
+**Sargon of Akkad** [萨尔贡]{.zh}
+
+The world's **first** {{< vocab "empire" >}}.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**1792–1750 B.C.** \
+**Hammurabi of Babylon** [汉谟拉比]{.zh}
+
+282 laws carved in stone.
+:::
+:::
+::::
+
+::: {.callout-tip title="Think · 思考" icon=false}
+Why would independent city-states end up under ONE ruler? Why carve laws in **stone** for everyone to see? \
+*([为什么把法律刻在人人可见的石头上？]{.zh})*
+:::
+
+::: notes
+BACKGROUND (Holt p.33): From 3000-2000 BC Sumer's city-states were almost constantly at war (over water and land - link back to Period 1). Weakened, they fell to outside attackers. About 2350 BC SARGON of Akkad defeated the city-states and created the world's FIRST EMPIRE, controlling land from the Mediterranean to present-day Iran. His dynasty lasted ~200 years. Around 2000 BC Amorite invaders made BABYLON the capital; the Babylonian Empire peaked under HAMMURABI, 1792-1750 BC.
+
+KEY TERMS (teach explicitly): EMPIRE = many peoples or previously independent states under ONE ruler; DYNASTY = a series of rulers from one family; CULTURAL DIFFUSION = ideas and products spreading between cultures.
+
+THINK BOX ANSWERS: city-states fought over water/land -> strongest army wins -> one ruler keeps conquering (Sargon). Laws on stone = PUBLIC, PERMANENT, and endorsed by the gods (the stele image). Hammurabi's goal: one uniform code to UNIFY the diverse peoples of his empire; copies were placed all over the empire (Holt p.33).
+
+CONNECT: an empire is many city-states under one ruler - the causal chain from Period 1 (surplus -> organization -> leaders) just scaled UP.
+:::
+
+## Same Crime, Different Price · [对比法条 (3.1)]{.zh}
+
+:::: {.columns}
+::: {.column width="36%"}
+![Top of the Stele: Hammurabi & Shamash · Louvre](images/meso-g6/stele-of-hammurabi-top.jpg){height="140px" fig-alt="Top of the Stele of Hammurabi"}
+
+**Prologue · [序言]{.zh}:** "...so that the strong should not harm the weak." Does the Code keep this promise?
+:::
+
+::: {.column width="64%"}
+- **§8 · Stealing** [偷盗]{.zh}: Steal from the temple? Pay 30× the cost. If he cannot pay: death.
+- **§196 · Free man** [自由民]{.zh}: Put out a free man's eye? Your eye is put out. ("An eye for an eye")
+- **§199 · Slave** [奴隶]{.zh}: Put out a slave's eye? Pay half his value. (Money only)
+
+::: {.callout-important title="Think · 思考" icon=false}
+Same crime (eye), different punishment. Is it fair? \
+*([同样的罪，不同的惩罚。这公平吗？]{.zh})*
+:::
 :::
 ::::
 
 ::: notes
-**Year 1 Criterion D: Thinking Critically (Giving an opinion with reasons):**
-- Level 1–2: Student circles YES or NO with minimal or unclear reason.
-- Level 3–4: Student states adequate reason using the sentence starter (e.g., "I think it is unfair because modern courts put people in jail instead of hurting them").
-- Level 5–6: Student gives substantial reason distinguishing ancient context vs modern justice.
+FULL LAW TEXTS (Holt p.33 primary source, adapted from L.W. King's translation):
+
+§8 - steal an ox/sheep/pig/boat from temple or palace: repay 30x; from a private citizen: 10x; if he cannot pay, he shall be put to death.
+
+§196 - if a man puts out the eye of another man (a free man), his eye shall be put out.
+
+§199 - if he puts out the eye of a man's slave, he shall pay one-half of the slave's value.
+
+(The textbook also gives §198 - a freed man: pay one gold mina - useful as a fourth rung of the ladder.)
+
+FACILITATION: read all three aloud; ask 'What changed between §196 and §199? Same injury - what is different?' Students discover the CLASS of the VICTIM drives the price. Return to the warm-up vote tally: has anyone changed their mind? Why? That is historical thinking.
+
+PACKET LINK: Activity 3.1 quick check - 'Did §196 apply equally if someone injured an enslaved person?' NO + frame: 'slaves were treated as PROPERTY, so the offender only paid a fine.'
+
+DOCUMENT-BASED QUESTIONS (Holt p.33, use with advanced students): (1) Why might punishments be based on the social class of the victim? (2) What was the value of making the punishments KNOWN TO ALL? (Full answers in Challenge Corner P3.)
 :::
 
-## What I Have Learnt 我学到了什么 {background-color="#003477"}
+## You Be the Judge · [论证写作 (3.2)]{.zh}
 
-Let's read the 3 key ideas aloud together! \
-*([让我们一起大声朗读三个核心知识点！]{.zh})*
+Was the {{< vocab "Code of Hammurabi" text="Code" >}} fair? Write a 5-sentence paragraph. *([写一段五句话论证。]{.zh})*
 
-::: {.incremental}
-- ✔️ **Mesopotamia** is the fertile land between the **Tigris** and **Euphrates** rivers. \
-  *([美索不达米亚是底格里斯河和幼发拉底河之间的肥沃土地。]{.zh})*
-
-- ✔️ The **Sumerians** built the first cities and invented the **wheel** and **cuneiform** writing. \
-  *([苏美尔人建立了最早的城市，并发明了车轮和楔形文字。]{.zh})*
-
-- ✔️ King **Hammurabi** carved the world's first written set of laws (*"an eye for an eye"*). \
-  *([汉谟拉比国王刻下了世界上第一套成文法律（“以眼还眼”）。]{.zh})*
+:::: {.columns}
+::: {.column width="68%"}
+1. **Position** [立场]{.zh}: I believe the Code was (fair / unfair).
+2. **Evidence 1** [证据一]{.zh}: For example, Law §\_\_\_ states that ...
+3. **Evidence 2** [证据二]{.zh}: Also, Law §\_\_\_ shows that ...
+4. **Counter-argument** [反方]{.zh}: Some people might say it is fair because ..., **but** I disagree because ...
+5. **Conclusion** [结论]{.zh}: In conclusion, the Code protected the (rich / poor), making it (fair / unfair).
 :::
 
-::: {.callout-important title="Hand in your packet! · 请上交学习单！" icon=false}
-**Check your name and table number on your packet before handing it in.**
+::: {.column width="32%"}
+::: {.callout-important title="Must cite 2 laws · 至少引用两条法条" icon=false}
+Self-check with the Packet 3.2 checklist.
 :::
+
+{{< timer 15 >}}
+:::
+::::
 
 ::: notes
-Wrap up the 40-minute lesson. Collect all student packets to evaluate Criterion A (vocab/map) and Criterion D (opinion statement).
+PACKET LINK: Activity 3.2 gives the same five sentence starters with bilingual fill-in frames; FA5/FA6 in the workbook hold the writing space and the self-assessment checklist (MYP Criterion C).
+
+TEACH THE COUNTER-ARGUMENT FIRST (row 4) - it is the hardest: 'Some may argue the Code was fair because it applied to EVERYONE and was written down publicly... BUT...' Give this sentence frame on the board.
+
+TEACHER MODEL (read aloud, then ask what makes it strong): 'In my opinion, the Code was unfair. It was unfair because people of different classes were treated unequally. For example, Law §196 shows that harming a free man costs you your eye. However, Law §199 shows that harming a slave only costs half his price in silver. Some may argue written laws protected everyone, BUT the protection was unequal. Therefore, the Code protected the interests of wealthy property owners.'
+
+SIMPLIFIED CRITERION C BANDS: 3-4 = position + some evidence; 5-6 = clear position + TWO laws cited + counter-argument + conclusion; 7-8 = deep analysis, multiple laws synthesized.
+
+ADVANCED WRITERS: skip the frames entirely and add §8 or §142-143 (women's laws) - see Challenge Corner.
+:::
+
+## Exit Ticket 3 · [当堂检测 3 (ET-3)]{.zh}
+
+:::: {.columns}
+::: {.column width="62%"}
+::: {.card}
+**Write short answers from memory · [不看笔记写出简答]{.zh}**
+
+1. What is an empire? *([什么是帝国？]{.zh})*
+2. Who was Hammurabi? *([汉谟拉比是谁？]{.zh})*
+3. Was the Code equal for a free man and a slave? *([法典对自由人和奴隶是平等的吗？]{.zh})*
+:::
+:::
+
+::: {.column width="38%"}
+**Support · [支架 (ET-3)]{.zh}** \
+"Hammurabi was the King of \_\_\_ who created a written \_\_\_." \
+"An eye for an \_\_\_, a tooth for a \_\_\_."
+
+**Remember:** Environment → City-states → Beliefs → Empire & Law
+
+{{< timer 5 >}}
+:::
+::::
+
+::: notes
+ANSWERS: Q1 - many cities / peoples under ONE ruler (accept 'one ruler controls many lands'). Q2 - King of BABYLON who created a written CODE of laws (282 laws, c. 1792-1750 BC). Q3 - NO; §199 punished the same injury to a slave with only a fine of half his value, while §196 applied 'eye for an eye' between free men.
+
+Packet ET-3 also asks for the 'eye for an eye, tooth for a tooth' phrase and a YES/NO + reason on enslaved people - both scaffolded with frames.
+
+END-OF-UNIT CHECK: three exit tickets (ET-1/2/3) + the argument paragraph (Criterion C) + the Tourism Poster Challenge (Packet Part 4, Criteria A & D) give you the full formative picture for the unit.
+
+Fast finishers: Challenge Corner, next slide.
+:::
+
+## ★ Challenge Corner · [进阶挑战 · 第 3 节]{.zh}
+
+For fast finishers · [学得快的同学请挑战]{.zh}
+
+:::: {.columns}
+::: {.column width="33%"}
+::: {.card}
+**1 · Two Codes, One Question** [法典对比]{.zh}
+
+Modern law: same crime, same punishment. First define "fair". Then {{< vocab "evaluate" text="evaluate" >}}: which system is fairer, and for whom?
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**2 · Promise vs. Proof** [序言对质法条]{.zh}
+
+The prologue promises "the strong should not harm the weak." Does §199 keep that promise? Use law numbers.
+:::
+:::
+
+::: {.column width="33%"}
+::: {.card}
+**3 · Royal Court Debate** [法庭辩论]{.zh}
+
+Why base punishments on social class? Why make laws known to all? 2-minute debate, then vote.
+:::
+:::
+::::
+
+**Level up:** rewrite your paragraph without frames and cite 3+ laws (§8, §196, §199, §142–143).
+
+::: notes
+TASK 1 - CODE COMPARISON: this is the task's core move - forcing students to define 'fair' BEFORE judging. Expected positions: class-based prices = proportional justice (punishment fits the victim's social worth, stabilizes the hierarchy, protects the state's property logic) vs modern equality (same human dignity). Sharper students may notice Hammurabi's code was arguably FAIR BY ITS OWN PUBLICITY STANDARD - everyone could know the law - while being unequal in outcome. Push for comparison to another historical code (Roman Twelve Tables also graded punishments by class; the Tang Code graded by rank) if students ask 'was Hammurabi unusual?' - no, class-based justice was the ancient norm.
+
+TASK 2 - PROMISE VS PROOF: §199 fails the prologue's promise for enslaved people (property, not 'weak person to be protected'); §142-143 actually gives an innocent wife protection (may return to her father's house) - a partial pass. Nuanced verdicts earn top bands.
+
+TASK 3 - DEBATE: Holt p.33-34 DBQs. Class-based punishments: reflect society's structure; value of publicity: predictability, no secret rules, government accountability - p.34 adds that if a man was robbed and the thief not caught, the GOVERNMENT compensated the victim (early 'state responsibility' - great debate fuel).
+
+ALL THREE tasks feed the homework essay in the 'Level Up' box.
+:::
+
+## [Credits | 来源]{.bi} {#credits .credits}
+
+:::: {.columns}
+::: {.column width="50%"}
+**Pictures**
+
+- Map of the Fertile Crescent, c. 2500 B.C. — © Encyclopædia Britannica, Inc. (school use)
+- Ziggurat of Ur reconstruction, after Leonard Woolley — Wikimedia Commons (CC BY-SA 3.0)
+- Votive statue of Iku-Shamagen, King of Mari — Louvre Museum, via Wikimedia Commons
+- "Ram in a Thicket", Royal Cemetery of Ur — Penn Museum, via Wikimedia Commons
+- Stele of Hammurabi (top) — Louvre Museum, via Wikimedia Commons
+:::
+
+::: {.column width="50%"}
+**Sources**
+
+- Holt McDougal, *World History*, Ch. 2 "City-States in Mesopotamia", pp. 28–34
+- Mingwan School G6 Mesopotamia Reading Booklet & Activity Packet
+- G6 EAL slide outline, Mingwan School MYP Humanities
+- IB MYP Individuals & Societies Guide (Criteria A–D)
+:::
+::::
+
+::: notes
+Use this slide if parents/colleagues ask about image provenance. All historical images are of the actual artifacts and standard school-use sources; the Ziggurat reconstruction is CC BY-SA 3.0 (credit kept on-slide as well). The Britannica map is the same one used in the school's G7/8 deck.
 :::

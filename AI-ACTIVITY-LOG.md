@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 08:30] COMPLETED — Mesopotamia slides + reading booklet in Unit 1 (from Nate's V2 deck and packet)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** course/units/01-ancient-river-civilizations/mesopotamia-slides.qmd, mesopotamia-reading-booklet.qmd, images/meso-g6/, images/sumerian-votive-statue.png, images/ram-in-a-thicket-ur-g6.png, images/CREDITS.md
+- **Notes:** Replaced old 'Land Between Two Rivers' deck with V2 3-period deck (25 slides, teacher notes from the pptx). Booklet copied from the draft unit (matches the packet PDF). Draft-unit copies left as they were. Pushed to main.
 ### [2026-12-06 06:07] COMPLETED — Visible Style button for slide theme (PR 2)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED
