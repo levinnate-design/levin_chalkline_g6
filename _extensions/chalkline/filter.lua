@@ -406,6 +406,13 @@ local function Meta(meta)
   if quarto.doc.is_format("revealjs") and not (ovl ~= nil and pandoc.utils.stringify(ovl) == "false") then include_once("overview-labels.html") end
   -- Slides: a {{< video >}} with no size of its own fills the room left on its slide.
   if quarto.doc.is_format("revealjs") then include_once("video-fit.html") end
+  -- G6: click a slide picture to see it large (`picture-popout: false` turns it off), and slides whose
+  -- content runs past the bottom are fitted: smaller pictures first, then text down to 75% (`slide-fit: false`).
+  if quarto.doc.is_format("revealjs") then
+    local pp, sf = meta["picture-popout"], meta["slide-fit"]
+    if not (pp ~= nil and pandoc.utils.stringify(pp) == "false") then include_once("picture-popout.html") end
+    if not (sf ~= nil and pandoc.utils.stringify(sf) == "false") then include_once("slide-fit.html") end
+  end
   -- Slides: colour schemes (styles/schemes.scss) painted behind the slide; `slide-scheme: night` for a whole deck.
   if quarto.doc.is_format("revealjs") then
     local scheme = meta["slide-scheme"] and pandoc.utils.stringify(meta["slide-scheme"]) or ""

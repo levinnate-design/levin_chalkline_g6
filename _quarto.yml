@@ -30,6 +30,7 @@ project:
     - /vocab/config.js       # the vocab app's settings for this course
     - /vocab/images/**
     - /brand/fonts/*.ttf     # web fonts, for the vocab app (the print fonts are in the Chalkline extension)
+    - /brand/logos/logo-emblem.png   # the emblem, for the official slide style (brand/themes/official.scss)
   preview:
     port: 4200               # Grade 6 preview port (separate from 4100)
     browser: true            # open it in the browser when the preview starts
@@ -93,7 +94,7 @@ format:
     papersize: a4              # posters override this with papersize: a3
   docx: default
   revealjs:
-    theme: [brand/revealjs.scss]   # the school's fonts and overrides, after Chalkline's slide design
+    theme: [brand/revealjs.scss, brand/themes/official.scss]   # the school's fonts and overrides, then its own colour schemes (My themes: brand/themes/; official = Mingwan's PowerPoint style)
     logo: /brand/logos/icon-sailboat.svg
     slide-number: true
     transition: fade                 # none, fade, slide, convex, concave or zoom

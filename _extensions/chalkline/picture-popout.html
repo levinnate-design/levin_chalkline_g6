@@ -1,0 +1,104 @@
+<!--
+  Picture pop-out (G6). On slides, click any picture to see it large in an overlay over the slide; click
+  anywhere, press Esc or ✕ to close. So pictures on the slide itself can stay small and leave room for the text.
+  Included by filter.lua on every slide deck. `picture-popout: false` in a deck's labels turns it off;
+  {.no-popout} on one picture leaves it out. Pictures in a zoom viewer, logos, icons and links are left out.
+-->
+<style>
+  .reveal .slides section img.pop-img { cursor: zoom-in; transition: box-shadow 0.15s; }
+  .reveal .slides section img.pop-img:hover { box-shadow: 0 0 0 3px rgba(0, 174, 239, 0.55); }
+  .pop-overlay {
+    position: fixed; inset: 0; z-index: 2147483000; display: flex; flex-direction: column; align-items: center;
+    justify-content: center; gap: 12px; padding: 3vh 3vw; box-sizing: border-box;
+    background: rgba(10, 18, 30, 0.88); cursor: zoom-out; opacity: 0; transition: opacity 0.18s;
+  }
+  .pop-overlay.pop-open { opacity: 1; }
+  .pop-overlay img {
+    /* as big as the screen allows (small pictures are scaled up too), keeping their shape */
+    width: auto; height: 84vh; max-width: 94vw; object-fit: contain; border-radius: 8px;
+    background: #fff; box-shadow: 0 10px 40px rgba(0, 0, 0, 0.5);
+  }
+  .pop-overlay .pop-cap {
+    max-width: 80vw; color: #fff; font: 500 20px/1.35 "Source Sans 3", "Noto Sans SC", system-ui, sans-serif;
+    text-align: center;
+  }
+  .pop-overlay .pop-close {
+    all: unset; position: absolute; top: 14px; right: 18px; width: 44px; height: 44px; border-radius: 50%;
+    display: grid; place-items: center; cursor: pointer; color: #fff; font: 700 26px/1 system-ui, sans-serif;
+    background: rgba(255, 255, 255, 0.14);
+  }
+  .pop-overlay .pop-close:hover { background: rgba(255, 255, 255, 0.28); }
+  @media print { .pop-overlay { display: none; } }
+</style>
+<script>
+(function () {
+  const SKIP = ".zoom-image, .no-popout, a, .slide-logo, .vocab-card, .cg-strip, .qa-icon, .tagline, .countdown, .toolbox, .slide-menu-button";
+  let overlay = null;
+
+  function close() {
+    if (!overlay) return;
+    const o = overlay; overlay = null;
+    o.classList.remove("pop-open");
+    setTimeout(() => o.remove(), 180);
+  }
+
+  function open(img) {
+    close();
+    const o = document.createElement("div");
+    o.className = "pop-overlay";
+    o.setAttribute("role", "dialog");
+    const big = document.createElement("img");
+    big.src = img.currentSrc || img.src;
+    big.alt = img.alt || "";
+    o.appendChild(big);
+    const fig = img.closest("figure");
+    const cap = fig && fig.querySelector("figcaption");
+    const text = (cap && cap.textContent.trim()) || "";
+    if (text) {
+      const c = document.createElement("div");
+      c.className = "pop-cap";
+      c.textContent = text;
+      o.appendChild(c);
+    }
+    const x = document.createElement("button");
+    x.className = "pop-close"; x.type = "button"; x.textContent = "✕"; x.title = "Close (Esc)";
+    o.appendChild(x);
+    o.addEventListener("click", (e) => { e.stopPropagation(); close(); });
+    document.body.appendChild(o);
+    overlay = o;
+    requestAnimationFrame(() => o.classList.add("pop-open"));
+  }
+
+  function mark() {
+    document.querySelectorAll(".reveal .slides section img").forEach((img) => {
+      if (img.classList.contains("pop-img") || img.closest(SKIP)) return;
+      const tiny = img.naturalWidth && img.naturalWidth < 80 && img.naturalHeight < 80;
+      if (tiny) return;
+      img.classList.add("pop-img");
+      if (!img.title) img.title = "Click to enlarge";
+    });
+  }
+
+  document.addEventListener("click", (e) => {
+    const img = e.target.closest && e.target.closest("img.pop-img");
+    if (!img || !img.closest(".reveal .slides")) return;
+    e.preventDefault(); e.stopPropagation();
+    open(img);
+  }, true);
+
+  // Esc (or any navigation key) closes the picture first, before reveal.js sees the key.
+  document.addEventListener("keydown", (e) => {
+    if (!overlay) return;
+    e.preventDefault(); e.stopImmediatePropagation();
+    close();
+  }, true);
+
+  function start() {
+    if (!window.Reveal) return;
+    const go = () => { mark(); Reveal.on("slidechanged", () => { close(); mark(); }); };
+    if (Reveal.isReady && Reveal.isReady()) go(); else Reveal.on("ready", go);
+    window.addEventListener("load", mark);
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
+</script>

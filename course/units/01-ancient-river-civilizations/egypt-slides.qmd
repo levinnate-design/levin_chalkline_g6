@@ -109,12 +109,16 @@ Why was a **predictable** flood so much better for farmers than the violent, unp
 1. **Label 6 features on your map (FA1):**
    - Nile River · Nile {{< vocab "delta" text="Delta" >}} · First {{< vocab "cataract" text="Cataract" >}} · Upper Egypt · Lower Egypt · Memphis · Mediterranean Sea
 2. **Q1 Movement (流向):** In which direction does the Nile flow, and how can you tell from the map?
-3. **Q2 Location (位置):** Why is **Upper Egypt** drawn *below* **Lower Egypt** on the map?
-4. **FA2 Notes Web:** Begin filling in the 4 branches of Egyptian Achievements (*Geography, Government, Belief, Writing & Science*).
 
 {{< timer 12 >}}
+
 :::
 ::::
+
+## FA1 Map Activity & FA2 Achievement Web (continued · 续)
+
+3. **Q2 Location (位置):** Why is **Upper Egypt** drawn *below* **Lower Egypt** on the map?
+4. **FA2 Notes Web:** Begin filling in the 4 branches of Egyptian Achievements (*Geography, Government, Belief, Writing & Science*).
 
 ## Period 1 Exit Ticket (ET1 · 5 min · No Notes)
 
@@ -139,11 +143,15 @@ Answer in **Period 2 Learning Sheet (Stage 1 Warm-up)**:
 
 1. The Great Pyramid is **481 feet tall** and used **over 2 million stone blocks**. Predict: what kind of people and organization had to work together to build it?
 2. A **{{< vocab "pharaoh" >}}** was called a living god on earth. If the king *is* a god, who do you obey — and who do you blame when the flood fails?
-3. Why would a **tomb (陵墓)** be even more important than a **palace (宫殿)** to an Egyptian king?
 
 {{< timer 3 >}}
+
 :::
 ::::
+
+## Warm-up: Predict the Great Pyramid (continued · 续)
+
+3. Why would a **tomb (陵墓)** be even more important than a **palace (宫殿)** to an Egyptian king?
 
 ## Direct Instruction: Pharaohs Rule as Gods 法老以神之名统治
 
@@ -224,13 +232,17 @@ Complete **Stage 3 (FA3, FA4, FA5)** in your Period 2 Learning Sheet:
 - **FA3 (Great Pyramid):** Egypt had not yet invented the wheel when the pyramids were built. Does that make the achievement more impressive — or less?
 - **FA4 (Tutankhamun's Mask):** Why place a **22-pound solid gold mask** over the mummy? What does it show about (a) views of the {{< vocab "pharaoh" >}} and (b) Egypt's wealth?
 - **FA5 (Herodotus):** Number the 7 mummification steps in order and {{< vocab "list" >}} **two areas of scientific knowledge** embalmers needed.
+
+{{< timer 12 >}}
+
+:::
+::::
+
+## The Weighing of the Heart 称心仪式 (ET2)
+
 - **Weighing of the Heart (称心仪式 · ET2):** **Anubis** weighed the dead person's heart against the **Feather of Ma'at (Truth)**.
   - **Lighter than the feather** → eternal life in the beautiful Other World.
   - **Heavy with sin** → devoured by the fierce *Devourer of Souls*.
-
-{{< timer 12 >}}
-:::
-::::
 
 ## Period 2 Exit Ticket (ET2 · 5 min · No Notes)
 
@@ -253,12 +265,16 @@ Complete **Stage 3 (FA3, FA4, FA5)** in your Period 2 Learning Sheet:
 ::: {.column width="58%"}
 - **{{< vocab "hieroglyphics" text="Hieroglyphics" >}} (象形文字):** Greek for *"sacred carving."* Pictures first stood for objects/ideas, and later for **sounds** (like an owl for the *m* sound).
 - **{{< vocab "papyrus" text="Papyrus" >}} (纸莎草纸):** Split reeds from the marshy Nile {{< vocab "delta" >}}, pressed crosswise into lightweight paper-like scrolls — much easier to carry and store than Mesopotamian clay tablets!
+
+:::
+::::
+
+## The Rosetta Stone 罗塞塔石碑
+
 - **The {{< vocab "Rosetta Stone" >}} (罗塞塔石碑):**
   - Found in **1799** by French soldiers near Rosetta in the Nile Delta.
   - Carved in **196 B.C.** with the **same royal decree in three scripts**: (1) **{{< vocab "hieroglyphics" >}}**, (2) **Demotic** (everyday Egyptian script), and (3) **Ancient Greek**.
   - Because scholars already knew **Ancient Greek**, French scholar **Jean-François Champollion** unlocked hieroglyphics in **1822**!
-:::
-::::
 
 ## Direct Instruction: Practical Science & Technology 实用科学与技术
 
@@ -280,12 +296,15 @@ Complete **Stage 3 (FA3, FA4, FA5)** in your Period 2 Learning Sheet:
 3. **Middle Class (中层阶级):** Merchants and skilled artisans.
 4. **Lower Class (底层阶级 — Largest Group):** Peasant farmers and laborers (plus enslaved war captives in later periods).
 
+:::
+::::
+
+## Social Mobility & Women's Rights 阶层流动与女性权利
+
 ::: {.callout-tip title="Social Mobility & Women's Rights · 阶层流动与女性权利" icon=false}
 - **Literacy = Mobility:** Anyone who learned to read and write {{< vocab "hieroglyphics" >}} could rise to high office in the army, treasury, priesthood, or royal court.
 - **Egyptian Women:** Could **own and trade property**, **propose marriage**, and **seek divorce** (keeping **one-third** of the couple's property!).
 :::
-:::
-::::
 
 ## The Rise and Fall of Power & Comparison with Mesopotamia
 
@@ -329,17 +348,16 @@ Compare Egypt and {{< vocab "Mesopotamia" >}} across three dimensions, then answ
 :::
 ::::
 
-## Period 3 Exit Ticket & Ancient Egypt Vocabulary
+## Period 3 Exit Ticket 第3节出门条
 
-:::: {.columns}
-::: {.column width="48%"}
 ::: {.callout-warning title="Exit Ticket ET3 (5 min · No Notes)" icon=false}
 1. {{< vocab "list" text="List" >}} **two Egyptian achievements** and {{< vocab "explain" >}} how each changed daily life.
 2. Why was the **Greek text** on the **{{< vocab "Rosetta Stone" >}}** the key to reading **{{< vocab "hieroglyphics" >}}**?
 3. What happened to Egyptian unity when the **Hyksos** invaded around 1640 B.C.?
 :::
-:::
-::: {.column width="52%"}
+
+## Ancient Egypt Vocabulary 古埃及词汇
+
 ```{python}
 #| output: asis
 print(card_grid(pick(terms,
@@ -347,5 +365,3 @@ print(card_grid(pick(terms,
     "mummification", "pyramid", "hieroglyphics", "papyrus", "Rosetta Stone"
 )))
 ```
-:::
-::::

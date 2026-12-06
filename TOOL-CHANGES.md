@@ -16,6 +16,21 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-06: Picture pop-out, slide fit, John's slide styles, slide formatting pass
+- **Asked for:** "Also add John's styling and also double check the formatting of slides, add a pop out function for images (so that they can be enlarged in an overlay over the slide text, such that their pane can be better fit into slide text so there isn't as much overflow)"
+- **Why:** 65 of 145 slides in the 9 G6 decks ran past the bottom of the 1050 × 700 canvas (some by half a slide), and a row of vocab cards ran off the right edge.
+- **Changed:**
+  - `_extensions/chalkline/picture-popout.html` (new): click any slide picture to see it large in an overlay; click, ✕ or Esc closes it. `picture-popout: false` turns it off for a deck, `{.no-popout}` for one picture.
+  - `_extensions/chalkline/slide-fit.html` (new): a slide that runs past the bottom gets smaller pictures and text in turns (pictures only while that helps; text to 75% at most) when it is shown, in slide PDFs too. `slide-fit: false` / `{.no-fit}` turn it off.
+  - `_extensions/chalkline/filter.lua`: includes both on every slide deck.
+  - `brand/revealjs.scss`: John's official-deck pieces from upstream v1.0.1 (G6's contrast rules kept); vocab card rows wrap, five to a row.
+  - `_quarto.yml`: slides load `brand/themes/official.scss` (the official Mingwan style, picked per deck with `slide-scheme: official` or from the palette); the emblem is copied into the site.
+  - `CLAUDE.md`: the image rule mentions the pop-out and slide fit.
+  - Slide PDFs (the backups next to each deck): `brand/revealjs.scss` no longer turns every slide's text white in the PDF (the dark-slide rule only follows the slide on screen), and `scripts/slides_pdf.py` waits for the slide fit, which also gives a fitted slide one page instead of spilling onto a second.
+  - Content: 9 long slides split into "(continued · 续)" slides, nothing cut (Egypt 6, Unit 1 review 1, draft Mesopotamia 1, plus the Egypt exit ticket and vocab cards on their own slides).
+- **Who it helps:** probably every Chalkline course (the pop-out and slide fit).
+- **AI assistant:** Claude
+
 ## 2026-12-06: Faster publishing with the build cache
 - **Asked for:** "I do want the faster publishing, but I don't want to disrupt current files on local/live."
 - **Why:** each publish rebuilt every slide PDF and slide picture, even for decks that didn't change.

@@ -39,7 +39,7 @@ $presentation-heading-font: "Poppins", "Source Sans 3", "Noto Sans SC", sans-ser
 .reveal .slides section[data-background-color^="#3"],
 .reveal .slides section.has-dark-background,
 .reveal .slides section.section-slide,
-.reveal.has-dark-background .slides section.present {
+html:not(.print-pdf) .reveal.has-dark-background .slides section.present {   // (not in slide PDFs: there every slide is "present")
   color: #ffffff;
   --r-main-color: #ffffff;
 
@@ -128,3 +128,36 @@ $presentation-heading-font: "Poppins", "Source Sans 3", "Noto Sans SC", sans-ser
   }
 }
 
+
+// The course's own colour schemes are in brand/themes/ (My themes), one file each, loaded after this one
+// (_quarto.yml, theme:).
+
+// Pieces for the official deck (course/guide/01-my-templates/official-slides.qmd)
+.reveal .tagline img, .reveal img.tagline { display: block; width: 78%; margin: 1.2em auto 0.6em; }
+.reveal .resource-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0.45em; font-size: 0.8em; }
+.reveal .resource-grid .res { display: flex; flex-direction: column; gap: 0.2em; padding: 0.4em; border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface-2); }
+.reveal .resource-grid .res > p { margin: 0; }
+.reveal .resource-grid .res img { display: block; width: 100%; height: 108px; object-fit: contain; margin: 0; }
+.reveal .resource-grid .res-wide { grid-column: span 2; }
+.reveal .resource-grid .res-wide img { height: 108px; }
+.reveal .resource-grid .fine { line-height: 1.25; }
+.reveal .resource-grid .swatches { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; height: 108px; }
+.reveal .resource-grid .swatches span {
+  display: flex; align-items: flex-end; padding: 4px; border-radius: 4px; background: var(--c); color: #fff;
+  font: 600 11px/1.15 "Source Sans 3", sans-serif;
+}
+.reveal .ref-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5em 0.6em; font-size: 0.5em; text-align: center; }
+.reveal .ref-grid > p, .reveal .ref-grid figure { margin: 0; }
+.reveal .ref-grid img { width: 100%; margin: 0; border: 1px solid var(--line); box-shadow: 0 3px 10px rgba(0, 40, 90, 0.12); }
+.reveal .ref-grid figcaption { margin-top: 0.2em; }
+.reveal section.qa > h2 { display: none; }   /* the Q&A icon is the title, as in marketing's slide */
+.reveal section.qa .qa-icon { display: block; width: 150px; margin: 10px auto 0; }
+.reveal section.qa img.qa-campus {
+  position: absolute; left: -24px; top: 262px; width: calc(100% + 48px); max-width: none; height: auto; max-height: none; margin: 0;
+}
+
+// G6: a row of vocab cards wraps onto a second row instead of running off the right edge of the slide
+// (five cards to a row; a click on a card's picture opens it large: picture-popout.html).
+.reveal .card-grid { flex-wrap: wrap; justify-content: center; row-gap: 0.5em; }
+.reveal .card-grid > .column { flex: 0 1 18% !important; width: auto !important; min-width: 0; box-sizing: border-box; }
+.reveal .card-grid .card img { max-height: 110px; }

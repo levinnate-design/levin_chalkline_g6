@@ -37,7 +37,9 @@ WORKERS = max(1, min(4, (os.cpu_count() or 2) // 2))
 READY = """() => window.Reveal && Reveal.isReady && Reveal.isReady()
            && document.querySelectorAll('.pdf-page').length > 0
            && [...document.images].every(i => i.complete || !i.offsetParent)
-           && !document.querySelector('.pdfv[data-pending]')"""
+           && !document.querySelector('.pdfv[data-pending]')
+           && (!window.chalklineSlideFit || window.chalklineSlideFit.done)"""
+# (G6: slide-fit.html shrinks too-tall slides to fit their page; wait until it has gone through them all)
 # (images that aren't shown, like the vocab pop-up pictures, load lazily and may never load: skip them;
 #  .pdfv[data-pending]: a {{< pdf-viewer >}} still drawing its pages)
 

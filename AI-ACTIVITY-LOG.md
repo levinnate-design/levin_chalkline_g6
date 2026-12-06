@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 05:58] COMPLETED — Picture pop-out, slide fit, John's slide styles, slide formatting pass (PR)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** _extensions/chalkline/picture-popout.html, _extensions/chalkline/slide-fit.html, _extensions/chalkline/filter.lua, _extensions/chalkline/scripts/slides_pdf.py, brand/revealjs.scss, _quarto.yml, CLAUDE.md, TOOL-CHANGES.md, egypt-slides.qmd, unit-1-review-slides.qmd, draft mesopotamia-slides.qmd
+- **Notes:** 65 of 145 overflowing slides now fit; 9 split into continued slides. Slide PDFs readable, one page per slide. On branch slides-john-style-popout.
 ### [2026-12-06 04:24] COMPLETED — Build cache in the publish workflow (PR 1)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED
