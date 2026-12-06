@@ -36,6 +36,7 @@ website:
         icon: house-heart
       - auto: course/units
       - auto: course/summatives
+      - auto: course/guide      # How to use Chalkline: copied in from the extension at build time (scripts/guide.py)
       - section: "Teachers Only 教师专区"
         contents:
           - text: "Co-Teacher Onboarding 教师协作指南"

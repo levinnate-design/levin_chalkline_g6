@@ -57,8 +57,9 @@
   background: #fff;
   box-shadow: 0 1px 2px rgba(16, 35, 63, 0.08);
 }
+.pdfv-bar { flex-wrap: wrap; row-gap: 2px; }   /* too narrow for every button: they wrap to a second row instead of running past the edge */
 .pdfv-title {
-  flex: 1;
+  flex: 1 1 0;               /* it shrinks first, so the buttons keep their room */
   min-width: 0;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -197,7 +198,7 @@
 }
 
 /* gallery */
-.pdfv-gallery { padding: 8px; }
+.pdfv-gallery { padding: 8px; background: transparent; }   /* the pages sit on the slide itself, not on a grey panel */
 .pdfv-strip {
   display: flex;
   gap: 12px;
@@ -269,3 +270,18 @@
 /* slide PDFs (reveal.js print layout): no buttons, just the pages */
 html.print-pdf .pdfv-bar .pdfv-btn, html.print-pdf .pdfv-pens { display: none; }
 @media print { .pdfv-btn, .pdfv-pens, .pdfv-popup { display: none !important; } }
+
+/* page: one page as a picture, as wide as its box; the box (its height) shows its top; tap: open large */
+.pdfv-page { padding: 0; background: none; border: 0; }
+.pdfv-peek {
+  position: relative; display: block; width: 100%; height: 100%; min-height: 120px; padding: 0; overflow: hidden; cursor: zoom-in;
+  border: 1px solid var(--pdfv-line); border-radius: 6px; background: #fff; touch-action: manipulation;
+  -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent); mask-image: linear-gradient(to bottom, #000 72%, transparent);
+}
+.pdfv-peek .pdfv-page { display: block; margin: 0; box-shadow: none; }
+.pdfv-peek-open {
+  position: absolute; top: 8px; right: 8px; padding: 3px 10px; border-radius: 999px; background: var(--pdfv-accent); color: #fff;
+  font: 600 13px/1.3 "Source Sans 3", system-ui, sans-serif; opacity: 0.85; transition: opacity 0.15s;
+}
+.pdfv-peek:hover .pdfv-peek-open, .pdfv-peek:focus-visible .pdfv-peek-open { opacity: 1; }
+.pdfv-peek:focus-visible { outline: 2px solid var(--pdfv-accent); outline-offset: 2px; }

@@ -1,0 +1,99 @@
+<!--
+  Slide fit (G6). When a slide's content runs past the bottom of the 1050 × 700 canvas, this makes it fit:
+  pictures and text take turns getting a step smaller (pictures only while that actually helps; they can
+  still be opened large: picture-popout.html), text down to 75% at the least. A slide that still doesn't fit is logged in the browser
+  console ("slide-fit: …") so it can be split by hand. Slides that already fit are never touched.
+  Included by filter.lua on every slide deck. `slide-fit: false` in a deck's labels turns it off;
+  {.no-fit} on a slide's title leaves that slide alone.
+-->
+<style>
+  .reveal .slides section.fit-pics img.pop-img,
+  .reveal .slides section.fit-pics .column img.pop-img { max-height: var(--fit-img) !important; width: auto; }
+</style>
+<script>
+(function () {
+  window.chalklineSlideFit = { done: false };   // slide PDFs wait for this (scripts/slides_pdf.py)
+  const IMG_STEPS = [220, 180, 150, 120, 100];   // px: picture heights tried in turn
+  const TEXT_STEPS = [95, 90, 85, 80, 75];  // %: text sizes tried after the pictures
+
+  function bottom(s) {
+    const sc = Reveal.getScale() || 1, top = s.getBoundingClientRect().top;
+    let b = 0;
+    s.querySelectorAll("*").forEach((el) => {
+      if (el.closest("aside.notes, .countdown, .cd-floating, .vocab-card")) return;
+      const cs = getComputedStyle(el);
+      if (cs.display === "none" || cs.position === "absolute" || cs.position === "fixed") return;
+      const r = el.getBoundingClientRect();
+      if (r.width && r.height) b = Math.max(b, (r.bottom - top) / sc);
+    });
+    return b;
+  }
+
+  function fit(s) {
+    if (!s || s.classList.contains("no-fit") || s.classList.contains("stack")) return;
+    s.classList.remove("fit-pics"); s.style.removeProperty("--fit-img"); s.style.removeProperty("font-size");
+    const H = Reveal.getConfig().height + 2;
+    let b = bottom(s);
+    if (b <= H) return;
+    // Pictures and text take turns getting a step smaller. A picture step that doesn't make the slide shorter
+    // (the text column is the tall one) is undone, and pictures are left alone from then on.
+    let pics = !!s.querySelector("img.pop-img"), pi = -1, ti = -1;
+    while (b > H) {
+      let moved = false;
+      if (pics && pi + 1 < IMG_STEPS.length) {
+        s.classList.add("fit-pics");
+        s.style.setProperty("--fit-img", IMG_STEPS[pi + 1] + "px");
+        const nb = bottom(s);
+        if (nb < b - 2) { pi++; b = nb; moved = true; }
+        else {
+          pics = false;
+          if (pi < 0) { s.classList.remove("fit-pics"); s.style.removeProperty("--fit-img"); }
+          else s.style.setProperty("--fit-img", IMG_STEPS[pi] + "px");
+        }
+      }
+      if (b <= H) return;
+      if (ti + 1 < TEXT_STEPS.length) { ti++; s.style.fontSize = TEXT_STEPS[ti] + "%"; b = bottom(s); moved = true; }
+      if (!moved) break;
+    }
+    if (b <= H) return;
+    const h = s.querySelector("h1, h2, h3");
+    console.log("slide-fit: still too tall after fitting (split it): " + (h ? h.textContent.trim() : "slide " + (Reveal.getIndices(s).h + 1)));
+  }
+
+  // Print layout: reveal.js has already given a too-tall slide two or more pages; once it fits, give it one.
+  function fitPrint() {
+    try {
+    const pages = [...document.querySelectorAll(".pdf-page")];
+    const one = pages.length ? Math.min(...pages.map((p) => p.offsetHeight)) : 0;
+    Reveal.getSlides().forEach((s) => {
+      fit(s);
+      const page = s.closest(".pdf-page");
+      // (a few px over is only a box edge or margin: one page still)
+      if (page && one && page.offsetHeight > one + 2 && bottom(s) <= Reveal.getConfig().height + 40) page.style.height = one + "px";
+    });
+    } finally { window.chalklineSlideFit.done = true; }
+  }
+
+  function current() {
+    fit(Reveal.getCurrentSlide());
+    Reveal.layout();
+  }
+
+  function start() {
+    if (!window.Reveal) { window.chalklineSlideFit.done = true; return; }
+    const go = () => {
+      const fonts = document.fonts && document.fonts.ready ? document.fonts.ready : Promise.resolve();
+      const printing = /print-pdf/gi.test(window.location.search);
+      // Print layout (slide PDFs): every slide is on the page at once, so fit them all.
+      // (print layout: wait until reveal.js has laid the slides out on pages; before that they aren't shown)
+      const whenPages = (tries) => document.querySelector(".pdf-page") || tries > 150 ? fitPrint() : setTimeout(() => whenPages(tries + 1), 100);
+      fonts.then(() => setTimeout(printing ? () => whenPages(0) : current, 50));
+      Reveal.on("slidechanged", current);
+      window.addEventListener("load", () => setTimeout(current, 50));
+    };
+    if (Reveal.isReady && Reveal.isReady()) go(); else Reveal.on("ready", go);
+    if (!/print-pdf/gi.test(window.location.search)) window.chalklineSlideFit.done = true;
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+})();
+</script>

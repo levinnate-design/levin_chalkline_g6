@@ -14,10 +14,12 @@ Slides (reveal.js):
       classroom-tools:
         qr-site: "https://example.github.io/my-course/"   # older name for student-site: (below)
     The QR code points at the deck on the student site: student-site: "https://.../" in _quarto.yml
-  - loads the poll code when a slide has  ::: {.poll ...}  or  ::: {.poll-summary}
+  - loads the poll code when a slide has  ::: {.poll ...},  ::: {.poll-summary}  or  ::: {.star-survey}
   - turns  ::: {.jeopardy}  and  ::: {.trivia}  into slide games (see below and games/games.js)
   - View source (U, in the toolbox): each slide's source as typed, from toolbox/source.lua
   - turns  ::: {.quick-ref}  into a quick reference slide: key slides + everything in the unit (quickref.lua)
+  - turns  ::: {.live-board src=... join=... rooms=...}  into a shared board (Padlet, a whiteboard) with its
+    join link and a QR code under it (live-board/live-board.js); on pages and in PDFs, just the link
 
 PDF (Typst): a div with one of these classes becomes a call to a layout
 function in typst/typst-template.typ, with the div's attributes passed
@@ -57,7 +59,7 @@ local function is_teacher()
 end
 
 -- The course's units, packets and vocab words, for the toolbox's Vocab and Packet tools: read from
--- generated/ (units.json and packets.json from scripts/catalog.py, vocab-terms.json from
+-- generated/ (units.json and packets.json from scripts/catalog.py, vocab-terms.json and frames.json from
 -- scripts/vocab_terms.py) and put in the page as JSON. Paths are from the project root; `root` is
 -- the way up to it from this deck, and `unit` is this deck's unit folder, if it's in one.
 local function course_data()
@@ -80,7 +82,12 @@ local function course_data()
     table.insert(data.units, { id = u.id, number = u.number, title = u.short, packet = pk and pk.pdf or nil, items = pk and pk.chapters or nil })
   end
   for _, w in ipairs((read("vocab-terms.json") or {}).terms or {}) do
-    table.insert(data.words, { term = w.term, zh = w.zh, def = w.definition, example = w.example, image = w.image, url = w.url, units = w.units })
+    if not w.guide then table.insert(data.words, { term = w.term, zh = w.zh, def = w.definition, example = w.example, image = w.image, url = w.url, units = w.units }) end   -- the guide's own words: not in the sidebar
+  end
+  data.frames = {}   -- the language points (vocab/data/frames.csv, via generated/frames.json), for the Vocab sidebar's Language tab
+  for _, f in ipairs((read("frames.json") or {}).frames or {}) do
+    if not f.guide then table.insert(data.frames, { id = f.id, kind = f.kind, en = f.en, zh = f.zh, answers_en = f.answers_en, answers_zh = f.answers_zh,
+      examples = f.examples, units = f.units }) end
   end
   return '<script type="application/json" id="chalkline-course">' .. quarto.json.encode(data):gsub("</", "<\\/") .. '</script>'
 end
@@ -137,6 +144,7 @@ end
 -- teams="3" starts with 3 teams taking turns (2 to 4; teams="0" for no teams or scores).
 local games = dofile(quarto.utils.resolve_path("games/games.lua"))
 local quick_ref = dofile(quarto.utils.resolve_path("quickref.lua"))   -- ::: {.quick-ref}: every link in a unit on one slide
+local kit_blocks = dofile(quarto.utils.resolve_path("kit-blocks.lua"))   -- printables: the packet kit's pieces as .qmd blocks
 local slide_source = dofile(quarto.utils.resolve_path("toolbox/source.lua"))   -- View source (U): each slide's source
 
 local function list_items(blocks)
@@ -312,10 +320,43 @@ local function game_from_div(el)
     seconds = tonumber(el.attributes["seconds"] or "10") or 10, title = el.attributes["title"] or "Quick-fire!" })
 end
 
+-- ::: {.live-board src="..." join="..." rooms="excalidraw|wbo"}: a shared board on a slide, with its join
+-- link and QR code under it (live-board/live-board.js). On web pages and in PDFs, just the link.
+local function live_board(el)
+  if quarto.doc.is_format("revealjs") then
+    quarto.doc.add_html_dependency({
+      name = "live-board",
+      version = "1.0.0",
+      scripts = { { path = "toolbox/qrcode.js", afterBody = true }, { path = "live-board/live-board.js", afterBody = true } },
+      stylesheets = { "live-board/live-board.css" },
+    })
+    if is_teacher() then el.attributes["data-teacher"] = "true" end   -- Edit link and New room: teacher site only
+    return el
+  end
+  local join = el.attributes["join"] or el.attributes["src"] or ""
+  local text = pandoc.utils.stringify(el.content)
+  if text == "" then text = "Join the board" end
+  local inlines = { pandoc.Strong(pandoc.Str("Live board:")), pandoc.Space(), pandoc.Str(text) }
+  if join ~= "" then
+    inlines[#inlines + 1] = pandoc.Space()
+    inlines[#inlines + 1] = pandoc.Link(join, join)
+  else
+    inlines[#inlines + 1] = pandoc.Str(" (on the slide)")
+  end
+  return pandoc.Para(inlines)
+end
+
 local function Div(el)
   -- Speaker notes are for the teacher: the student build leaves them out
   if el.classes:includes("notes") and not is_teacher() then return {} end
+  -- Printables: the packet kit's pieces (kit-blocks.lua): work spaces, problems, recall, organizers …
+  local kit_cls = kit_blocks.handles(el)
+  if kit_cls then
+    local out = kit_blocks.render(el, kit_cls)
+    if out ~= nil then return out end
+  end
   if el.classes:includes("quick-ref") then return quick_ref(el) end
+  if el.classes:includes("live-board") then return live_board(el) end
   for cls, name in pairs({ jeopardy = "Jeopardy", trivia = "Quick-fire questions", matching = "Matching", memory = "Memory", sort = "Sort it",
                            ["timeline-interactive"] = "Timeline", ["timeline-activity"] = "Timeline activity", ["label-it"] = "Label it",
                            ["sentence-builder"] = "Sentence builder", ["fill-blanks"] = "Fill in the blanks", ["put-in-order"] = "Put it in order" }) do
@@ -336,8 +377,14 @@ local function Div(el)
       el.content:insert(1, pandoc.RawBlock("html", "<!-- box -->"))
       return el
     end
-    if el.classes:includes("poll") or el.classes:includes("poll-summary") then
+    if el.classes:includes("poll") or el.classes:includes("poll-summary") or el.classes:includes("star-survey") then
       if quarto.doc.is_format("revealjs") then include_once("poll.html") end
+    end
+    if el.classes:includes("zoom-image") then
+      if quarto.doc.is_format("revealjs") then include_once("zoom.html") end
+    end
+    if el.classes:includes("mood-meter") or el.classes:includes("pie-vote") then
+      if quarto.doc.is_format("revealjs") then include_once("mood.html") end
     end
     if el.classes:includes("value") then
       el.content:insert(1, value_heading_html(el))
@@ -355,8 +402,18 @@ local function Meta(meta)
   local down = meta["down-arrow"]
   local down_off = down ~= nil and pandoc.utils.stringify(down) == "false"
   if quarto.doc.is_format("revealjs") and not down_off then include_once("down-arrow.html") end
+  -- Slides: a label above each column in the overview (O); turn off with `overview-labels: false`.
+  local ovl = meta["overview-labels"]
+  if quarto.doc.is_format("revealjs") and not (ovl ~= nil and pandoc.utils.stringify(ovl) == "false") then include_once("overview-labels.html") end
   -- Slides: a {{< video >}} with no size of its own fills the room left on its slide.
   if quarto.doc.is_format("revealjs") then include_once("video-fit.html") end
+  -- G6: click a slide picture to see it large (`picture-popout: false` turns it off), and slides whose
+  -- content runs past the bottom are fitted: smaller pictures first, then text down to 75% (`slide-fit: false`).
+  if quarto.doc.is_format("revealjs") then
+    local pp, sf = meta["picture-popout"], meta["slide-fit"]
+    if not (pp ~= nil and pandoc.utils.stringify(pp) == "false") then include_once("picture-popout.html") end
+    if not (sf ~= nil and pandoc.utils.stringify(sf) == "false") then include_once("slide-fit.html") end
+  end
   -- Slides: colour schemes (styles/schemes.scss) painted behind the slide; `slide-scheme: night` for a whole deck.
   if quarto.doc.is_format("revealjs") then
     local scheme = meta["slide-scheme"] and pandoc.utils.stringify(meta["slide-scheme"]) or ""
@@ -364,9 +421,12 @@ local function Meta(meta)
       quarto.doc.include_text("after-body", '<script type="text/plain" id="chalkline-scheme">' .. scheme .. "</script>")
     end
     include_once("schemes.html")
+    -- the palette (top right): try the colour schemes on a slide or the deck; both sites in G6, `palette: false` turns it off
+    local pal = meta["palette"]
+    if not (pal ~= nil and pandoc.utils.stringify(pal) == "false") then include_once("scheme-picker.html") end
   end
   -- Slides: the classroom toolbox (toolbox/toolbox.js; turn off with `classroom-tools: false`).
-  -- Teacher build only: students (and families, on the student site) never see it.
+  -- Teacher build only: students (and families) never see it.
   local tools = meta["classroom-tools"]
   local tools_off = tools ~= nil and pandoc.utils.type(tools) ~= "table" and pandoc.utils.stringify(tools) == "false"
   -- Chalkline's design layer (ui/ui.css) on every page and deck: the tools, games, vocab pop-ups
@@ -408,6 +468,7 @@ local function Meta(meta)
       { path = "toolbox/tools/spotlight.js", afterBody = true },
       { path = "toolbox/tools/clock.js", afterBody = true },
       { path = "toolbox/tools/stopwatch.js", afterBody = true },
+      { path = "toolbox/tools/routines.js", afterBody = true },
       { path = "toolbox/tools/vocab.js", afterBody = true },
       { path = "toolbox/tools/packet.js", afterBody = true },
       { path = "toolbox/tools/annotate.js", afterBody = true },
@@ -436,12 +497,101 @@ local function Meta(meta)
   if quarto.doc.is_format("html") and not quarto.doc.is_format("revealjs") and not nt_off then
     include_once("new-tab.html")
   end
+  -- PDFs: where the packet kit is (typst/packet/), as a path from the course folder, for typst-template.typ's
+  -- imports. Worked out here so it's right wherever Chalkline is installed (_extensions/<owner>/chalkline/).
+  if quarto.doc.is_format("typst") and quarto.project.directory then
+    local kit = pandoc.path.make_relative(quarto.utils.resolve_path("typst/packet"), quarto.project.directory):gsub("\\", "/")
+    meta["chalkline-kit"] = pandoc.MetaInlines({ pandoc.RawInline("typst", "/" .. kit) })   -- raw: no escaping of the _
+    -- A loose sheet's footer: "Goes with packet page 5", where this printable starts in its unit packet
+    -- (scripts/packets.py writes generated/packet-pages.json from the last packet build).
+    if meta["goes-with"] == nil and quarto.doc.input_file then
+      local f = io.open(pandoc.path.join({ quarto.project.directory, "generated", "packet-pages.json" }), "r")
+      if f then
+        local ok, pages = pcall(quarto.json.decode, f:read("a"))
+        f:close()
+        local me = pandoc.path.make_relative(quarto.doc.input_file, quarto.project.directory):gsub("\\", "/")
+        if ok and type(pages) == "table" and pages[me] then meta["goes-with"] = "page " .. tostring(math.floor(pages[me])) end
+      end
+    end
+    return meta
+  end
   return nil
 end
 
 -- Slides only, before the Div pass: give every timeline an id, and put a timeline strip on each
 -- slide an event links to (slide="..."), so that slide shows where it is on the timeline.
 local function Pandoc(doc)
+  if quarto.doc.is_format("typst") then
+    -- A printable that opens with a piece that prints its own title (a Venn, a KWL, a source card, an
+    -- investigation, a test) gets no title of its own (kit.worksheet, show-title); the Venn, the KWL and the
+    -- test also have their own Name line.
+    -- A loose sheet (not a packet): a ::: spread at the top has nothing to face, so it goes (it would leave the
+    -- Name line alone on page 1)
+    -- (kit-blocks.lua: a packet, or a loose sheet. Set on the module, not as a global: Quarto runs each filter
+    -- in its own environment, so a global set here is never seen by a file it loads with dofile.)
+    kit_blocks.booklet = doc.meta["packet-booklet"] and true or false
+    kit_blocks.classic = doc.meta["classic-pdf"] and true or false   -- G6: classic-pdf keeps tables in the older look
+    -- A packet: a chapter that opens with a ::: spread turns to the left-hand page before its title, not after it
+    -- (kit.booklet's chapter heading looks for this marker)
+    if kit_blocks.booklet then   -- (a packet is one document: look after each chapter's heading, also inside wrappers)
+      local at_start = true
+      local function scan(blocks)
+        for i, b in ipairs(blocks) do
+          local about = (b.t == "Div" and (b.classes:includes("page-about") or b.classes:includes("subunit")))
+            or b.t == "CodeBlock" or b.t == "RawBlock"   -- (Quarto puts an empty code block after each chapter's heading)
+          local spread = b.t == "Div" and b.classes:includes("spread")
+          if b.t == "Header" and b.level == 1 then at_start = true
+          elseif at_start and spread then
+            blocks[i] = pandoc.RawBlock("typst", "#metadata(none) <spread-first>")
+            at_start = false
+          elseif b.t == "Div" and not about and not spread then
+            local inner = b.content; scan(inner); b.content = inner; blocks[i] = b
+          elseif not about then at_start = false end
+        end
+      end
+      local top = doc.blocks; scan(top); doc.blocks = top   -- (doc.blocks is a copy: change it, then put it back)
+    end
+    if not doc.meta["packet-booklet"] then
+      local kept, top = {}, true
+      for _, b in ipairs(doc.blocks) do
+        local about = b.t == "Div" and (b.classes:includes("page-about") or b.classes:includes("subunit"))
+        if top and b.t == "Div" and b.classes:includes("spread") then
+          -- (dropped)
+        else
+          if not about then top = false end
+          table.insert(kept, b)
+        end
+      end
+      doc.blocks = kept
+    end
+    local OWN_TITLE = { venn = "name", kwl = "name", ["test-head"] = "name", ["source-card"] = true, investigation = true, ["design-artifact"] = true,
+      ["feature-spread"] = "name", ["glossed-reading"] = "name", ["compare-chart"] = "name" }
+    for _, b in ipairs(doc.blocks) do
+      local skip = b.t == "Div" and (b.classes:includes("page-about") or b.classes:includes("subunit") or b.classes:includes("spread"))
+      if not skip then
+        local own = b.t == "Div" and (OWN_TITLE[b.classes[1]] or nil)
+        if own then doc.meta["opens-own-title"] = true end
+        if own == "name" then doc.meta["opens-full-page"] = true end
+        break
+      end
+    end
+    -- A heading's instructions stay with what they introduce: a short paragraph right after a heading,
+    -- with more to come, sticks to the next block (the heading already sticks to it), so a heading and its
+    -- "Draw the …" line are never left at the foot of a page on their own.
+    local out = {}
+    for i, b in ipairs(doc.blocks) do
+      local prev, nxt = doc.blocks[i - 1], doc.blocks[i + 1]
+      if b.t == "Para" and prev and prev.t == "Header" and nxt and #pandoc.utils.stringify(b) < 400 then
+        out[#out + 1] = pandoc.RawBlock("typst", "#block(sticky: true)[")
+        out[#out + 1] = b
+        out[#out + 1] = pandoc.RawBlock("typst", "]")
+      else
+        out[#out + 1] = b
+      end
+    end
+    doc.blocks = out
+    return doc
+  end
   if not quarto.doc.is_format("revealjs") then return nil end
   local strips, n = {}, 0
   doc = doc:walk({ Div = function(el)
@@ -475,5 +625,6 @@ end
 return {
   { Meta = Meta },
   { Pandoc = Pandoc },
-  { Div = Div },
+  { Div = Div, Span = function(el) return kit_blocks.span(el) end,   -- (spans first: a gloss inside a reading block)
+    Table = function(el) if kit_blocks.classic then return nil end return kit_blocks.table(el) end },           -- (a printable's tables, in the theme)
 }

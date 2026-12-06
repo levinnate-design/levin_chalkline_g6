@@ -1,0 +1,261 @@
+/* exemplar.css: the SIOP exemplar deck's own pieces (loaded by `css:` in the deck's labels, after
+   slide-kit-looks.css). Candidates for Chalkline itself once they're agreed (see V1-PLAN.md). */
+
+/* An interactive page in a frame, filling the slide under its title (the angle explorer) */
+.reveal .angle-frame {
+  display: block; width: 100%; height: 540px;
+  border: 1px solid var(--ui-line, #d6dee8); border-radius: 12px; background: #fff;
+}
+
+/* A placeholder for a picture or video still to find: says what it should show.
+   ::: placeholder
+   [Picture: a clock at 3:00, photo]
+   :::                                                                                     */
+.reveal .placeholder {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  min-height: 5em; padding: 0.6em 1em;
+  border: 3px dashed var(--ink-muted, #7b8794); border-radius: var(--radius, 12px);
+  color: var(--ink-muted, #52606d); font-style: italic; background: rgba(0, 52, 119, 0.03);
+}
+.reveal .cover .placeholder { flex: 1; }
+.reveal .placeholder + :is(.box, .tiles, .steps, .columns), .reveal :is(.box, .tiles, .steps) + .placeholder { margin-top: var(--gap, 0.6em); }
+
+/* The phase label in each slide's footer: which column of the deck this slide is in */
+.reveal .footer .phase { font-weight: 700; color: var(--accent, #003477); }
+/* The phase label sits left, clear of the slide icons (bottom left) and the ↓ button (bottom centre):
+   it stops short of the centre, and a long label wraps to a second line instead of running under the ↓ */
+.reveal .footer {
+  text-align: left !important; left: 190px !important; right: calc(50% + 34px) !important; width: auto !important;
+  white-space: normal !important; line-height: 1.2; font-size: 15px !important;
+}
+
+/* Steps stacked one under another, for a narrow column: ::: {.steps .stack} */
+.reveal .steps.stack ol { flex-direction: column; gap: 0.3em; }
+.reveal .steps.stack li { display: flex; align-items: center; gap: 0.6em; padding: 0.4em 0.7em; }
+.reveal .steps.stack li::before { margin: 0; flex: none; }
+
+/* Each column's top slide has a level-1 title (#): the same size as the other slides' titles (##) */
+.reveal .slides section:not(#title-slide) > h1 { font-size: var(--r-heading2-size, 1.6em); }
+
+/* The lesson intro as a strict grid: content and language objectives on the left, the Do now on the right
+   as tall as both, so their top and bottom edges always line up. ::::: intro-grid  (three .area blocks) */
+.reveal .intro-grid {
+  display: grid; grid-template-columns: 57fr 43fr; grid-template-rows: auto 1fr; gap: 0.5em 0.9em;
+  height: 625px; font-size: 0.68em;
+}
+.reveal .intro-grid > .area { margin: 0; min-height: 0; }
+.reveal .intro-grid > .area.content { grid-column: 1; grid-row: 1; }
+.reveal .intro-grid > .area.language { grid-column: 1; grid-row: 2; }   /* no overflow: hidden: it would cut off the vocab pop-ups */
+.reveal .intro-grid > .area.donow { grid-column: 2; grid-row: 1 / span 2; height: auto; }
+.reveal .intro-grid .area.language .tag { margin-top: 0.2em; }
+.reveal .intro-grid .vocab-gallery { max-width: 64%; --vg-min: 3.2em; }   /* four small cards in one row */
+.reveal .intro-grid .area p:has(> .tag) + .vocab-gallery { margin-top: 0.2em; }   /* under its label (no switch beside it) */
+.reveal .intro-grid .vg-switch { display: none; }   /* the Cards | Table switch: not needed here */
+
+/* A hero picture in its own column: fills the column's height, cropped to fit, rounded.
+   :::: columns  ... ::: {.column .hero width="36%"}  ![](images/photo.jpg)  :::                         */
+.reveal .slides .columns > .column.hero { display: flex; }
+.reveal .column.hero > p { margin: 0; flex: 1; display: flex; }
+.reveal .slides .columns > .column.hero > p > img, .reveal .column.hero img {
+  width: 100%; height: 100%; max-height: 520px; min-height: 420px; margin: 0;
+  object-fit: cover; border-radius: var(--radius, 12px); box-shadow: 0 6px 20px rgba(16, 35, 63, 0.18);
+}
+
+/* A two-week project calendar: a week label, then five day cards per row. Each day: a date, a stage
+   (coloured by its class), a checklist (- [ ] items) and, on a due day, a .due badge.
+   ::::: pbl-cal   [Week 1 · 第一周]{.wk}   ::: {.day .research} ... :::  (five days)  [Week 2]{.wk} ... */
+.reveal .pbl-cal {
+  display: grid; grid-template-columns: 3.4em repeat(5, 1fr); grid-auto-rows: 1fr; gap: 0.4em;
+  height: 455px; font-size: 0.5em; line-height: 1.25;
+}
+.reveal .pbl-cal > p { margin: 0; display: flex; }
+.reveal .pbl-cal .wk {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; width: 100%; text-align: center;
+  border-radius: 10px; background: var(--strong, #003477); color: var(--on-strong, #fff); font-weight: 700; line-height: 1.3;
+}
+.reveal .pbl-cal .wk .wk-zh { display: block; font-weight: 400; opacity: 0.85; font-size: 0.9em; }
+.reveal .pbl-cal .day {
+  --stage: #0087ff; display: flex; flex-direction: column; gap: 0.3em; min-height: 0;
+  padding: 0.55em 0.7em 0.65em; border-radius: 10px; background: var(--surface, #fff);
+  border: 1px solid var(--ui-line, #d6dee8); border-top: 7px solid var(--stage);
+}
+.reveal .pbl-cal .day > p { margin: 0; }
+.reveal .pbl-cal .date { font-weight: 700; color: var(--heading, #003477); margin-right: 0.2em; }
+.reveal .pbl-cal .stage {
+  display: inline-block; padding: 0.05em 0.6em; border-radius: 999px; font-size: 0.82em; font-weight: 700;
+  background: color-mix(in srgb, var(--stage) 18%, transparent); color: color-mix(in srgb, var(--stage) 70%, #10233f);
+}
+.reveal .pbl-cal ul.task-list { list-style: none; margin: 0.2em 0 0; padding: 0; }
+.reveal .pbl-cal ul.task-list li { margin: 0.25em 0; padding: 0; }
+.reveal .pbl-cal ul.task-list li label { display: flex; gap: 0.45em; align-items: flex-start; cursor: pointer; }
+.reveal .pbl-cal ul.task-list li input[type=checkbox] {
+  position: static; flex: none; width: 1.15em; height: 1.15em; margin: 0.05em 0 0; accent-color: var(--stage); cursor: pointer;
+}
+.reveal .pbl-cal ul.task-list li label:has(input:checked) { color: var(--ink-muted, #7b8794); text-decoration: line-through; }
+.reveal .pbl-cal .due {
+  display: inline-block; margin-top: auto; padding: 0.2em 0.65em; border-radius: 6px;
+  background: var(--hot, #ff8c0f); color: #10233f; font-weight: 700; font-size: 0.9em;
+}
+.reveal .pbl-cal .day > p:has(.due) { margin-top: auto; }
+.reveal .pbl-cal .day.launch { --stage: #7a5af8; }
+.reveal .pbl-cal .day.research { --stage: #0087ff; }
+.reveal .pbl-cal .day.build { --stage: #0e9f95; }
+.reveal .pbl-cal .day.feedback { --stage: #e8590c; }
+.reveal .pbl-cal .day.present { --stage: #d6336c; }
+.reveal .pbl-question { font-size: 0.62em; margin: 0 0 0.35em; }
+
+/* Comparing language, one row each: a symbol in a circle, the phrase, an example sentence. Room to breathe.
+   ::: compare-rows  ::: {.box .plain}  [>]{.sym}  [bigger than | 比…大]{.bi .phrase}  [example]{.bi}  :::  */
+.reveal .compare-rows { display: flex; flex-direction: column; gap: 0.7em; font-size: 0.95em; margin-top: 0.4em; }
+.reveal .compare-rows > .box {
+  display: grid; grid-template-columns: 2.3em 6.6em 1fr; align-items: center; column-gap: 1em; padding: 0.8em 1.1em; margin: 0;
+}
+.reveal .compare-rows > .box > p { margin: 0; }
+.reveal .compare-rows .sym {
+  display: grid; place-items: center; width: 2.1em; height: 2.1em; border-radius: 50%;
+  background: var(--accent, #0087ff); color: var(--on-accent, #fff); font-size: 1.05em; font-weight: 700; line-height: 1;
+}
+.reveal .compare-rows .phrase { font-weight: 700; color: var(--heading, #003477); line-height: 1.2; }
+.reveal .compare-rows > .box > p:last-child { padding-left: 1em; border-left: 3px solid var(--ui-line, #d6dee8); line-height: 1.35; }
+
+/* A list in a column fills the column (reveal.js makes lists inline-block, so they shrink to their words) */
+.reveal .slides .columns > .column > ul { display: block; }
+
+/* A word sort with big picture cards: ::::: sort-big  ::: {.sort} … :::  ::::: */
+.reveal .sort-big .cg-sort-chip.cg-has-pic { font-size: 21px; padding: 6px; gap: 4px; }
+.reveal .sort-big .cg-sort-chip.cg-has-pic img { width: 150px; height: 112px; }
+.reveal .sort-big .cg-sort-chip.cg-has-pic span { max-width: 150px; }
+.reveal .sort-big .cg-sort-pictures .cg-sort-col { min-height: 250px; }
+.reveal .slides .columns > .column > div > ul { display: block; }
+
+/* A longer reading, line by line: ::: reading-scroll, one [English | 中文]{.bi .fragment} per paragraph
+   (the first line without .fragment). Every line shows; the current one is highlighted and kept in the
+   middle (reading-scroll.html scrolls it), the others are grey. Vocab glosses pop up above the box. */
+.reveal .reading-scroll {
+  position: relative; box-sizing: border-box; height: 500px; overflow-y: auto; overscroll-behavior: contain;
+  padding: 230px 0.8em 230px 0.4em; font-size: 0.95em; line-height: 1.3; scrollbar-width: thin;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 82%, transparent 100%);
+          mask-image: linear-gradient(to bottom, transparent 0, #000 18%, #000 82%, transparent 100%);
+}
+.reveal .reading-scroll > p { margin: 0 0 0.35em; }
+.reveal .reading-scroll .bil,
+.reveal .reading-scroll .fragment, .reveal .reading-scroll .fragment.visible {
+  display: block; visibility: visible; opacity: 0.38; padding: 0.35em 0.7em; border-left: 5px solid transparent; border-radius: 8px;
+  transition: opacity 0.35s, background-color 0.35s, border-color 0.35s;
+}
+.reveal .reading-scroll .bil.rs-current {
+  opacity: 1; background: color-mix(in srgb, var(--accent, #0087ff) 10%, transparent); border-left-color: var(--accent, #0087ff);
+}
+.reveal .reading-scroll .bil-en, .reveal .reading-scroll .bil-zh { display: block; }
+.reveal .reading-scroll .bil-zh { font-size: 0.8em; color: var(--ink-muted, #52606d); margin-top: 0.1em; }
+.reveal .reading-scroll .vocab-term > .vocab-card { display: none !important; }   /* shown above the box instead */
+.reveal .rs-pop { display: block; position: absolute; z-index: 200; }
+.reveal .reading-scroll .bil-zh { font-size: 0.8em; color: var(--ink-muted, #52606d); margin-top: 0.1em; }
+
+/* A table that fills the slide: ::: big-table  (a Markdown table)  ::: */
+.reveal .big-table table { width: 100%; font-size: 1em; margin-top: 0.3em; }
+.reveal .big-table :is(th, td) { padding: 0.55em 0.8em; vertical-align: middle; }
+.reveal .big-table th { font-size: 0.85em; }
+
+/* The project calendar's today and past days: ::: {.day .research .today}  ::: {.day .launch .past} */
+.reveal .pbl-cal .day.past { opacity: 0.5; filter: grayscale(0.7); }
+.reveal .pbl-cal .day.today {
+  position: relative; border-width: 2px; border-color: var(--stage); border-top-width: 7px;
+  box-shadow: 0 0 0 3px color-mix(in srgb, var(--stage) 30%, transparent), 0 8px 18px rgba(16, 35, 63, 0.18);
+  transform: translateY(-3px);
+}
+.reveal .pbl-cal .day.today::after {
+  content: "Today · 今天"; position: absolute; top: -0.95em; right: 0.6em; padding: 0.1em 0.6em; border-radius: 999px;
+  background: var(--stage); color: #fff; font-size: 0.8em; font-weight: 700;
+}
+
+/* The lesson intro without a Do now: content (wider, with a preview picture) and language side by side */
+.reveal .intro-grid.no-donow { grid-template-columns: 58fr 42fr; grid-template-rows: 1fr; }
+.reveal .intro-grid.no-donow > .area.content { grid-column: 1; grid-row: 1; }
+.reveal .intro-grid.no-donow > .area.language { grid-column: 2; grid-row: 1; }
+.reveal .intro-grid .area img.preview, .reveal .intro-grid .area p:has(> img.preview) img {
+  display: block; width: 100%; max-width: none; height: 215px; object-fit: cover; margin: 0.3em 0 0.2em; border-radius: 8px;
+}
+.reveal .intro-grid .area p:has(> img.preview) { margin: 0; width: 100%; }
+.reveal .intro-grid.no-donow .area.content .lesson-info { font-size: 1.12em; }
+.reveal .intro-grid.no-donow .area.language .obj { font-size: 1.1em; margin: 0.5em 0 0.2em; }
+.reveal .intro-grid.no-donow .vocab-gallery { max-width: 100%; --vg-min: 3.4em; }
+.reveal .intro-grid.no-donow .area.language .frame { font-size: 1.1em; margin-top: 0.4em; }
+
+/* A picture that fills the whole screen, top to bottom: ::: {.cover .media .bleed} */
+.reveal .slides section:has(> .cover.bleed) { padding: 0 !important; }
+.reveal .cover.media.bleed { position: absolute; inset: -20px 0 -10px; padding: 0; }
+.reveal .cover.media.bleed img { width: 100%; height: 100%; max-height: none; object-fit: contain; }
+
+/* Group roles: a drawing on top, the role and its job, the number in the bottom right corner */
+.reveal .tiles.roles > .role-card { position: relative; padding-bottom: 2.2em; }
+.reveal .tiles.roles > .role-card > p:first-child img { width: 100%; height: auto; max-height: 112px; object-fit: contain; margin: 0 0 0.1em; }
+.reveal .tiles.roles { font-size: 0.9em; }
+.reveal .jigsaw-steps .box > div:has(> .countdown), .reveal .jigsaw-steps .box > div[style*="0.42em"] { font-size: 0.36em !important; }
+.reveal .tiles.roles > .role-card > p:has(> .num) { position: absolute; right: 0.5em; bottom: 0.45em; margin: 0; }
+
+/* Jigsaw steps: the group pictures fill the box's width */
+.reveal .jigsaw-steps .box > p:first-child > img:only-child { width: 100%; object-fit: contain; }
+.reveal .jigsaw-steps .jigsaw-timer { align-items: center; padding: 0.3em 0.6em; }
+.reveal .jigsaw-steps .jigsaw-timer > div, .reveal .jigsaw-steps .jigsaw-timer > p:has(.countdown) { font-size: 0.4em; }
+.reveal .jigsaw-steps .jigsaw-timer .kicker { margin: 0; }
+
+/* A video that will fill a wide column (16:9), still a placeholder */
+.reveal .placeholder.video-slot { aspect-ratio: 16 / 9; width: 100%; box-sizing: border-box; margin-top: 0.2em; }
+.reveal .gallery-slot { margin-top: 0.5em; font-size: 0.8em; }
+.reveal .gallery-slot > p:first-child { margin: 0 0 0.2em; }
+
+/* Stations: the list beside the map, each number in its station's colour; a small timer */
+.reveal .station-list { display: flex; flex-direction: column; gap: 0.7em; margin-top: 0.4em; }
+.reveal .station-list .row { flex-wrap: nowrap; align-items: center; }
+.reveal .station-list .st1 .num { background: #0087ff; }
+.reveal .station-list .st2 .num { background: #ff8c0f; color: #10233f; }
+.reveal .station-list .st3 .num { background: #14b8a6; }
+.reveal .station-list .st4 .num { background: #7a5af8; }
+.reveal .station-timer { margin-top: 0.9em !important; padding: 0.3em 0.8em; font-size: 0.3em; align-items: center; width: 62%; }
+.reveal .station-timer .kicker { margin: 0; }
+
+/* A checklist where a ticked line is crossed out: ::: {.box .cross-off} with - [ ] items */
+.reveal .cross-off ul.task-list { list-style: none; padding-left: 0; margin-left: 0; }
+.reveal .cross-off ul.task-list li { padding: 0; margin: 0.3em 0; }
+.reveal .cross-off ul.task-list li label { display: block; position: relative; padding-left: 1.5em; cursor: pointer; transition: opacity 0.2s; }
+.reveal .cross-off ul.task-list li input[type=checkbox] {
+  font-size: inherit; position: absolute; left: 0; top: 0.2em; width: 1em !important; height: 1em !important; min-width: 1em; margin: 0 !important; cursor: pointer; accent-color: var(--accent, #0087ff);
+}
+.reveal .cross-off ul.task-list li label:has(input:checked) {
+  text-decoration: line-through; text-decoration-thickness: 3px; text-decoration-color: var(--hot, #ff8c0f); opacity: 0.55;
+}
+
+/* An activity in the middle of the slide (not stuck at the top with space below): ::::: act-center */
+.reveal .act-center { min-height: 540px; display: flex; flex-direction: column; justify-content: center; }
+.reveal .act-center .li-img { width: 520px; max-width: 520px; height: auto; max-height: 460px; }
+.reveal .act-center .cg-sort-chip.cg-has-pic img { width: 116px; height: 90px; }
+.reveal .act-center .cg-sort-chip.cg-has-pic span { max-width: 116px; }
+.reveal .act-center .cg-sort-pictures .cg-sort-col { min-height: 230px; }
+
+/* Low on the screen, so every student can reach it: ::::: at-bottom */
+.reveal .at-bottom { position: absolute; left: 0; right: 0; bottom: 34px; }
+
+/* A packet page, shown as paper: ::: {.column .packet-page} with the page's picture */
+.reveal .slides .columns > .column.packet-page > p > img {
+  width: 100%; max-height: 545px; object-fit: contain; object-position: top; margin: 0;
+  border: 1px solid #d6dee8; box-shadow: 0 10px 28px rgba(16, 35, 63, 0.22); transform: rotate(-1.2deg); background: #fff;
+}
+
+/* Homework and next time: the top of the packet page, faded out; a photo */
+.reveal .homework { height: 100%; box-sizing: border-box; }
+.reveal .homework img.page-peek {
+  display: block; width: 100%; height: 215px; object-fit: cover; object-position: top; margin: 0.4em 0 0;
+  border: 1px solid #d6dee8; border-radius: 6px;
+  -webkit-mask-image: linear-gradient(to bottom, #000 70%, transparent); mask-image: linear-gradient(to bottom, #000 70%, transparent);
+}
+.reveal .homework img.next-photo { display: block; width: 100%; height: 330px; object-fit: cover; object-position: 50% 30%; margin: 0.4em 0 0; border-radius: 8px; }
+.reveal .homework > p:has(> img) { margin: 0; }
+
+/* A work gallery under other things in a column: smaller page pictures, so it fits above the footer */
+.reveal .gallery-slot .pdfv-thumb { height: 120px; }
+
+/* A column's first slide (a # title) is centred by Quarto; here it starts at the top like the slides
+   under it, so a column's slides line up. A .cover slide still fills and centres itself. */
+.reveal .slides > section.stack > section.level1.center:not(:has(> .cover)) { top: 0 !important; }
+.reveal .homework .pdfv-page { margin-top: 0.4em; }

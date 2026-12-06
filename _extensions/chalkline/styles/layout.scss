@@ -1,6 +1,6 @@
 /*-- scss:defaults --*/
 // Chalkline's slide kit: a few design tokens and building blocks for any slide (an experiment; see
-// course/units/00-start-here/slide-kit-slides.qmd for every piece in use). Loads after revealjs.scss,
+// guide/slide-kit-slides.qmd for every piece in use). Loads after revealjs.scss,
 // so $navy and the other brand colours are set.
 
 /*-- scss:rules --*/
@@ -27,6 +27,10 @@
   --on-strong: #fff;
   --rule: #{$blue};              // the line under slide titles, timeline dots, big numbers
   --link: #{$navy};
+  // the pill's own look, so each scheme gives it a personality (every scheme sets all nine, so a slide
+  // in one scheme inside a deck in another doesn't mix them)
+  --pill-bg: var(--hot); --pill-ink: var(--on-hot); --pill-border: 0 solid transparent; --pill-radius: 999px;
+  --pill-shadow: none; --pill-outline: none; --pill-case: none; --pill-track: normal; --pill-blur: none;
   // a slide's own background (a colour scheme sets these; schemes.html paints them behind the slide)
   --paper-image: none;           // a pattern or picture over --paper (night's grid)
   --paper-size: auto;            // its background-size: 40px 40px for a tile, cover for one picture
@@ -52,6 +56,7 @@
 // Every slide's text follows the tokens, so a colour scheme reaches Chalkline's own pieces too.
 .reveal .slides section { color: var(--ink); }
 .reveal .slides section :is(h3, h4) { color: var(--heading); }
+.reveal .slides section > h1 { color: var(--heading); }   // a column's first slide (#) too, in every scheme
 .reveal .slides section a { color: var(--link); }
 
 // A slide with no title (## {#id}): no title line either.
@@ -105,6 +110,13 @@
 .reveal .row:has(img.thumb) { flex-wrap: nowrap; align-items: center; }
 .reveal .row:has(img.thumb) > :last-child { flex: 1; min-width: 0; }
 
+// A picture alone in a column fills the column's width, as tall as the slide allows (small drawings,
+// like 240 × 180 SVGs, would otherwise stay small). A size written on the picture still wins.
+.reveal .slides .columns > .column:not(.hero) > p:only-child > img:only-child,
+.reveal .slides .columns > .column:not(.hero) > div.quarto-figure:only-child img {
+  width: 100%; height: auto; max-height: 540px; object-fit: contain; margin: 0;
+}
+
 // Columns: Quarto draws slide columns as inline blocks side by side, so they have no gap (only the
 // width of a space), always line up at the top, and a box in one can't be as tall as the other.
 // Here they are a flex row: a real gap, and columns as tall as the tallest, so boxes in them line up.
@@ -157,7 +169,9 @@
 .reveal .box.accent { background: var(--accent); color: var(--on-accent); }
 .reveal .box.hot { background: var(--hot); color: var(--on-hot); }
 .reveal .box.dark { background: var(--strong); color: var(--on-strong); }
-.reveal .box.dark, .reveal .strip { --hot-text: var(--hot); }   // the bright one reads well on dark
+.reveal .box.dark, .reveal .strip { --hot-text: var(--hot); }
+// Inline code on a dark or coloured box takes the box's own text colour (not the page's dark code colour)
+.reveal :is(.box.dark, .box.accent, .box.hot, .strip) code { color: inherit; background: rgba(255, 255, 255, 0.16); }   // the bright one reads well on dark
 .reveal .box.accent, .reveal .box.hot { --hot-text: currentColor; }
 .reveal .box.accent, .reveal .box.hot, .reveal .box.dark {
   --heading: currentColor;
@@ -200,9 +214,17 @@
   gap: 0.3em;
   flex-shrink: 0;
   padding: 0.12em 0.7em;
-  background: var(--hot);
-  color: var(--on-hot);
-  border-radius: 999px;
+  background: var(--pill-bg);
+  color: var(--pill-ink);
+  border: var(--pill-border);
+  border-radius: var(--pill-radius);
+  box-shadow: var(--pill-shadow);
+  outline: var(--pill-outline);
+  outline-offset: -0.22em;
+  text-transform: var(--pill-case);
+  letter-spacing: var(--pill-track);
+  -webkit-backdrop-filter: var(--pill-blur);
+  backdrop-filter: var(--pill-blur);
   font-size: var(--step--1);
   font-weight: 700;
 }

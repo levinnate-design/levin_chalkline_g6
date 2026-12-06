@@ -1,0 +1,52 @@
+id,kind,en,zh,answer_en,answer_zh,example,function,units,status
+GD-FRM-001,frame,I think ___ was better than ___ because ___.,我认为___比___更好，因为___。,,,I think Athens was better than Sparta because citizens could vote.,opinion,,reviewed
+GD-FRM-002,frame,I agree with ___ because ___.,我同意___，因为___。,,,I agree with Lin because the aqueduct helped everyone get clean water.,agree,,reviewed
+GD-FRM-003,frame,I see it differently. I think ___.,我的看法不同。我认为___。,,,I see it differently. I think the senate had more power than the consuls.,disagree,,reviewed
+GD-FRM-004,frame,"One reason ___ is that ___. For example, ___.",___的一个原因是___。例如，___。,,,"One reason Rome grew is that its roads connected the empire. For example, legions could move fast.",explain,,reviewed
+GD-FRM-005,stem,I would like to start by saying …,我想先说……,,,,start,,draft
+GD-FRM-006,stem,"Building on that idea, I think …",在这个想法的基础上，我认为……,,,,add,,draft
+GD-FRM-007,stem,I disagree with you because …,我不同意你的看法，因为……,,,,disagree,,draft
+GD-FRM-008,question,Can you give an example of ___?,你能举一个___的例子吗？,"One example is ___.; For example, ___.",一个例子是___。; 例如，___。,Can you give an example of a right angle? → One example is the corner of a book.,ask,,draft
+GD-FRM-009,question,What do you mean by ___?,你说的___是什么意思？,"I mean that ___.; In other words, ___.",我的意思是___。; 换句话说，___。,"What do you mean by ""turn""? → I mean that one side moves around the vertex.",clarify,,draft
+GD-FRM-010,stem,"Overall, the main points were …",总的来说，要点是……,,,,summarise,,draft
+GD-FRM-011,grammar,short adjective + -er + than,短形容词 + -er + than,,,big → bigger than; small → smaller than,compare,,draft
+GD-FRM-012,grammar,more + long adjective + than,more + 长形容词 + than,,,more accurate than; more useful than,compare,,draft
+GD-FRM-013,grammar,the same as,和……一样,,,Two right angles are the same as one straight angle.,compare,,draft
+GD-FRM-014,frame,A ___ angle is ___ than a right angle.,___角比直角___。,,,An obtuse angle is bigger than a right angle.,compare,5,draft
+GD-FRM-015,question,Is it ___ or ___?,它是___还是___？,"It is ___, because ___.; It isn't ___. It is ___.",它是___，因为___。; 它不是___，它是___。,"Is this angle acute or obtuse? → It is obtuse, because it is bigger than a right angle.",describe,,draft
+GD-FRM-016,phrase,a quarter turn,转四分之一圈,,,"After a quarter turn, the hand points to 3.",describe,5,draft
+GD-FRM-017,phrase,turn all the way around,转一整圈,,,The minute hand turns all the way around in one hour.,describe,5,draft
+GD-FRM-018,phrase,a square corner,方方正正的角,,,A book has a square corner.,describe,5,draft
+GD-FRM-019,stem,Today I learned …,今天我学到了……,,,,summarise,,draft
+GD-FRM-020,stem,A straight angle is …,平角是……,,,,describe,5,draft
+GD-FRM-021,stem,A full angle is …,周角是……,,,,describe,5,draft
+GD-FRM-022,stem,I saw a straight angle / a full angle when …,我在……的时候看到了平角／周角。,,,,describe,5,draft
+GD-FRM-023,question,What do you think about ___?,你觉得___怎么样？,"I think ___ because ___.; In my opinion, ___.",我认为___，因为___。; 在我看来，___。,What do you think about the new playground? → I think it is fun because it has a big slide.,opinion,,draft
+GD-FRM-024,question,How are ___ and ___ alike?,___和___有什么相同的地方？,They are both ___.; ___ and ___ are alike because ___.,它们都___。; ___和___相同，因为___。,How are a clock and a wheel alike? → They both turn around a center.,compare,,draft
+GD-FRM-025,question,How are ___ and ___ different?,___和___有什么不同？,"___ is ___, but ___ is ___.; One difference is ___.",___是___，但___是___。; 一个不同点是___。,"How are Athens and Sparta different? → Athens had voting, but Sparta had kings.",compare,,draft
+GD-FRM-026,question,What would happen if ___?,如果___，会发生什么？,"If ___, then ___.; I predict that ___ because ___.",如果___，那么___。; 我预测___，因为___。,"What would happen if the hand kept turning? → If it kept turning, then it would make a full angle.",cause,,draft
+GD-FRM-027,question,How do you ___?,你怎么___？,"First, ___. Then, ___. Finally, ___.",首先，___。然后，___。最后，___。,"How do you draw an angle? → First, draw a dot. Then, draw two lines from it. Finally, mark the angle.",sequence,,draft
+GD-FRM-028,question,Do you agree with ___?,你同意___吗？,"Yes, I agree because ___.; No, I see it differently. I think ___.",是的，我同意，因为___。; 不，我的看法不一样。我认为___。,"Do you agree with Lin? → Yes, I agree because a straight angle has a vertex too.",agree,,draft
+GD-FRM-029,question,Why do you think ___?,你为什么认为___？,I think so because ___.; One reason is ___.,我这样认为，因为___。; 一个原因是___。,Why do you think Rome built roads? → One reason is that soldiers could move fast.,explain,,draft
+GD-FRM-030,frame,The hands make a ___.,两根指针组成了一个___。,,,,describe,5,draft
+GD-FRM-031,frame,"In my home, the ___ turns.",在我家，___会转动。,,,,describe,5,draft
+GD-FRM-032,frame,"At 4:00, the hands make an ___ angle.",4点时，两根指针组成一个___角。,,,,describe,5,draft
+GD-FRM-033,frame,"I think ___, because ___.",我认为___，因为___。,,,,opinion,,draft
+GD-FRM-034,frame,I see a straight angle when ___.,当___时，我看到了平角。,,,,describe,5,draft
+GD-FRM-035,frame,I want to add that ___.,我想补充：___。,,,,add,,draft
+GD-FRM-036,frame,Can you say more about ___?,你能再多说说___吗？,,,,ask,,draft
+GD-FRM-037,frame,"An obtuse angle is bigger than ___, but smaller than ___.",钝角比___大，但比___小。,,,,compare,5,draft
+GD-FRM-038,frame,"At ___, the clock hands make a ___ angle. It is ___ than a right angle.",___时，两根指针组成一个___角。它比直角___。,,,,describe,5,draft
+GD-FRM-039,frame,The main problem is ___.,我们时代最大的困境是___。,,,,explain,,draft
+GD-FRM-040,frame,Our school believes the best way is ___.,我们学派认为最好的办法是___。,,,,opinion,,draft
+GD-FRM-041,frame,This idea works because ___.,这样做的原因是___。,,,,explain,,draft
+GD-FRM-042,frame,"If rulers follow our idea, ___ will happen.",如果君主采纳我们的思想，___将会发生。,,,,cause,,draft
+GD-FRM-043,frame,The ___ school said rulers should ___.,___学派认为统治者应该___。,,,,explain,,draft
+GD-FRM-044,frame,"I agree with ___, because ___.",我同意___，因为___。,,,,agree,,draft
+GD-FRM-045,frame,A straight angle is ___ than a right angle.,平角比直角___。,,,,compare,5,draft
+GD-FRM-046,frame,My angle is ___ than a right angle because ___.,我的角比直角___，因为___。,,,My angle is bigger than a right angle because it opens wider than the corner of a page.,compare,5,draft
+GD-FRM-047,frame,My thinker believed that ___ because ___.,我的思想家认为___，因为___。,,,"My thinker, Mozi, believed that we should care about everyone because then there would be no wars.",explain,,draft
+GD-FRM-048,frame,Some Romans wanted to keep the republic because ___.,一些罗马人想保留共和国，因为___。,,,Some Romans wanted to keep the republic because citizens could vote for their leaders.,explain,,draft
+GD-FRM-049,phrase,"___, so ___",___，所以___,,,"The river flooded, so the farmers built canals.",cause,,draft
+GD-FRM-050,phrase,"___, which led to ___",___，这导致了___,,,"The canals made more food, which led to bigger cities.",cause,,draft
+GD-FRM-051,phrase,because ___,因为___,,,People needed rules because the cities were crowded.,cause,,draft

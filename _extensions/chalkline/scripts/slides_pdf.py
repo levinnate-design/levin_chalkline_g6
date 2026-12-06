@@ -26,6 +26,7 @@ from urllib.parse import unquote, urlsplit
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from catalog import front_matter  # noqa: E402
 from extension import ROOT  # noqa: E402
+import build_cache  # noqa: E402  (the publish workflow: reuse PDFs of decks that didn't change)
 
 CHANNELS = ["chrome", "msedge"]   # browsers Playwright can use without downloading its own
 # Several decks print at once in separate tabs; without these, Chrome slows the tabs it treats
@@ -36,7 +37,9 @@ WORKERS = max(1, min(4, (os.cpu_count() or 2) // 2))
 READY = """() => window.Reveal && Reveal.isReady && Reveal.isReady()
            && document.querySelectorAll('.pdf-page').length > 0
            && [...document.images].every(i => i.complete || !i.offsetParent)
-           && !document.querySelector('.pdfv[data-pending]')"""
+           && !document.querySelector('.pdfv[data-pending]')
+           && (!window.chalklineSlideFit || window.chalklineSlideFit.done)"""
+# (G6: slide-fit.html shrinks too-tall slides to fit their page; wait until it has gone through them all)
 # (images that aren't shown, like the vocab pop-up pictures, load lazily and may never load: skip them;
 #  .pdfv[data-pending]: a {{< pdf-viewer >}} still drawing its pages)
 
@@ -130,7 +133,7 @@ def main():
                or "teacher" in os.environ.get("QUARTO_PROJECT_OUTPUT_DIR", ""))
     out_dir = ROOT / os.environ.get("QUARTO_PROJECT_OUTPUT_DIR", "_site-teacher" if teacher else "_site")
 
-    todo = []
+    todo, keys, reused = [], {}, 0
     only = arg("--deck")
     for src in decks():
         rel = src.relative_to(ROOT)
@@ -138,15 +141,24 @@ def main():
             continue
         html, pdf = out_dir / rel.with_suffix(".html"), out_dir / rel.with_suffix(".pdf")
         if not html.exists():
-            continue   # not built in this site (a parent build leaves most decks out)
+            continue   # not built in this site (the student site leaves teacher-only decks out)
         if "--stale" in sys.argv and pdf.exists() and pdf.stat().st_mtime >= html.stat().st_mtime:
             continue
+        k = build_cache.key("slides-pdf", [src if src.parent == ROOT / "course" else src.parent],   # a deck right in course/: just itself
+                             ("teacher" if teacher else "student") + ":" + rel.as_posix())
+        if build_cache.restore("slides-pdf", k, pdf):
+            reused += 1
+            continue
+        keys[pdf] = k
         todo.append((rel, pdf))
-    if not todo:
-        return
-
-    query = "?print-pdf" + ("&showNotes=separate-page" if teacher else "")
-    asyncio.run(print_all(out_dir, [(ORIGIN + rel.with_suffix(".html").as_posix() + query, pdf) for rel, pdf in todo]))
+    if todo:
+        query = "?print-pdf" + ("&showNotes=separate-page" if teacher else "")
+        asyncio.run(print_all(out_dir, [(ORIGIN + rel.with_suffix(".html").as_posix() + query, pdf) for rel, pdf in todo]))
+        for pdf, k in keys.items():
+            build_cache.store("slides-pdf", k, pdf)
+    build_cache.note("slides_pdf", reused, len(todo))
+    if not only and "--stale" not in sys.argv:
+        build_cache.prune("slides-pdf")
 
 
 if __name__ == "__main__":

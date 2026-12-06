@@ -1,0 +1,64 @@
+---
+title: "Printable Templates"
+type: reference
+description: "The printables to copy: worksheet, handout, checklist, and page layouts with pictures (a mixed page, picture steps, a picture column). Each with its pages, what it's for, and the file to copy."
+order: 4
+audience: [teacher]
+format: html
+---
+
+Printables are files, not slides: copy one into your unit folder, change its words, and render it. Its labels at the top (`title`, `type`, `order`, `audience`, `description`) put it in the unit's page and its packet. The pieces they use (blanks, lines, drawing boxes, word banks, vocab with 中文) are listed in each file's comments and in `_extensions/chalkline/shortcodes.lua`.
+
+::: {.callout-note title="Packet pages"}
+For the pages of a unit packet (A3, folded), see **Packet Templates**: about 30 page layouts in three print themes, with a teacher edition and loose sheets.
+:::
+
+## Worksheet: Angle Hunt
+
+**Use it for:** the lesson's main task: find, draw and name, then one sentence with a frame · any "find it in the room" task · a lab record sheet.
+**Pieces:** a word bank in a `.panel`, `.work-space` boxes (dotted) in a `side-by-side` row, `{{</* blank */>}}` lines, and a `.recall` frame with its example answer for the teacher edition. **File:** `course/guide/02-chalkline/samples/angle-hunt.qmd` (copy it from Chalkline's `guide/samples/angle-hunt.qmd`).
+
+{{< pdf-viewer "samples/angle-hunt.pdf" layout="gallery" title="Angle Hunt" >}}
+
+## Handout: Thinker Card
+
+**Use it for:** a card students fill in about a person, a place or a thing · a museum card · a character profile.
+**Pieces:** a `.panel` to choose from, `{{</* blank */>}}` lines, `.work-space` boxes (lines; blank for the drawing), and a `.recall` frame to say to a partner. **File:** `guide/samples/example-handout.qmd`.
+
+{{< pdf-viewer "samples/example-handout.pdf" layout="gallery" title="Thinker Card" >}}
+
+## Checklist: Self-Check
+
+**Use it for:** the packet page students do before they leave: rate each "I can" with stars, show it, write one sentence · a self-assessment before a test · peer feedback.
+**Pieces:** `::: {.self-check lesson="true"}` (a list of "I can" lines, four stars each; leave out `lesson` for a unit's check, 1 2 3 at the start and the end), a `.work-space`, a `.recall` frame; teacher look-fors in a teacher-only block. **File:** `guide/samples/self-check.qmd`.
+
+{{< pdf-viewer "samples/self-check.pdf" layout="gallery" title="Self-Check" >}}
+
+## Page layouts with pictures
+
+Three layouts for pages that are mostly pictures and words: a page to read, to keep, or to explain how something works. Copy the closest one and change its words and pictures. Each file's comment at the top says how it's laid out.
+
+**In a real unit:** the Ancient Rome example's packet has one of each: *The Roman Army* (a mixed page), *How Rome Grew* (picture steps) and *Greek Roots, Roman Buildings* (a picture column). See them on **Packet Templates**, under "Every page, and what it's for".
+
+### Mixed page: text, pictures and tables
+
+**Use it for:** an information handout with a few short sections, each with a picture or a table · a "how it works" page: the idea, a drawing, the parts in a table · a reference page to keep in the packet.
+**Pieces:** a drawing beside the text (`::: {.side-by-side widths="3, 2"}`), two photos in a row (`::: {layout-ncol=2}`, each `{width="100%" height="50mm"}` so they match), Markdown tables, a `.panel`, a `.recall`, and a `.work-space` with `height="fill"` to finish the last page. **File:** `guide/samples/mixed-page.qmd`.
+
+**What makes it look tidy:** every picture has a size, so it never pushes the next section onto a new page and leaves a gap. Captions are small and grey, with no "Figure 1:". Tables take the page's width and the theme's colours; a column is as wide as its longest cell needs (set them with `: {tbl-colwidths="[30,70]"}` under the table), and a short table is never split across two pages. The last task fills the rest of the page, so there's no half-empty page.
+
+{{< pdf-viewer "samples/mixed-page.pdf" layout="gallery" title="Aqueducts and Roads" >}}
+
+### Picture steps: a process, one picture per step
+
+**Use it for:** how something works, one step at a time · instructions: how to make or build something · a sequence or a history: how something changed over time.
+**Pieces:** `::: picture-steps`, one line per step: `- ![](images/step1.jpg) | Title | What happens.` The pictures go down the left third of the page, each step's number, title and words beside its picture. All pictures are one height (`height="31mm"`), cropped to fill it, unless that would cut away more than half of one (a tall statue): then it's shown whole. `fit="contain"` shows every picture whole. A step is never split across pages. **File:** `guide/samples/picture-steps.qmd`.
+
+{{< pdf-viewer "samples/picture-steps.pdf" layout="gallery" title="How Clocks Changed" >}}
+
+### Picture column: pictures beside a box of text
+
+**Use it for:** a reading with pictures to look at (people, places, objects) · a short article with photos down the side · a source page: the pictures, then the text about them.
+**Pieces:** `::: {.picture-column title="…"}`: the pictures first, each `![Caption](picture)`, then the text. The pictures go down the left third; the text goes in one box beside them that runs on its own (it isn't lined up with the pictures) and ends level with the last picture. `height="46mm" fit="contain"` makes the pictures one height without cropping them; `side="right"` puts them on the right; `box="false"` leaves out the box. **File:** `guide/samples/picture-column.qmd`.
+
+{{< pdf-viewer "samples/picture-column.pdf" layout="gallery" title="Three Thinkers" >}}

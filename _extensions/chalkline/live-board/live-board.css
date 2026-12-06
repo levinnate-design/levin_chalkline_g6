@@ -1,0 +1,111 @@
+/* Live boards (live-board.js): the frame, the join bar under it, and the big QR code.
+   Colors, corners and buttons from Chalkline's design layer (ui/ui.css). */
+.reveal .live-board { --lb-h: 430px; display: flex; flex-direction: column; gap: 10px; width: 100%; margin: 0.2em 0 0; text-align: left; }
+.reveal .live-board .lb-stage { position: relative; height: var(--lb-h); }
+.reveal .live-board .lb-frame {
+  box-sizing: border-box; display: block; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0;
+  border: 1px solid var(--ui-line, #d6dee8); border-radius: var(--ui-r, 14px); background: #fff;
+}
+.reveal .live-board .lb-frame[hidden], .reveal .live-board .lb-empty[hidden],
+.reveal .live-board .lb-bar[hidden], .reveal .live-board .lb-field[hidden], .reveal .live-board .lb-btn[hidden], .reveal .live-board .lb-actions[hidden] { display: none; }
+.reveal .live-board .lb-empty {
+  box-sizing: border-box; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.2em;
+  padding: 1em 2em; border: 2px dashed var(--ui-line-strong, #aebdd0); border-radius: var(--ui-r, 14px);
+  background: var(--ui-soft, #f3f5f8); color: var(--ui-muted, #5b6b80); font-size: 0.6em; text-align: center;
+}
+.reveal .live-board .lb-empty p { margin: 0; max-width: 34em; }
+.reveal .live-board .lb-empty .lb-empty-head { color: var(--ui-ink, #10233f); font-size: 1.3em; font-weight: 700; }
+.reveal .live-board .lb-empty.lb-print { border-style: solid; background: #fff; }
+.reveal .live-board .lb-print-code svg { width: calc(var(--lb-h) - 90px); height: calc(var(--lb-h) - 90px); }
+.reveal .live-board .lb-print-url { color: var(--ui-ink, #10233f); font-weight: 600; word-break: break-all; }
+
+.reveal .live-board .lb-bar {
+  display: flex; align-items: center; gap: 12px; min-height: 64px; padding: 6px 10px 6px 6px;
+  border: 1px solid var(--ui-line, #d6dee8); border-radius: var(--ui-r, 14px); background: var(--ui-surface, #fff);
+  box-shadow: var(--ui-shadow-sm); font-size: 0.5em; line-height: 1.25;
+}
+.reveal .live-board .lb-mini {
+  flex: none; width: 60px; height: 60px; padding: 0; border: 1px solid var(--ui-line, #d6dee8); border-radius: var(--ui-r-sm, 10px);
+  background: #fff; cursor: zoom-in; overflow: hidden;
+}
+.reveal .live-board .lb-mini:empty { display: none; }
+.reveal .live-board .lb-mini svg { display: block; width: 100%; height: 100%; }
+.reveal .live-board .lb-mini:hover { border-color: var(--ui-focus, #0087ff); }
+.reveal .live-board .lb-join { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.reveal .live-board .lb-label { color: var(--ui-muted, #5b6b80); font-weight: 600; }
+.reveal .live-board .lb-url {
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  color: var(--ui-ink, #10233f); font-size: 1.35em; font-weight: 700; text-decoration: none;
+}
+.reveal .live-board .lb-url:hover { color: var(--ui-focus, #0087ff); text-decoration: underline; }
+.reveal .live-board .lb-actions { flex: none; display: flex; gap: 6px; }
+.reveal .live-board .lb-btn { font-size: 0.85em; white-space: nowrap; }
+.reveal .live-board .lb-field { width: 100%; font-size: 0.5em; }
+
+/* The big QR code: over the whole screen */
+.lb-pop {
+  position: fixed; inset: 0; z-index: 2000; display: grid; place-items: center;
+  background: rgba(16, 35, 63, 0.55); cursor: zoom-out;
+}
+.lb-pop-card {
+  display: flex; flex-direction: column; align-items: center; gap: 1.5vmin; padding: 3vmin 4vmin;
+  border-radius: var(--ui-r-lg, 20px); background: #fff; box-shadow: var(--ui-shadow-pop);
+  color: var(--ui-ink, #10233f); font-family: "Source Sans 3", "Source Sans Pro", system-ui, sans-serif; text-align: center;
+}
+.lb-pop-label { font-size: 4.5vmin; font-weight: 700; }
+.lb-pop-code svg { display: block; width: 66vmin; height: 66vmin; }
+.lb-pop-url { max-width: 80vw; font-size: 3.2vmin; font-weight: 600; word-break: break-all; }
+.lb-pop-hint { color: var(--ui-muted, #5b6b80); font-size: 2vmin; }
+
+/* Zoom: the board drawn bigger, then scaled down, so more of it fits (zoom="0.7"; Padlet starts at 0.7) */
+.reveal .live-board .lb-frame { --lb-zoom: 1; width: calc(100% / var(--lb-zoom)); height: calc(100% / var(--lb-zoom)); transform: scale(var(--lb-zoom)); transform-origin: 0 0; }
+.reveal .live-board .lb-stage { overflow: hidden; border-radius: var(--ui-r, 14px); }
+
+/* Full screen (the default): the board fills the slide; a small card in the corner holds the QR code,
+   the link and the buttons; the slide's title, if any, sits on top of the board */
+.reveal .slides section.lb-full-slide { padding: 0; }
+.reveal .live-board.lb-full { position: absolute; top: 0; left: 0; width: 100%; height: var(--slide-height, 700px); margin: 0; gap: 0; }
+.reveal .live-board.lb-full .lb-stage { height: 100%; }
+.reveal .live-board.lb-full .lb-frame { border: 0; border-radius: 0; }
+.reveal .live-board.lb-full .lb-stage { border-radius: 0; }
+.reveal .live-board.lb-full .lb-bar {
+  position: absolute; right: 80px; bottom: 0; z-index: 5; max-width: 46%;   /* flush with the slide's bottom edge */
+  flex-wrap: wrap; min-height: 0; padding: 6px 34px 6px 6px; gap: 8px; font-size: 0.42em; opacity: 0.96;
+  border-bottom: 0; border-radius: var(--ui-r, 14px) var(--ui-r, 14px) 0 0;
+}
+.reveal .live-board.lb-full .lb-mini { width: 76px; height: 76px; }
+.reveal .live-board.lb-full .lb-join { flex: 1 1 10em; }
+.reveal .live-board.lb-full .lb-actions { flex: 1 1 100%; flex-wrap: wrap; }
+.reveal .live-board.lb-full .lb-field { position: absolute; right: 80px; bottom: 112px; z-index: 6; width: 46%; }
+.reveal section.lb-full-slide > h2 {
+  position: absolute; top: 10px; left: 50%; transform: translateX(-50%); z-index: 5; margin: 0; padding: 0.15em 0.5em;
+  max-width: 60%; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 0.75em; background: rgba(255, 255, 255, 0.92); border-radius: var(--ui-r, 14px);
+  box-shadow: var(--ui-shadow-sm);
+}
+.reveal section.lb-full-slide > h2::after { display: none; }
+
+/* A room that shares only in its own tab (Excalidraw): its QR code and an Open button, no frame */
+.reveal .live-board .lb-empty.lb-open { gap: 0.5em; font-size: 0.55em; background: var(--ui-surface, #fff); border-style: solid; }
+.reveal .live-board .lb-open-code { padding: 0; border: 1px solid var(--ui-line, #d6dee8); border-radius: var(--ui-r-sm, 10px); background: #fff; cursor: zoom-in; }
+.reveal .live-board .lb-open-code svg { display: block; width: min(44vh, 300px); height: min(44vh, 300px); }
+.reveal .live-board .lb-open-url { color: var(--ui-ink, #10233f); font-weight: 700; font-size: 1.2em; }
+.reveal .live-board .lb-empty.lb-open .lb-btn { font-size: 1.1em; }
+/* The QR code and link are already big in the middle: the corner card keeps only New room and Edit link */
+.reveal .live-board.lb-is-open .lb-mini, .reveal .live-board.lb-is-open .lb-join,
+.reveal .live-board.lb-is-open .lb-needs-link { display: none; }
+.reveal .live-board.lb-full.lb-is-open .lb-bar { bottom: 0; }
+.reveal .live-board.lb-full.lb-is-open .lb-bar:not(:has(.lb-btn:not(.lb-needs-link))) { display: none; }
+
+/* The fold button (top right of the corner card) and the folded card: a small "Join" tab */
+.reveal .live-board .lb-fold { display: none; }
+.reveal .live-board.lb-full .lb-fold {
+  display: inline-flex; align-items: center; gap: 4px; position: absolute; top: 4px; right: 4px;
+  min-width: 26px; height: 26px; padding: 0 4px; border: 0; border-radius: 8px; background: transparent;
+  color: var(--ui-muted, #5b6b80); font: 700 13px/1 "Source Sans 3", system-ui, sans-serif; cursor: pointer;
+}
+.reveal .live-board.lb-full .lb-fold:hover { background: var(--ui-soft, #eef3f8); color: var(--ui-ink, #10233f); }
+.reveal .live-board.lb-full .lb-fold svg { width: 20px; height: 20px; }
+.reveal .live-board.lb-full.lb-folded .lb-bar { padding: 0; gap: 0; }
+.reveal .live-board.lb-full.lb-folded .lb-bar > :not(.lb-fold) { display: none; }
+.reveal .live-board.lb-full.lb-folded .lb-fold { position: static; height: 34px; padding: 0 12px; font-size: 15px; color: var(--ui-ink, #10233f); }
+.reveal .live-board.lb-full.lb-is-open.lb-folded .lb-bar { display: flex; }

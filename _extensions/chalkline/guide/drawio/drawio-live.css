@@ -1,0 +1,32 @@
+/* Live draw.io infographics (drawio-live.js): hover or tap a box to lift it and fade the rest. */
+.drawio-live svg { width: 100%; height: auto; display: block; overflow: visible; }   /* visible: a lifted box's glow and grow aren't cut off at the edges */
+.drawio-live svg g[data-cell-id] { transition: opacity 0.25s, filter 0.25s, transform 0.25s; }
+.drawio-live .live-box { cursor: pointer; transform-box: fill-box; transform-origin: center; }
+.drawio-live .live-box:hover, .drawio-live .live-box.focus {
+  transform: scale(1.04);
+  filter: drop-shadow(0 8px 14px rgba(0, 52, 119, 0.35)) brightness(1.06);
+}
+/* While a box is hovered (or tapped), everything else fades. */
+.drawio-live svg:has(.live-box:hover) g[data-cell-id]:not(:hover):not([data-cell-id="0"]):not([data-cell-id="1"]),
+.drawio-live svg:has(.live-box.focus) g[data-cell-id]:not(.focus):not([data-cell-id="0"]):not([data-cell-id="1"]) {
+  opacity: 0.3;
+}
+.drawio-label {
+  display: inline-block; font-size: 0.45em; font-weight: 700; color: #003477; background: #fff1e2;
+  border: 1.5px solid #ff8c0f; border-radius: 999px; padding: 0.1em 0.8em; vertical-align: middle;
+}
+/* Recall mode (data-mode="recall"): blank boxes with a "?", tap to show. */
+.drawio-live { position: relative; }
+.drawio-live .recall foreignObject, .drawio-live .recall text:not(.recall-q) { transition: opacity 0.3s; }
+.drawio-live .recall:not(.shown) foreignObject, .drawio-live .recall:not(.shown) text:not(.recall-q) { opacity: 0; }
+.drawio-live .recall:not(.shown) :is(rect, path) { stroke-dasharray: 7 5; stroke-width: 2; }
+.drawio-live .recall-q {
+  font: 800 28px "Source Sans 3", sans-serif; fill: #003477; opacity: 0.5; text-anchor: middle; dominant-baseline: central;
+  pointer-events: none; transition: opacity 0.3s;
+}
+.drawio-live .recall.shown .recall-q { opacity: 0; }
+.drawio-live .drawio-recall-btn {
+  position: absolute; right: 0; bottom: -2.4em; font: 700 0.42em "Source Sans 3", sans-serif; cursor: pointer;
+  padding: 0.35em 1em; border-radius: 999px; border: 1.5px solid var(--line, #c9d6ea); background: var(--surface-2, #fff); color: var(--heading, #003477);
+}
+.drawio-live .drawio-recall-btn:hover { border-color: var(--accent, #14d7cd); }

@@ -47,6 +47,26 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 06:07] COMPLETED — Visible Style button for slide theme (PR 2)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** _extensions/chalkline/scheme-picker.html, _extensions/chalkline/filter.lua, TOOL-CHANGES.md
+- **Notes:** Style button on both sites, remembers deck and all-decks choice in browser. Pushed to slides-john-style-popout (PR 2, unmerged).
+### [2026-12-06 05:58] COMPLETED — Picture pop-out, slide fit, John's slide styles, slide formatting pass (PR)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** _extensions/chalkline/picture-popout.html, _extensions/chalkline/slide-fit.html, _extensions/chalkline/filter.lua, _extensions/chalkline/scripts/slides_pdf.py, brand/revealjs.scss, _quarto.yml, CLAUDE.md, TOOL-CHANGES.md, egypt-slides.qmd, unit-1-review-slides.qmd, draft mesopotamia-slides.qmd
+- **Notes:** 65 of 145 overflowing slides now fit; 9 split into continued slides. Slide PDFs readable, one page per slide. On branch slides-john-style-popout.
+### [2026-12-06 04:24] COMPLETED — Build cache in the publish workflow (PR 1)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** .github/workflows/publish.yml, TOOL-CHANGES.md
+- **Notes:** Caches slide PDFs and slide pictures between GitHub builds only; local builds unchanged. Tested: second build reused all 10 slide PDFs and 9 picture sets, identical output.
+### [2026-12-06 03:30] COMPLETED — Merge conflict-free upstream Chalkline v1.0.1 updates (branch upstream-v1.0.1-clean-merge, PR)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** _extensions/chalkline/, _quarto.yml, _quarto-teacher.yml, .gitignore, course/guide/_metadata.yml, scripts/student_copies.py, TOOL-CHANGES.md
+- **Notes:** Conflicting files and the packet kit held back for Nate's approval (classic-pdf: true). Full student and teacher renders checked; same PDFs as main.
 ### [2026-12-04 13:41] COMPLETED — Publish Indus G6 slides + reading packet to live G6 site
 - **AI Assistant:** Claude
 - **Status:** COMPLETED

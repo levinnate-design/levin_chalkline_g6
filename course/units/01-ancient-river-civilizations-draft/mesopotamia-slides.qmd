@@ -270,13 +270,18 @@ War captives and debtors; did unpaid forced labor. \
 3. **Step 3: Evidence (证据)** $\rightarrow$ Prove it! \
    *([用什么证据证明结论？]{.zh})*
 
+:::
+::::
+
+---
+
+## Artifact Analysis: Sentence Starters · [表达支架]{.zh}
+
 ::: {.callout-tip title="✍️ Sentence Starters 表达支架" icon=false}
 - *"I infer that the king wanted to..."* *(我推断国王想要……)*
 - *"This shows that Sumerians believed..."* *(这说明苏美尔人相信……)*
 - *"My evidence is..."* *(我的证据是……)*
 :::
-:::
-::::
 
 ---
 

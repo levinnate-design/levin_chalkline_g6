@@ -34,3 +34,9 @@ vocab/app/
 _freeze/
 
 **/*.quarto_ipynb
+
+# The Chalkline guide: copied from the Chalkline extension before every teacher render (scripts/guide.py)
+course/guide/02-chalkline/
+
+# the publish step's memory of the last build (scripts/build_cache.py)
+.chalkline-cache/

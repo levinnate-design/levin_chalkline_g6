@@ -8,6 +8,13 @@ Newest entries first.
 
 <!-- Entries go below this line. Copy this template:
 
+## 2026-12-06: Visible "Style" button that remembers the slide theme
+- **Asked for:** "There's still no style button to use to set the slide theme."
+- **Why:** the colour-scheme palette was a faint icon, only on the teacher site, hidden under the clock, and forgot the choice on reload.
+- **Changed:** `_extensions/chalkline/scheme-picker.html`: labelled "Style" button above the clock; "Every slide" choices are remembered for the deck in this browser; new "Keep for all decks" makes a choice the default for every deck; Reset clears this deck's choice and the all-decks default. `_extensions/chalkline/filter.lua`: the palette shows on the student site too (still off with `palette: false`).
+- **Who it helps:** probably every Chalkline course (teachers who present from the public site).
+- **AI assistant:** Claude
+
 ## YYYY-MM-DD: short title
 - **Asked for:** what the teacher wanted, in their words if they gave them.
 - **Why:** the reason they gave, or "not given".
@@ -15,6 +22,41 @@ Newest entries first.
 - **Who it helps:** this course only, or probably every Chalkline course.
 - **AI assistant:** which one made the change.
 -->
+
+## 2026-12-06: Picture pop-out, slide fit, John's slide styles, slide formatting pass
+- **Asked for:** "Also add John's styling and also double check the formatting of slides, add a pop out function for images (so that they can be enlarged in an overlay over the slide text, such that their pane can be better fit into slide text so there isn't as much overflow)"
+- **Why:** 65 of 145 slides in the 9 G6 decks ran past the bottom of the 1050 × 700 canvas (some by half a slide), and a row of vocab cards ran off the right edge.
+- **Changed:**
+  - `_extensions/chalkline/picture-popout.html` (new): click any slide picture to see it large in an overlay; click, ✕ or Esc closes it. `picture-popout: false` turns it off for a deck, `{.no-popout}` for one picture.
+  - `_extensions/chalkline/slide-fit.html` (new): a slide that runs past the bottom gets smaller pictures and text in turns (pictures only while that helps; text to 75% at most) when it is shown, in slide PDFs too. `slide-fit: false` / `{.no-fit}` turn it off.
+  - `_extensions/chalkline/filter.lua`: includes both on every slide deck.
+  - `brand/revealjs.scss`: John's official-deck pieces from upstream v1.0.1 (G6's contrast rules kept); vocab card rows wrap, five to a row.
+  - `_quarto.yml`: slides load `brand/themes/official.scss` (the official Mingwan style, picked per deck with `slide-scheme: official` or from the palette); the emblem is copied into the site.
+  - `CLAUDE.md`: the image rule mentions the pop-out and slide fit.
+  - Slide PDFs (the backups next to each deck): `brand/revealjs.scss` no longer turns every slide's text white in the PDF (the dark-slide rule only follows the slide on screen), and `scripts/slides_pdf.py` waits for the slide fit, which also gives a fitted slide one page instead of spilling onto a second.
+  - Content: 9 long slides split into "(continued · 续)" slides, nothing cut (Egypt 6, Unit 1 review 1, draft Mesopotamia 1, plus the Egypt exit ticket and vocab cards on their own slides).
+- **Who it helps:** probably every Chalkline course (the pop-out and slide fit).
+- **AI assistant:** Claude
+
+## 2026-12-06: Faster publishing with the build cache
+- **Asked for:** "I do want the faster publishing, but I don't want to disrupt current files on local/live."
+- **Why:** each publish rebuilt every slide PDF and slide picture, even for decks that didn't change.
+- **Changed:** `.github/workflows/publish.yml`: keeps `.chalkline-cache` between GitHub builds (actions/cache) and sets `CHALKLINE_CACHE` for the student-site build, as upstream Chalkline v1.0.1 does. Builds on a computer are unchanged (the cache is off unless that variable is set).
+- **Who it helps:** this course; upstream already has it.
+- **AI assistant:** Claude
+
+## 2026-12-06: Merge the conflict-free part of upstream Chalkline v1.0.1
+- **Asked for:** "Merge the updates that don't cause conflicts then create a table with changes that I should manually approve."
+- **Why:** bring G6 up to date with John's Chalkline (insufficientdoubt/project-chalkline, v1.0.1, 10 Nov 2026) after an audit; G6 was at the 29 Oct 2026 tool.
+- **Changed:**
+  - `_extensions/chalkline/`: every new upstream file (the guide with the Template Library and example units, packet kit files, live boards, Routines, mood check-ins, frames, vocab gallery, slide overview labels, scheme picker, zoom, build cache, `update.py`) and every upstream update to files G6 had not changed (PDF viewer, games, styles, schemes, toolbox, `blocks.lua`, `chalkline.py`, …).
+  - Merged with G6's own changes, both kept: `shortcodes.lua`, `typst-template.typ`, `slide_pictures.py`, `vocab_terms.py` (clean merges); `filter.lua` (Routines added to G6's toolbox list); `catalog.py` (upstream packet code plus G6's summatives, test-unit groups and teacher-folder drafts).
+  - Packet kit held back: `classic-pdf: true` in `_quarto.yml` keeps every G6 PDF in the old layout (`typst-show.typ` and the table hook in `filter.lua` check it); `course/guide/_metadata.yml` turns it off for the guide only. `scripts/packets.py` stays G6's version (plus `vocab/` copied into the build folder).
+  - `_extension.yml`: upstream's, but G6 keeps the `slide-style` filter; version 1.0.1 with a note not to run `chalkline.py update`.
+  - `_quarto-teacher.yml`: "How to use Chalkline" (`auto: course/guide`) in the sidebar. `.gitignore`: the generated guide copy and build cache. `scripts/student_copies.py`: skips the guide.
+  - Not merged, waiting for approval: `countdown.html`, `brand/revealjs.scss`, `_quarto.yml`/`_quarto-student.yml` upstream changes, `.github/workflows/publish.yml`, `vocab/config.js`, `vocab/schema.yaml`, `brand/README.md`, the upstream deletions (slide-style experiment, `style.js`, a logo licence) and the VS Code "Update Chalkline" task.
+- **Who it helps:** this course (it tracks upstream Chalkline).
+- **AI assistant:** Claude
 
 ## 2026-12-04: Publish `layout: pdf` support ahead of the Egypt work
 - **Asked for:** "Push the recent updates to Indus to G6 Chalkline (live)", only the Indus commits.

@@ -11,8 +11,7 @@ Labels read from each document's front matter:
     description   one line, shown in the overview
     order         optional number, to sort documents within a unit
     packet        optional: false leaves a printable out of its unit packet
-    audience      list: teacher, student, parent. `student`: on the student site (else teachers only);
-                  `parent`: also listed on the student site's "For families" page
+    audience      list: teacher, student. `student`: on the student site (else teachers only)
 
 Each unit folder's index.qmd describes the unit (title, unit number, objectives).
 External resources (posters, manuals, other websites) are
@@ -90,17 +89,15 @@ def formats_of(meta):
     return [FORMATS.get(n.split("+")[0], n) for n in names]
 
 
-SECTION_DIRS = ("units", "summatives")
+SECTION_DIRS = ("units", "summatives")   # G6: summative folders are listed like units
 
 
 def load_units():
     """One entry per unit or summative folder, in folder order: id, section, number, title, description, objectives."""
     units = []
     for section in SECTION_DIRS:
-        sec_dir = COURSE / section
-        if not sec_dir.exists():
-            continue
-        for folder in sorted(sec_dir.iterdir()):
+        sec_dir = COURSE / section   # (a new course may have none yet)
+        for folder in sorted(sec_dir.iterdir()) if sec_dir.is_dir() else []:
             index = folder / "index.qmd"
             if not folder.is_dir() or not index.exists():
                 continue
@@ -128,8 +125,30 @@ def load_packets():
     plus "files" (the .qmd paths) and "extras" (the PDF paths)."""
     packets = []
     for unit in load_units():
-        section = unit.get("section", "units")
-        folder = COURSE / section / unit["id"]
+        p = packet_for(COURSE / unit.get("section", "units") / unit["id"], unit)
+        if p:
+            packets.append(p)
+    return packets
+
+
+def load_example_packets():
+    """The guide's example units (course/guide/*/examples/example-*/, teacher site): a packet each, like a unit's.
+    Not in the year packet, the unit lists or the sidebar."""
+    out = []
+    for index in sorted((COURSE / "guide").glob("*/examples/example-*/index.qmd")):
+        meta = front_matter(index)
+        folder = index.parent
+        unit = {"id": folder.name, "number": meta.get("unit", ""), "title": meta.get("title", folder.name),
+                "objectives": meta.get("objectives", []) or []}
+        p = packet_for(folder, unit)
+        if p:
+            out.append(p)
+    return out
+
+
+def packet_for(folder, unit):
+    """A folder's packet: its printables in `order:`, and any outside PDFs (see load_packets). None if empty."""
+    if True:
         found = []
         for path in folder.glob("*.qmd"):
             if path.name.startswith("_") or path.name == "index.qmd":
@@ -147,13 +166,22 @@ def load_packets():
             after = (folder / extra["after"]).relative_to(ROOT).as_posix() if extra.get("after") else None
             spot = next((i + 1 for i, c in enumerate(chapters) if c.get("qmd") == after), len(chapters))
             chapters.insert(spot, entry)
-        if chapters:
-            packets.append({**unit,
-                            "pdf": f"course/{section}/{unit['id']}/{unit['id']}-packet.pdf",
-                            "chapters": chapters,
-                            "files": [c["qmd"] for c in chapters if "qmd" in c],
-                            "extras": [c["pdf"] for c in chapters if "pdf" in c]})
-    return packets
+        if not chapters:
+            return None
+        index = front_matter(folder / "index.qmd")
+        hero = index.get("packet-hero")   # the packet's cover picture, from the unit folder
+        if hero and not (folder / hero).exists():
+            print(f"catalog: packet-hero: {(folder / hero).relative_to(ROOT).as_posix()} not found")
+            hero = None
+        return {**unit,
+                "hero": "/" + (folder / hero).relative_to(ROOT).as_posix() if hero else None,
+                "hero-credit": index.get("packet-hero-credit", ""),
+                "theme": index.get("packet-theme"),   # the unit's own packet theme (else the course's)
+                "themes": index.get("packet-themes", []) or [],   # copies of the student packet in other themes
+                "pdf": (folder / f"{unit['id']}-packet.pdf").relative_to(ROOT).as_posix(),
+                "chapters": chapters,
+                "files": [c["qmd"] for c in chapters if "qmd" in c],
+                "extras": [c["pdf"] for c in chapters if "pdf" in c]}
 
 
 def pdf_pages():
@@ -179,8 +207,8 @@ def load_catalog():
     items = []
 
     for path in sorted(COURSE.rglob("*.qmd")):
-        if path.name.startswith("_") or path.name == "index.qmd":
-            continue
+        if path.name.startswith("_") or path.name == "index.qmd" or path.relative_to(COURSE).parts[0] == "guide":
+            continue   # (course/guide/: templates and Chalkline's guide, not course materials)
         meta = front_matter(path)
         kind = meta.get("type")
         if kind not in TYPES:
@@ -192,7 +220,7 @@ def load_catalog():
         if rel[0] in SECTION_DIRS and len(rel) > 1 and rel[1] in units:
             unit = units[rel[1]]
             group, group_order = unit["short"], unit["order"]
-        elif rel[0] == "teacher" and len(rel) > 2 and rel[1] == "test-units":
+        elif rel[0] == "teacher" and len(rel) > 2 and rel[1] == "test-units":   # G6: teacher test units get their own group
             t_idx = COURSE / "teacher" / "test-units" / rel[2] / "index.qmd"
             t_meta = front_matter(t_idx) if t_idx.exists() else {}
             group = t_meta.get("short-title", t_meta.get("title", rel[2]))
@@ -246,7 +274,7 @@ def load_catalog():
             row["edition"] = edition
         return row
 
-    everyone = ["teacher", "student", "parent"]
+    everyone = ["teacher", "student"]
     for p in packets:
         if teacher:   # the teacher site has both: the teacher edition first, then the student copy
             items.append(packet_row(f"{p['short']} · Teacher edition", teacher_copy(p["pdf"]),
@@ -278,17 +306,16 @@ def load_catalog():
 
 
 def student_drafts():
-    """Pages the student site leaves out: those whose `audience` label leaves out students,
-    plus everything under course/teacher/. (Unit and section pages, which have no label, always stay.)"""
+    """Pages the student site leaves out: those whose `audience` label leaves out students.
+    (Unit and section pages usually have no label, so they stay; one with `audience: [teacher]`, like
+    course/guide/01-my-templates/index.qmd, is left out.)"""
     drafts = []
     for path in sorted(COURSE.rglob("*.qmd")):
         if path.name.startswith("_"):
             continue
         rel = path.relative_to(COURSE).parts
-        if rel and rel[0] == "teacher":
+        if rel and rel[0] == "teacher":   # G6: everything under course/teacher/ is teacher-only
             drafts.append(path.relative_to(ROOT).as_posix())
-            continue
-        if path.name == "index.qmd":
             continue
         audience = front_matter(path).get("audience")
         if audience is not None and "student" not in audience:
@@ -393,8 +420,6 @@ def _who(item):
     chips = []
     if "student" in aud:
         chips.append(f'<span class="ov-aud ov-aud-student">{_icon("users")}Students</span>')
-    if "parent" in aud and item["type"] != "Packet":   # listed on the "For families" page (no packets there)
-        chips.append(f'<span class="ov-aud ov-aud-parent">{_icon("house")}For families</span>')
     if not chips:
         chips.append(f'<span class="ov-aud ov-aud-teacher">{_icon("lock")}Teachers only</span>')
     return '<span class="ov-who">' + "".join(chips) + "</span>"
@@ -402,8 +427,6 @@ def _who(item):
 
 def _audience_class(item):
     aud = item.get("audience") or []
-    if "parent" in aud and item["type"] != "Packet":
-        return "ov-to-families"
     return "ov-to-students" if "student" in aud else "ov-to-teachers"
 
 
@@ -443,7 +466,7 @@ def _number(unit):
 
 def built_catalog():
     """The catalog written before this render (generated/catalog.yml), so the overview's tabs match
-    the version being built (teacher, student, family). Code inside a page can't tell which
+    the version being built (teacher or student). Code inside a page can't tell which
     version that is; this script, run as a pre-render step, can."""
     if OUT.exists():
         return yaml.safe_load(OUT.read_text(encoding="utf-8")) or []
@@ -462,11 +485,10 @@ def _chips(items):
             cls = "ov-t-reference ov-outside" if key == "link" else f"ov-t-{key}"
             chips.append(f'<button type="button" class="ov-chip {cls}" data-f="{key}"><i></i>{label}<span>{n}</span></button>')
     if _teacher_build(items):
-        chips.append(f'<button type="button" class="ov-who-toggle" aria-pressed="false" title="Show which files students and families can see">'
+        chips.append(f'<button type="button" class="ov-who-toggle" aria-pressed="false" title="Show which files students can see">'
                      f'{_icon("eye")}Who sees it<i></i></button>')
     return _html('<div class="ov-chips" role="group" aria-label="Show only">' + "".join(chips) + "</div>"
-                 + '<div class="ov-who-legend"><span class="ov-aud ov-aud-parent">' + _icon("house") + 'For families</span> green rows are also listed on the For families page. '
-                 + '<span class="ov-aud ov-aud-teacher">' + _icon("lock") + 'Teachers only</span> rows are only here. Everything else is for students.</div>')
+                 + '<div class="ov-who-legend"><span class="ov-aud ov-aud-teacher">' + _icon("lock") + 'Teachers only</span> rows are only here. Everything else is for students.</div>')
 
 
 def _teacher_build(items):
@@ -508,39 +530,12 @@ def markdown_by_type():
     return "\n".join(out)
 
 
-def markdown_family_picks():
-    """For the "For families" page: the files marked audience: [..., parent], by unit."""
-    items = [i for i in built_catalog() if "parent" in (i.get("audience") or []) and i["type"] != "Packet"]
-    out = []
-    groups = [(u["short"], u) for u in load_units()] + [(YEAR_GROUP[0], None)]
-    for name, unit in groups:
-        group = [i for i in items if i["unit"] == name]
-        if not group:
-            continue
-        title = f'<a href="{escape(unit["path"])}">{escape(unit["title"])}</a>' if unit else escape(name)
-        head = f'<header class="ov-unit-head">{_number(unit)}<div class="ov-unit-text"><h3>{title}</h3></div></header>'
-        out.append(_html(f'<section class="ov-unit">{head}<ul class="ov-list">{"".join(_item(i) for i in group)}</ul></section>'))
-    return "\n".join(out)
-
-
-def markdown_learning():
-    """For families: each unit and its objectives, in order."""
-    out = []
-    for u in load_units():
-        goals = "".join(f"<li>{escape(o)}</li>" for o in u["objectives"])
-        out.append(_html(f'<section class="ov-unit"><header class="ov-unit-head">{_number(u)}'
-                         f'<div class="ov-unit-text"><h3><a href="{escape(u["path"])}">{escape(u["title"])}</a></h3>'
-                         f'<p>{escape(u["description"])}</p></div></header>'
-                         + (f'<ul class="ov-goals">{goals}</ul>' if goals else "") + "</section>"))
-    return "\n".join(out)
-
-
 def markdown_season():
     """The page's header: course name, season, what's in it, and the next two events (course/season.yml)."""
     import datetime
     season = yaml.safe_load((COURSE / "season.yml").read_text(encoding="utf-8"))
     today = datetime.date.today()
-    upcoming = [e for e in season.get("events", []) if e["date"] >= today]
+    upcoming = [e for e in (season.get("events") or []) if e["date"] >= today]
     # Optional keys: a course without teams or a game just leaves them out of season.yml.
     zh = f' <span class="ov-hero-zh">{escape(season["name_zh"])}</span>' if season.get("name_zh") else ""
     items = [i for i in built_catalog() if i["source"] == "School"]
