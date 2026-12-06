@@ -1,10 +1,10 @@
 ---
-title: "Unit 1 (Draft): Ancient River Civilizations"
-short-title: "Unit 1 Draft · River Civilizations"
-unit: "1-draft"
+title: "Unit 1: Ancient River Civilizations"
+short-title: "Unit 1 · River Civilizations"
+unit: 1
 format: html
 audience: [teacher, student]
-description: "Grade 6 draft unit: Mesopotamia & Ancient Egypt 3-period slide decks, paired student reading booklets & activity packets, exit tickets, and Ancient Egypt formative assessment."
+description: "Grade 6 unit: Mesopotamia & Ancient Egypt 3-period slide decks, paired student reading booklets & activity packets, exit tickets, and Ancient Egypt formative assessment."
 objectives:
   - "I can locate the Tigris, Euphrates, and Nile rivers and explain how floods brought fertile silt to early river civilizations."
   - "I can explain the causal chain connecting river geography to irrigation, solar calendars, food surplus, and early city-states or kingdoms."

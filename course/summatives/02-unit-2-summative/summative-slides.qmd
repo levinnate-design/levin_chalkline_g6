@@ -4,7 +4,7 @@ subtitle: "古典地中海治理与奴隶制 · 2-Week Inquiry & Essay Guide (Le
 type: slides
 description: "Lesson-by-lesson workshop slides guiding students through all 6 lessons of the Unit 2 Summative Booklet and final essay."
 order: 1
-audience: [teacher, student]
+audience: [teacher]
 format: revealjs
 title-slide-attributes:
   data-background-color: "#003477"

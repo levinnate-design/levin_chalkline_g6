@@ -4,7 +4,7 @@ subtitle: "In-Class PPT Tracker · Demographic Pyramid · Cornell Notes · ET1"
 type: worksheet
 description: "Guided notes for Lesson 1: the 4-step geography causal chain, the Athenian demographic pyramid to colour, Cornell notes with answer prompts, Stage 3 synthesis writing, and Exit Ticket ET1."
 order: 4
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

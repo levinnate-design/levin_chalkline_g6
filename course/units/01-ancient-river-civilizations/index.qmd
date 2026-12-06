@@ -1,8 +1,8 @@
 ---
 audience: [teacher]
-title: "Unit 1: Ancient River Civilizations"
-short-title: "Unit 1 · River Civilizations"
-unit: 1
+title: "Unit 1 (OLD): Ancient River Civilizations"
+short-title: "Unit 1 OLD · River Civilizations"
+unit: "1-old"
 format: html
 description: "How human communities turned the Tigris-Euphrates, Nile, and Indus river valleys into the world's first cities, writing systems, and legal codes."
 objectives:

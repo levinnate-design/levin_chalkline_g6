@@ -3,7 +3,7 @@ title: "Unit 2 Overview & Inquiry Guide 第二单元课程总览与探究指南"
 type: reference
 description: "Statement of Inquiry, 3-tiered inquiry questions, MYP Criteria A/C/D & CNC alignment, the 3-lesson learning arc, and a comparative sentence frame bank."
 order: 1
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

@@ -4,7 +4,7 @@ subtitle: "In-Class PPT Tracker · Checks & Balances Triangle · Latifundia Domi
 type: worksheet
 description: "Guided notes for Lesson 2: the checks-and-balances triangle to label, the four-step latifundia domino chain, Cornell notes with answer prompts, the Stage 3 synthesis paragraph, and the ET2 checklist."
 order: 7
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 10:50] COMPLETED — Hide Unit 2 + Unit 2 Summative; rename Unit 1 (Draft) to Unit 1 and old Unit 1 to Unit 1 (OLD)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** course/units/02-classical-mediterranean/*.qmd, course/summatives/02-unit-2-summative/*.qmd, both Unit 1 index.qmd, _extensions/chalkline/scripts/student_site.py, scripts/student_site.py (reverted), TOOL-CHANGES.md
+- **Notes:** Titles only; folder names kept. Pushed to main.
 ### [2026-12-06 08:59] COMPLETED — Hide old Unit 1 on the student site; new Mesopotamia deck in Unit 1 (Draft)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED

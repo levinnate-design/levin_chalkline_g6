@@ -4,7 +4,7 @@ subtitle: "Geography, the Polis & Direct Democracy · 爱琴海地理、城邦�
 type: reference
 description: "Bilingual student reading for Lesson 1 (booklet pages 2–4): Aegean geography and independent city-states, Pericles' direct democracy, exclusion and slavery, Sparta's helots, and Hellenistic cultural diffusion."
 order: 3
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

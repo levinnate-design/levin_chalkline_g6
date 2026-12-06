@@ -23,6 +23,13 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-06: Hide Unit 2 too; fix where the page-button cleanup runs
+- **Asked for:** "Also hide unit 2 on the live site from students/families." Then: the live Unit 1 "should no longer be called "DRAFT" and the one that is hidden can be renamed to "OLD"".
+- **Why:** not given.
+- **Changed:** `_extensions/chalkline/scripts/student_site.py` (the post-render step that actually runs): drops previous/next page buttons and `<link rel=prev/next>` that point at a removed teachers-only page. `scripts/student_site.py` is back to how it was (the earlier entry put this change in that unused copy by mistake). Content only: every page in `course/units/02-classical-mediterranean/` and `course/summatives/02-unit-2-summative/` is `audience: [teacher]`; the Unit 1 index titles are renamed (folder names kept, so links still work).
+- **Who it helps:** probably every Chalkline course.
+- **AI assistant:** Claude
+
 ## 2026-12-06: Hide a whole unit from the student site
 - **Asked for:** "keep the "(Draft)" folder on the live chalkline while deleting the current "Unit 1: Ancient River Civilizations" as it is now redundant." Nate then chose "Hide Unit 1 only" (keep its files).
 - **Why:** Unit 1 (Draft) is now the real Unit 1; the old Unit 1 still has 14 items Draft doesn't, so its files stay for teachers.

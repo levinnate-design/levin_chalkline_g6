@@ -4,7 +4,7 @@ subtitle: "Cross-Unit Review & Unit 2 Formative Checkpoint 3 · Rivers vs. Seas 
 type: worksheet
 description: "The master cross-civilization comparative matrix (geography, written law, labour), the cross-unit debatable question with hypothesis and evidence notes, and the Claim–Evidence–Reasoning synthesis paragraph draft."
 order: 9
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

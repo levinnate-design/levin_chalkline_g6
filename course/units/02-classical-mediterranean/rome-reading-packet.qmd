@@ -4,7 +4,7 @@ subtitle: "The Republic, the Twelve Tables & Mass Slavery · 共和国政制、�
 type: reference
 description: "Bilingual student reading for Lesson 2 (booklet pages 6–8): the overthrow of the monarchy in 509 BCE, the consuls–senate–tribunes checks triangle, the Twelve Tables as both progress and oppression, and the four-step domino chain that destroyed the Republic."
 order: 5
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

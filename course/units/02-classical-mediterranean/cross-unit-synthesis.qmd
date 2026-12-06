@@ -4,7 +4,7 @@ subtitle: "Cross-Civilization Synthesis Bridge · 大河与海洋的对话（Uni
 type: reference
 description: "Bilingual comparative reading for Lesson 3 (booklet pages 10–12): why floodplains made theocracies while mountains and seas made assemblies and republics, how written law evolved from lex talionis to due process, and how forced labour continued in every ancient civilization."
 order: 8
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

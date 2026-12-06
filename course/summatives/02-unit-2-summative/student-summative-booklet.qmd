@@ -4,7 +4,7 @@ subtitle: "Classical Mediterranean Governance, Law & Continuous Dependence on Sl
 type: worksheet
 description: "Bilingual 6-lesson student inquiry and essay booklet: Criterion B research log & source checklist, 1st draft blueprint, peer audit, 2nd draft & rubrics."
 order: 2
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Summative Booklet
 name-box: true
 format:
