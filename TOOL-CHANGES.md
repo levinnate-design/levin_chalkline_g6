@@ -16,6 +16,13 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-06: Faster publishing with the build cache
+- **Asked for:** "I do want the faster publishing, but I don't want to disrupt current files on local/live."
+- **Why:** each publish rebuilt every slide PDF and slide picture, even for decks that didn't change.
+- **Changed:** `.github/workflows/publish.yml`: keeps `.chalkline-cache` between GitHub builds (actions/cache) and sets `CHALKLINE_CACHE` for the student-site build, as upstream Chalkline v1.0.1 does. Builds on a computer are unchanged (the cache is off unless that variable is set).
+- **Who it helps:** this course; upstream already has it.
+- **AI assistant:** Claude
+
 ## 2026-12-06: Merge the conflict-free part of upstream Chalkline v1.0.1
 - **Asked for:** "Merge the updates that don't cause conflicts then create a table with changes that I should manually approve."
 - **Why:** bring G6 up to date with John's Chalkline (insufficientdoubt/project-chalkline, v1.0.1, 10 Nov 2026) after an audit; G6 was at the 29 Oct 2026 tool.

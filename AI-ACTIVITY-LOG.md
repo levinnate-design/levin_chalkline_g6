@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 04:24] COMPLETED — Build cache in the publish workflow (PR 1)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** .github/workflows/publish.yml, TOOL-CHANGES.md
+- **Notes:** Caches slide PDFs and slide pictures between GitHub builds only; local builds unchanged. Tested: second build reused all 10 slide PDFs and 9 picture sets, identical output.
 ### [2026-12-06 03:30] COMPLETED — Merge conflict-free upstream Chalkline v1.0.1 updates (branch upstream-v1.0.1-clean-merge, PR)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED
