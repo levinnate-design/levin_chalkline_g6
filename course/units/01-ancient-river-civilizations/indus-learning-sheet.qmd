@@ -3,7 +3,7 @@ title: "Indus Valley Learning Sheet (Period 1) 印度河流域学习单"
 type: worksheet
 description: "Period 1 guided notes, map labeling, monsoon analysis, Harappan vs. Mesopotamian city planning comparison, plumbing inference, and seal analysis."
 order: 13
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

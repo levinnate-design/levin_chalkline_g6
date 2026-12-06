@@ -3,7 +3,7 @@ title: "Unit 1 Review — Comparison Matrix & Study Guide 单元复习矩阵与�
 type: worksheet
 description: "Collaborative 3-civilization comparison matrix (Mesopotamia, Egypt, Indus Valley), cause-and-effect argument paragraph, Factual/Conceptual/Debatable inquiry questions, and teacher lesson plan with answer key."
 order: 15
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

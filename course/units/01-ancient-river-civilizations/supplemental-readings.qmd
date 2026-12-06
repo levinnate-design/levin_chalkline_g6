@@ -4,7 +4,7 @@ type: reference
 description: "Foundational Prehistory readings (Paleolithic & Neolithic Agricultural Revolution) and extension packets on the Phoenicians, Origins of Judaism, the Assyrian Empire, and the Persian Empire."
 order: 16
 packet: false
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

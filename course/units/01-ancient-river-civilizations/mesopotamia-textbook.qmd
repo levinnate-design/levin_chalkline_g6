@@ -3,7 +3,7 @@ title: "Mesopotamia Student Textbook 美索不达米亚双语教材"
 type: reference
 description: "Bilingual student reading packet for Chapter 2 Lesson 1: City-States in Mesopotamia, with maps, primary sources, and reading checks."
 order: 3
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

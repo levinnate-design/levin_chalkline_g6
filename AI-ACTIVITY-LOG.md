@@ -47,6 +47,11 @@ This file is the **shared local memory and handoff log** across all AI assistant
 
 <!-- AI_LOG_FEED_START -->
 
+### [2026-12-06 08:59] COMPLETED — Hide old Unit 1 on the student site; new Mesopotamia deck in Unit 1 (Draft)
+- **AI Assistant:** Claude
+- **Status:** COMPLETED
+- **Files Touched:** course/units/01-ancient-river-civilizations/*.qmd (audience: [teacher]), course/units/01-ancient-river-civilizations-draft/mesopotamia-slides.qmd, images/meso-g6/, _extensions/chalkline/scripts/catalog.py, scripts/student_site.py, TOOL-CHANGES.md
+- **Notes:** Nate chose 'Hide Unit 1 only'. Unit 1 files kept and still on the teacher site. Pushed to main.
 ### [2026-12-06 08:30] COMPLETED — Mesopotamia slides + reading booklet in Unit 1 (from Nate's V2 deck and packet)
 - **AI Assistant:** Claude
 - **Status:** COMPLETED

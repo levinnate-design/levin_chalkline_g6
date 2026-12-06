@@ -5,7 +5,7 @@ short-title: "Ancient Egypt Slides (G6)"
 unit: "01-draft"
 type: slides
 order: 30
-audience: [teacher, student]
+audience: [teacher]
 description: "Grade 6 3-period Ancient Egypt lesson slides tightly aligned to the Reading Booklet & Activity Packet (P1: Nile & Solar Calendar, P2: Pharaohs, Pyramids & Afterlife, P3: Writing, Primary Sources & 5-Sentence Paragraph)."
 format:
   revealjs:

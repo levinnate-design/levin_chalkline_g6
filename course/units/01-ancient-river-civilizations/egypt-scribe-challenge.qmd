@@ -4,7 +4,7 @@ title: "Connect to Today: Creating a Language 抄写员挑战：创造与破译�
 type: handout
 description: "Step into the shoes of an ancient Egyptian scribe: design a 10–15 symbol writing system, write a coded message, and trade with a partner to decipher it using a Rosetta Stone key."
 order: 9
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Handout
 name-box: true
 format:

@@ -4,7 +4,7 @@ subtitle: "美索不达米亚的城邦 · 3-Period G6 Slide Deck"
 short-title: "Mesopotamia Slides (G6)"
 type: slides
 order: 2
-audience: [teacher, student]
+audience: [teacher]
 description: "Grade 6 EAL 3-period deck matched to the Mesopotamia Reading Booklet & Activity Packet: P1 Environment & City-States, P2 Sumerian Culture & Beliefs, P3 Empires & Hammurabi's Code. Exit Tickets ET-1/2/3 and a Challenge Corner each period."
 format:
   revealjs:

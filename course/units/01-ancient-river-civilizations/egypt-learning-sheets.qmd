@@ -4,7 +4,7 @@ title: "Ancient Egypt Learning Sheets (Periods 1–3) 古埃及学习单（第1�
 type: worksheet
 description: "Combined Periods 1–3 guided notes, Nile map tasks, Great Pyramid & Herodotus source analysis, theocracy argument paragraph, and exit tickets."
 order: 8
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

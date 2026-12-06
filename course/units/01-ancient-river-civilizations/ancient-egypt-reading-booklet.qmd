@@ -4,7 +4,7 @@ subtitle: "Grade 6 Mingwan Social Studies (MW Social Studies) · Ancient River C
 type: worksheet
 description: "Student reading booklet and 3-period activity packet (6 pages): Bilingual Vocabulary List, Gift of the Nile & 3 Seasons, Map & Matching activities, 4-Tier Social Pyramid, 3-Step Artifact Investigation, Rosetta Stone, Herodotus primary source, 5-Sentence Paragraph Writing, 3 Exit Tickets, and MW Social Studies Rubric."
 order: 40
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 layout: pdf
 format:

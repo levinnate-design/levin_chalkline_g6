@@ -39,6 +39,7 @@ The overview's parts (markdown_season, markdown_by_unit, ...) are shown with {{<
 
 import json
 import os
+import sys
 import re
 from html import escape
 from pathlib import Path
@@ -102,6 +103,13 @@ def load_units():
             if not folder.is_dir() or not index.exists():
                 continue
             meta = front_matter(index)
+            # G6: a unit whose index.qmd says `audience: [teacher]` is hidden on the student site (overview,
+            # packets, slide lists); the teacher site still has it.
+            aud = meta.get("audience")
+            if (aud is not None and "student" not in aud
+                    and "teacher" not in os.environ.get("QUARTO_PROFILE", "").split(",")
+                    and "--teacher" not in sys.argv):
+                continue
             units.append({
                 "id": folder.name,
                 "section": section,

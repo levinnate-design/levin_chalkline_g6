@@ -23,6 +23,13 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-06: Hide a whole unit from the student site
+- **Asked for:** "keep the "(Draft)" folder on the live chalkline while deleting the current "Unit 1: Ancient River Civilizations" as it is now redundant." Nate then chose "Hide Unit 1 only" (keep its files).
+- **Why:** Unit 1 (Draft) is now the real Unit 1; the old Unit 1 still has 14 items Draft doesn't, so its files stay for teachers.
+- **Changed:** `_extensions/chalkline/scripts/catalog.py`: a unit whose `index.qmd` has `audience: [teacher]` is left out of the student site's units, overview and packets (the teacher site keeps it). `scripts/student_site.py`: after a student render, previous/next page buttons that point at a removed teachers-only page are dropped. Every page in `course/units/01-ancient-river-civilizations/` is now `audience: [teacher]`.
+- **Who it helps:** probably every Chalkline course (retiring or drafting a unit without deleting it).
+- **AI assistant:** Claude
+
 ## 2026-12-06: Picture pop-out, slide fit, John's slide styles, slide formatting pass
 - **Asked for:** "Also add John's styling and also double check the formatting of slides, add a pop out function for images (so that they can be enlarged in an overlay over the slide text, such that their pane can be better fit into slide text so there isn't as much overflow)"
 - **Why:** 65 of 145 slides in the 9 G6 decks ran past the bottom of the 1050 × 700 canvas (some by half a slide), and a row of vocab cards ran off the right edge.

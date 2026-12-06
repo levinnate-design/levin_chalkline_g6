@@ -4,7 +4,7 @@ subtitle: "Grade 6 Social Studies · Ancient River Civilizations 六年级社会
 type: worksheet
 description: "Student reading booklet and 3-period activity packet: Fertile Crescent map, challenges & solutions, artifact 3-step analysis, Hammurabi's Code writing scaffold, exit tickets, and the Tourism Poster Challenge."
 order: 3
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

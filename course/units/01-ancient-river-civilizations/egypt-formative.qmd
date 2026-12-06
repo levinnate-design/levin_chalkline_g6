@@ -4,7 +4,7 @@ title: "Ancient Egypt Formative Assessment 古埃及文明课堂形成性评估"
 type: worksheet
 description: "30-minute formative assessment (16 points) covering Egyptian key terms, core concepts, and a first-person social persona synthesis paragraph, with G7 and G8 MYP rubrics."
 order: 10
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

@@ -20,3 +20,9 @@
 - **harappan-seals.png:** Steatite stamp seals with animal motifs and Indus script (elephant, rhinoceros, zebu bull), British Museum / National Museum, New Delhi / Wikimedia Commons.
 - **river-valleys-overview.jpg:** Map and collage of the four Old World river valley civilizations, Unit 1 Review Deck.
 - **GRC-002.svg, ROM-005.svg:** Original Chalkline vocabulary icons (`vocab/images/`).
+- **meso-g6/** (pictures from Nate's V2 G6 Mesopotamia slide deck, as credited there):
+  - **fertile-crescent-2500bc.jpg:** The Fertile Crescent, c. 2500 B.C., © Encyclopædia Britannica, Inc. (school use; same map as the G7/8 deck).
+  - **ziggurat-of-ur-reconstruction.jpg:** Reconstruction of the Ziggurat of Ur after Leonard Woolley's excavation drawing, Wikimedia Commons (CC BY-SA 3.0).
+  - **votive-statue-iku-shamagen.jpg:** Votive statue of Iku-Shamagen, King of Mari, Louvre Museum, photo via Wikimedia Commons.
+  - **ram-in-a-thicket-ur.jpg:** "Ram in a Thicket", Royal Cemetery of Ur, Penn Museum, photo via Wikimedia Commons.
+  - **stele-of-hammurabi-top.jpg:** Top of the Stele of Hammurabi (Hammurabi and Shamash), Louvre Museum, photo via Wikimedia Commons.

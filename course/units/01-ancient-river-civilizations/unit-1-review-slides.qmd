@@ -4,7 +4,7 @@ subtitle: "单元复习日 · Comparative River Valley Civilizations (Mesopotami
 type: slides
 description: "Collaborative review comparing geography, belief systems, innovations, and government across Mesopotamia, Egypt, and the Indus Valley, followed by the River Valley Immigrant Pitch."
 order: 14
-audience: [teacher, student]
+audience: [teacher]
 format: revealjs
 title-slide-attributes:
   data-background-color: "#003477"

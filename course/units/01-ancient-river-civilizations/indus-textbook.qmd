@@ -3,7 +3,7 @@ title: "Indus Valley Student Textbook 印度河流域双语教材"
 type: reference
 description: "Bilingual student reading packet for Chapter 2 Lesson 4: Planned Cities on the Indus, covering geography, monsoons, Mohenjo-Daro grid planning, Harappan seals, and decline."
 order: 12
-audience: [teacher, student, parent]
+audience: [teacher]
 doc-type: Reference
 name-box: false
 format:

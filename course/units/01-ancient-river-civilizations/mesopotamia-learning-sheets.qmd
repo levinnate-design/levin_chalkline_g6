@@ -4,7 +4,7 @@ subtitle: "Looking at Ancient Civilizations · Chapter 1 观察古代文明 · �
 type: worksheet
 description: "Grade 6 student learning packet: section vocabulary banks, map observation, Sumerian inventions, Hammurabi's Code, and MYP Year 1 reflection."
 order: 4
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:

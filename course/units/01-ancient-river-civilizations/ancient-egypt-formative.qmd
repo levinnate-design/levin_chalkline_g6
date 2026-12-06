@@ -4,7 +4,7 @@ subtitle: "Grade 6 Mingwan Social Studies (MW Social Studies) · 30 Minutes · 1
 type: worksheet
 description: "30-minute, 16-point Grade 6 Ancient Egypt formative assessment (3 pages): Key Terms & Geography (4 pts), Main Ideas & Achievements (4 pts), and a 5-sentence first-person Life in Ancient Egypt role paragraph (8 pts) with Criteria A, C & D rubric."
 order: 50
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Assessment
 layout: pdf
 format:

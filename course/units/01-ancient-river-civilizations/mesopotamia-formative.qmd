@@ -4,7 +4,7 @@ subtitle: "Grade 6 · MYP Year 1 Criteria A & D 六年级 · MYP第一年标准 
 type: worksheet
 description: "Grade 6 formative check on Mesopotamian geography, Sumerian inventions, and Hammurabi's Code, evaluated against MYP Year 1 Criteria A and D."
 order: 5
-audience: [teacher, student]
+audience: [teacher]
 doc-type: Worksheet
 name-box: true
 format:
