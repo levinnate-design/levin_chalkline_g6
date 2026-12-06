@@ -20,7 +20,7 @@
 - **harappan-seals.png:** Steatite stamp seals with animal motifs and Indus script (elephant, rhinoceros, zebu bull), British Museum / National Museum, New Delhi / Wikimedia Commons.
 - **river-valleys-overview.jpg:** Map and collage of the four Old World river valley civilizations, Unit 1 Review Deck.
 - **GRC-002.svg, ROM-005.svg:** Original Chalkline vocabulary icons (`vocab/images/`).
-- **sumerian-votive-statue.png:** Limestone votive statue of Iku-Shamagen, King of Mari (c. 2500 B.C.), National Museum of Damascus / Wikimedia Commons (Public Domain). Used in the Mesopotamia Reading Booklet.
+- **sumerian-votive-statue-g6.png:** Limestone votive statue of Iku-Shamagen, King of Mari (c. 2500 B.C.), National Museum of Damascus / Wikimedia Commons (Public Domain). Used in the Mesopotamia Reading Booklet.
 - **ram-in-a-thicket-ur-g6.png:** *Ram in a Thicket* (Gold Ram of Ur), Royal Cemetery at Ur (c. 2600–2400 B.C.), British Museum / Wikimedia Commons (CC BY-SA). Used in the Mesopotamia Reading Booklet.
 - **meso-g6/** (pictures from Nate's V2 G6 Mesopotamia slide deck, as credited there):
   - **fertile-crescent-2500bc.jpg:** The Fertile Crescent, c. 2500 B.C., © Encyclopædia Britannica, Inc. (school use; same map as the G7/8 deck).

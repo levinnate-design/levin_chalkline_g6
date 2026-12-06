@@ -114,7 +114,7 @@ Examine the two primary artifacts from ancient Sumer side-by-side: *([仔细对�
 
 | Source A: Votive Statue (阿斯马尔还愿雕像) | Source B: Golden Ram of Ur (乌尔皇陵金羊神兽) |
 | :---: | :---: |
-| ![](images/sumerian-votive-statue.png){height="75pt"} | ![](images/ram-in-a-thicket-ur-g6.png){height="75pt"} |
+| ![](images/sumerian-votive-statue-g6.png){height="75pt"} | ![](images/ram-in-a-thicket-ur-g6.png){height="75pt"} |
 | **Step 1: Observe (第一步：仔细观察)** <br> Hands are folded in ____________________ *(prayer)* and eyes are wide ____________________ . <br> *([雕像双手合十祈祷，双眼睁大。]{.zh})* | **Step 1: Observe (第一步：仔细观察)** <br> Crafted from precious ____________________ and blue ____________________ *(gold / lapis)*. <br> *([器物由珍贵黄金和深蓝色青金石精雕而成。]{.zh})* |
 | **Step 2: Infer (第二步：合理推断)** <br> Placed in ziggurat to continuously ____________________ to the gods in their place. <br> *([供奉于塔庙，代表自己时刻向神明祈祷。]{.zh})* | **Step 2: Infer (第二步：合理推断)** <br> Buried in a royal tomb shows that rulers possessed great ____________________ . <br> *([奢华随葬品表明苏美尔统治者拥有巨大权力。]{.zh})* |
 | **Step 3: Evidence (第三步：实证推论)** <br> Proves that Sumerians practiced ____________________ *(polytheism)* and feared gods. <br> *([实证苏美尔人信奉多神信仰，敬畏神明。]{.zh})* | **Step 3: Evidence (第三步：实证推论)** <br> Fine carving proves Sumer had skilled ____________________ and distinct social classes. <br> *([精湛工艺实证苏美尔拥有工匠与阶层分化。]{.zh})* |
