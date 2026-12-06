@@ -51,7 +51,7 @@ from catalog import YEAR_PACKET, formats_of, front_matter, load_packets, teacher
 from extension import ROOT, typst_format  # noqa: E402
 
 STUDENT_COPY = "{name}-student.pdf"   # keep in step with `pdf-viewer: prefer:` in _quarto-teacher.yml
-COPY = ["course", "brand", "_extensions", "scripts", "generated", "_freeze"]   # scripts/: the course's own, if any
+COPY = ["course", "brand", "_extensions", "scripts", "generated", "_freeze", "vocab"]   # vocab/: the packet kit reads vocab/data/vocab.csv   # scripts/: the course's own, if any
 WORKERS = max(1, min(4, (os.cpu_count() or 2) // 2))   # packets built at once (each Quarto run uses ~0.5 GB)
 
 # Each printable starts on a new page (except the first heading, under the cover banner).

@@ -1,0 +1,2 @@
+# The Chalkline guide shows the packet kit, so its PDFs use it even while the rest of G6 keeps classic-pdf.
+classic-pdf: false

@@ -42,6 +42,7 @@ filters:
   - chalkline                # turns content markers into slides/PDF/web output (see _extensions/chalkline)
 
 school: "Mingwan School"     # printed in PDF headers and footers
+classic-pdf: true   # G6: PDFs keep the pre-v1.0 layout until the packet kit is approved (course/guide/_metadata.yml turns it off for the guide)
 
 website:
   title: "Mingwan School · Grade 6 Social Studies"

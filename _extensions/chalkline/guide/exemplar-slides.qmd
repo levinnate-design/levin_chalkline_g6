@@ -1,0 +1,2022 @@
+---
+title: "Exemplar Lesson: Angles"
+subtitle: "A SIOP lesson in seven phases · 七个环节的 SIOP 示范课"
+type: slides
+description: "One lesson as a 2D deck: across, the seven phases of a SIOP lesson (the top row is a complete lesson); down, other ways to run each phase, each with a note on when to choose it. Neutral example content: angles, Grade 4."
+order: 1
+audience: [teacher]
+format:
+  revealjs:
+    width: 1280
+    height: 720
+    css: [slide-kit-looks.css, exemplar.css]   # the slide kit's areas and puzzle; this deck's placeholders and phase labels
+    include-after-body:
+      - slide-refs.html        # TEMPORARY: a reference number on every slide, for editing together
+      - reading-scroll.html    # the longer reading: each → shows the next line and scrolls it into view
+    chalkboard:
+      buttons: true
+resources:
+  - embeds/**
+  - images/**
+title-slide-attributes:
+  data-background-color: "#003477"
+  data-background-image: images/title-angles.svg
+  data-background-opacity: "0.5"
+bilingual:
+  primary: en
+filters:
+  - chalkline
+  - build-stamp.lua   # TEMPORARY, with slide-refs.html: which build this is (the PR number and the time)
+slide-scheme: trail   # this deck's colour scheme (slide-kit-looks.css); try others with the palette, top right
+---
+
+# [How this deck works | 这套幻灯片怎么用]{.bi} {#how data-menu-title="How this deck works"}
+
+:::: {.columns}
+::: {.column width="55%" style="font-size: 0.62em"}
+::: {.box .plain}
+[Across → · 横向 →]{.kicker}
+
+[The seven phases of a lesson, in their usual order. The top row is a complete lesson. | 一节课的七个环节，按常见顺序排列。最上面一行就是一节完整的课。]{.bi}
+:::
+
+::: {.box .plain}
+[Down ↓ · 纵向 ↓]{.kicker}
+
+[Other ways to run each phase. The speaker notes (**S**) say when to choose each one. | 每个环节的其他做法。演讲者备注（按 **S**）说明什么时候选用。]{.bi}
+:::
+
+::: {.box .plain}
+[Your choice · 由你决定]{.kicker}
+
+[Repeat, mix or skip phases. A work day or a review day can look very different. | 环节可以重复、组合或省略。练习课和复习课的结构可以完全不同。]{.bi}
+:::
+
+:::
+::: {.column width="45%"}
+::: {.tiles style="--cols: 1; --gap: 0.2em; font-size: 0.5em"}
+::: {.box .plain}
+::: row
+[1]{.num}
+
+[Lesson intro | 课堂导入]{.bi}
+:::
+:::
+
+::: {.box .plain}
+::: row
+[2]{.num}
+
+[Building background | 背景知识]{.bi}
+:::
+:::
+
+::: {.box .plain}
+::: row
+[3]{.num}
+
+[Input | 新知输入]{.bi}
+:::
+:::
+
+::: {.box .plain}
+::: row
+[4]{.num}
+
+[Strategies | 学习策略]{.bi}
+:::
+:::
+
+::: {.box .plain}
+::: row
+[5]{.num}
+
+[Interaction | 互动交流]{.bi}
+:::
+:::
+
+::: {.box .plain}
+::: row
+[6]{.num}
+
+[Practice and application | 练习与运用]{.bi}
+:::
+:::
+
+::: {.box .plain}
+::: row
+[7]{.num}
+
+[Review and assessment | 复习与评价]{.bi}
+:::
+:::
+:::
+
+::: {.box .accent style="font-size: 0.52em; margin-top: 0.4em"}
+[Tips · 小提示]{.kicker}
+
+[Press **O** to see every slide at once. Click one to go there. | 按 **O** 一次看到所有幻灯片，点击任意一张即可跳转。]{.bi}
+
+[The **palette** (top right, next to the language switch) changes the colours and style, on one slide or all of them. | 右上角的**调色板**（语言切换旁边）可以更换颜色和风格，单页或全部都可以。]{.bi}
+:::
+:::
+::::
+
+::: footer
+[How this deck works]{.phase}
+:::
+
+::: notes
+**For teachers, not for class.** This deck is one lesson on angles (Grade 4 math), built to show a solid SIOP lesson and the choices around it. Press **→** to move through the lesson, **↓** to see options for the phase you're in, and **O** (or **Esc**) for an overview of the whole grid: click any slide to jump there.
+
+Every slide's footer names its phase. The deck's colour scheme is *trail* (`slide-scheme: trail` in its labels). The **palette** next to the language switch (top right) tries Chalkline's colour schemes and looks on one slide or every slide; **Copy** gives the classes to write in the file. Every option's notes start with **When to choose it**, then **SIOP** (which features it serves) and **Pieces** (what it's made of, so you can copy it).
+
+The content is only an example: copy a slide into your own deck and change its words. Pictures and videos still to find are shown as dashed placeholders that say what should go there.
+:::
+
+# {#intro data-menu-title="1 · Lesson intro: intro + Do now"}
+
+::::: intro-grid
+::: {.area .content label="Content objective · 内容目标"}
+::: lesson-info
+| | |
+|--:|:--|
+| [Math \| 数学]{.bi} | [Grade 4 · [today]{.today} \| 四年级 · [今天]{.today}]{.bi} |
+| [Topic \| 课题]{.bi} | [Turning and angles \| 旋转与角]{.bi} |
+| [Objective \| 学习目标]{.bi} | [I can name five kinds of angle. \| 我能说出五种角的名称。]{.bi} |
+| [Homework \| 作业]{.bi} | [Angle hunt at home \| 在家找角]{.bi} |
+
+: {tbl-colwidths="[25,75]"}
+:::
+:::
+
+::: {.area .language label="Language objective · 语言目标"}
+[Vocab · 词汇]{.pill .tag}
+
+{{< vocab-gallery "angle, vertex, side, rotate" cols=4 >}}
+
+[Sentence frames · 句型]{.pill .tag}
+
+{{< frame "GD-FRM-014" >}}
+:::
+
+::: {.area .donow label="Do now · 课前任务"}
+1. [Find two corners in the room. | 在教室里找两个角。]{.bi}
+2. [Draw them in your book. | 把它们画在本子上。]{.bi}
+3. [Which one is bigger? | 哪个更大？]{.bi}
+
+::: {.end style="align-self: center; font-size: 0.48em"}
+{{< timer 5 >}}
+:::
+:::
+:::::
+
+```{=html}
+<script>
+  // Today's date: "4 November" in English, "11月4日" in 中文 (the visitor's own clock)
+  document.querySelectorAll("#intro .today").forEach(function (el) {
+    var d = new Date();
+    el.textContent = el.closest(".bil-zh") ? (d.getMonth() + 1) + "月" + d.getDate() + "日"
+      : d.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+  });
+</script>
+```
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · default
+:::
+
+::: notes
+**The default.** One slide for the start of every lesson: students start the Do now while the teacher takes the register, and observers find both objectives at once.
+
+**SIOP:** features 1–2 (content and language objectives, clearly defined and displayed). The objectives come back at the end (column 7).
+
+**Pieces:** `::: intro-grid`, a strict grid (`exemplar.css`): the content and language areas on the left, the Do now on the right, as tall as both, so their top and bottom edges always line up. Inside: two labelled `.area`s (content, language), a `.lesson-info` table, `{{</* vocab-gallery */>}}`, a frame (`{{</* frame "FRM-…" */>}}`, from the language list), and a Do now `.area` with `{{</* timer 5 */>}}`. The vocab gallery shows this sample's words; in your course, use your unit's words.
+:::
+
+## [Today we will… | 今天我们要…]{.bi} {#intro-objectives data-menu-title="1 · One at a time: objectives"}
+
+:::: {.columns}
+::: {.column width="64%"}
+::: {.tiles style="--cols: 1"}
+::: {.box .plain}
+[Content objective · 内容目标]{.kicker}
+
+[I can name five kinds of angle. | 我能说出五种角的名称。]{.bi .lead}
+:::
+
+::: {.box .plain}
+[Language objective · 语言目标]{.kicker}
+
+[I can compare two angles with *bigger than* and *smaller than*. | 我能用 *bigger than* 和 *smaller than* 比较两个角。]{.bi .lead}
+:::
+:::
+:::
+::: {.column .hero width="36%"}
+![](images/photo-tower-clock.jpg){fig-alt="A big tower clock at night. Its two hands make an angle."}
+:::
+::::
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: one thing at a time (1 of 3)
+:::
+
+::: notes
+**When to choose it:** the teacher or the class prefers less on each slide, younger students, or a class that needs each part read aloud and unpacked. The three slides here (objectives, words, Do now) hold the same parts as the default, one at a time.
+
+**SIOP:** features 1–2. Read each objective aloud; students repeat the language objective.
+
+**Pieces:** `.columns`: on the left `.tiles` with one column (`--cols: 1`), two `.box .plain` with a `.kicker` and `.lead` text; on the right a hero picture, `::: {.column .hero}` (`exemplar.css`): a photo that fills the column, cropped to fit. Credit it on the Credits slide.
+:::
+
+## [Today's words | 今天的词语]{.bi} {#intro-words data-menu-title="1 · One at a time: words"}
+
+{{< vocab-gallery "angle, vertex, side, rotate" >}}
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: one thing at a time (2 of 3)
+:::
+
+::: notes
+**When to choose it:** with the slide before and after. Click a word for its full card: picture, 中文, and buttons that read it aloud.
+
+**Pieces:** `{{</* vocab-gallery "angle, vertex, side, rotate" */>}}` alone on the slide: the cards grow to fill it.
+:::
+
+## [Do now | 课前任务]{.bi} {#intro-donow data-menu-title="1 · One at a time: Do now"}
+
+:::: {.columns}
+::: {.column width="60%"}
+1. [Find two corners in the room. | 在教室里找两个角。]{.bi}
+2. [Draw them in your book. | 把它们画在本子上。]{.bi}
+3. [Which one is bigger? | 哪个更大？]{.bi}
+:::
+::: {.column width="40%"}
+::: {.box .dark style="align-items: center"}
+[Timer · 计时]{.kicker}
+
+{{< timer 5 >}}
+:::
+:::
+::::
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: one thing at a time (3 of 3)
+:::
+
+::: notes
+**Pieces:** a numbered list and a `.box .dark` with `{{</* timer 5 */>}}`.
+:::
+
+## [I can… | 我能…]{.bi} {#intro-ican data-menu-title="1 · Objectives only"}
+
+::::: {.columns}
+::: {.column width="64%"}
+::: {.cover style="height: auto; padding: 0.4em 0"}
+[I can name five kinds of angle. | 我能说出五种角的名称。]{.bi .big}
+:::
+
+::: {.box .plain}
+[And I can say it · 我还能说出来]{.kicker}
+
+[A straight angle is bigger than a right angle. | 平角比直角大。]{.bi .lead}
+:::
+:::
+::: {.column .hero width="36%"}
+![](images/photo-scissors.jpg){fig-alt="Open scissors. The two blades make an angle."}
+:::
+:::::
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: objectives only
+:::
+
+::: notes
+**When to choose it:** the objectives need unpacking before any task, for example the first lesson of a unit or a new kind of objective. Read it aloud, point to each word, and have students say the model sentence.
+
+**SIOP:** features 1–2: the objectives are stated in student-friendly "I can" words, and the language objective is a sentence students can say.
+
+**Pieces:** `.columns`: `.cover` with `.big` text and a `.box .plain` with a `.kicker` and `.lead` text, beside a hero picture (`::: {.column .hero}`). Ask: *where is the angle in the picture? Where is the vertex?*
+:::
+
+## [What do you notice? | 你注意到了什么？]{.bi} {#intro-picture data-menu-title="1 · Do now: picture prompt"}
+
+:::: {.columns}
+::: {.column width="46%"}
+![](images/clock-3.svg){fig-alt="A clock at 3:00" style="width: 100%; height: 520px; max-height: none; max-width: none"}
+:::
+::: {.column width="54%"}
+::: {.box .plain}
+[Look · 观察]{.kicker}
+
+[What do the two hands make? | 两根指针组成了什么？]{.bi .lead}
+
+{{< frame "GD-FRM-030" >}}
+:::
+
+{{< timer 3 >}}
+:::
+::::
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: Do now as a picture prompt
+:::
+
+::: notes
+**When to choose it:** starting a new topic, or a class with newcomers who have little English: everyone can look and point, and the frame gives them words.
+
+**SIOP:** features 7–8 (links to what students already know), and it starts the lesson's language.
+
+**Pieces:** `.columns`, a picture, a `.box` with a question and a frame (`{{</* frame "FRM-…" */>}}`, from the language list), `{{</* timer 3 */>}}`.
+:::
+
+## Quick review {#intro-review data-menu-title="1 · Do now: quick review"}
+
+::: {.trivia title="Last lesson: quick-fire!" seconds="10"}
+- What do we call a square corner? | A right angle
+- How many right angles does a square have? | 4
+- Name one thing in this room with a right angle. | A door, a book, a window, a desk…
+- A book's corner is ___ a right angle. Bigger, smaller or the same? | The same: it is a right angle
+- Where do the two sides of an angle meet? | At the vertex
+:::
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: Do now as a quick review
+:::
+
+::: notes
+**When to choose it:** the lesson builds directly on the last one. Retrieval at the start helps students remember, and shows the teacher what to reteach. Point to a student, who answers out loud; press **Show the answer**, then **✓ Right** or **✗ Wrong**. Five questions take about four minutes.
+
+**SIOP:** feature 8 (links between past learning and new). English only: it's review.
+
+**Pieces:** the quick-fire game, `::: {.trivia title="…" seconds="10"}`: one question per line, the answer after the `|` (the same game as the vocab review in column 7).
+:::
+
+## [Project plan: two weeks | 项目计划：两周]{.bi} {#intro-agenda data-menu-title="1 · Project calendar"}
+
+[**Our project:** make a guide to the angles in our school. | **我们的项目：**为学校里的角做一本指南。]{.bi .pbl-question}
+
+::::::: pbl-cal
+[Week 1 [第一周]{.wk-zh}]{.wk}
+
+::: {.day .launch .past}
+[Mon 9]{.date} [Launch]{.stage}
+
+- [x] Hear the big question
+- [x] Make teams of four
+:::
+
+::: {.day .research .past}
+[Tue 10]{.date} [Research]{.stage}
+
+- [x] Hunt for angles
+- [x] Take photos
+:::
+
+::: {.day .research .today}
+[Wed 11]{.date} [Research]{.stage}
+
+- [ ] Name each angle
+- [ ] Sort the photos
+
+[Due: 10 photos]{.due}
+:::
+
+::: {.day .build}
+[Thu 12]{.date} [Plan]{.stage}
+
+- [ ] Choose your best 5
+- [ ] Plan your page
+:::
+
+::: {.day .build}
+[Fri 13]{.date} [Build]{.stage}
+
+- [ ] Write a sentence for each photo
+:::
+
+[Week 2 [第二周]{.wk-zh}]{.wk}
+
+::: {.day .build}
+[Mon 16]{.date} [Build]{.stage}
+
+- [ ] Finish your page
+
+[Due: draft]{.due}
+:::
+
+::: {.day .feedback}
+[Tue 17]{.date} [Feedback]{.stage}
+
+- [ ] Gallery walk
+- [ ] Two stars and a wish
+:::
+
+::: {.day .feedback}
+[Wed 18]{.date} [Revise]{.stage}
+
+- [ ] Fix one thing
+- [ ] Add one thing
+:::
+
+::: {.day .present}
+[Thu 19]{.date} [Practise]{.stage}
+
+- [ ] Practise your talk
+
+[Due: final guide]{.due}
+:::
+
+::: {.day .present}
+[Fri 20]{.date} [Present]{.stage}
+
+- [ ] Show Grade 3 our guide
+- [ ] Reflect
+
+[Due: presentation]{.due}
+:::
+:::::::
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: project calendar (PBL)
+:::
+
+::: notes
+**When to choose it:** a project that runs over several lessons (project-based learning). Show it at the start of each lesson: students find today, see what's due, and tick what their team has done. The stages are colour-coded: launch, research, build, feedback, present.
+
+**SIOP:** features 23–26 (lesson delivery: students know the plan and the deadlines), and features 1–2 (the objectives sit inside a bigger, real task).
+
+**Pieces:** `::::: pbl-cal` (`exemplar.css`): a `[Week 1]{.wk}` label, then five `::: {.day .research}` cards per week. Click a box to tick it. Add `.today` to today's card (it gets a frame and a *Today* label) and `.past` to the days before it (greyed out; write their tasks as `- [x]`, so they start ticked). In each card: a `[Tue 10]{.date}`, a `[Research]{.stage}`, a checklist (`- [ ] …`) and, on a due day, a `[Due: …]{.due}` badge. The stage classes are `.launch`, `.research`, `.build`, `.feedback` and `.present`. Change the dates and tasks for your own project.
+:::
+
+## {#intro-nodonow data-menu-title="1 · Intro without Do now"}
+
+::::: {.intro-grid .no-donow}
+::: {.area .content label="Content objective · 内容目标"}
+![](images/photo-intro-preview.jpg){.preview fig-alt="Today's lesson: clock hands and other things that turn make angles"}
+
+::: lesson-info
+| | |
+|--:|:--|
+| [Math \| 数学]{.bi} | [Grade 4 · [today]{.today} \| 四年级 · [今天]{.today}]{.bi} |
+| [Topic \| 课题]{.bi} | [Turning and angles \| 旋转与角]{.bi} |
+| [Objective \| 学习目标]{.bi} | [I can name five kinds of angle. \| 我能说出五种角的名称。]{.bi} |
+| [Homework \| 作业]{.bi} | [Angle hunt at home \| 在家找角]{.bi} |
+
+: {tbl-colwidths="[25,75]"}
+:::
+:::
+
+::: {.area .language label="Language objective · 语言目标"}
+[I can compare two angles with *bigger than* and *smaller than*. | 我能用 *bigger than* 和 *smaller than* 比较两个角。]{.bi .obj}
+
+[Vocab · 词汇]{.pill .tag}
+
+{{< vocab-gallery "angle, vertex, side, rotate" cols=4 >}}
+
+[Sentence frames · 句型]{.pill .tag}
+
+{{< frame "GD-FRM-014" >}}
+:::
+:::::
+
+```{=html}
+<script>
+  document.querySelectorAll("#intro-nodonow .today").forEach(function (el) {
+    var d = new Date();
+    el.textContent = el.closest(".bil-zh") ? (d.getMonth() + 1) + "月" + d.getDate() + "日"
+      : d.toLocaleDateString("en-GB", { day: "numeric", month: "long" });
+  });
+</script>
+```
+
+::: footer
+[1 · Lesson intro · 课堂导入]{.phase} · option: intro without a Do now
+:::
+
+::: notes
+**When to choose it:** the lesson starts straight away, with no warm-up task: a short period, a test day, or a class that starts with the teacher. The content objective gets more room, with a picture that previews the lesson; the language objective, the words and the frame sit on the right.
+
+**SIOP:** features 1–2 (content and language objectives, clearly defined and displayed) and feature 9 (key vocabulary).
+
+**Pieces:** `::::: {.intro-grid .no-donow}` (`exemplar.css`): two `.area`s side by side. In the content area, a picture with `{.preview}` (a wide strip, cropped to fit) above the `.lesson-info` table; in the language area, the objective (`{.bi .obj}`), `{{</* vocab-gallery … cols=4 */>}}` and a frame (`{{</* frame "FRM-…" */>}}`, from the language list).
+:::
+
+# [New words | 新词]{.bi} {#background data-menu-title="2 · Key vocab, pre-taught"}
+
+:::: {.columns}
+::: {.column width="64%"}
+{{< vocab-gallery "angle, vertex, side, ray, rotate, degree" cols=3 >}}
+:::
+::: {.column width="36%"}
+::: {.steps .stack}
+1. [**Look** at the picture. | **看**图片。]{.bi}
+2. [**Listen** to the word. | **听**单词。]{.bi}
+3. [**Say** it twice. | **说**两遍。]{.bi}
+4. [**Use** it in a sentence. | 用它**说**一句话。]{.bi}
+:::
+:::
+::::
+
+::: footer
+[2 · Building background · 背景知识]{.phase} · default
+:::
+
+::: notes
+**The default.** Pre-teach 4–6 key words before the content, so students meet them again in the input instead of all at once. Click each word: its card has the picture, 中文 and a read-aloud button. Students say each word, then use it in a sentence with a partner.
+
+**SIOP:** feature 9 (key vocabulary emphasized: introduced, written, repeated, highlighted).
+
+**Pieces:** `{{</* vocab-gallery "…" cols=3 */>}}` in `.columns`, and Chalkline's `.steps` for the routine.
+:::
+
+## {#background-hook data-menu-title="2 · Interest hook" background-color="#14213D"}
+
+[Hook · 导入]{.pill .absolute top=10 left=0}
+
+::: {.cover .media}
+::: placeholder
+[Picture or 1-minute video: something that turns (a door, a fan, a clock, a dancer) | 图片或一分钟视频：会转动的东西（门、扇子、钟、舞者）]{.bi}
+:::
+
+::: {.box .plain}
+::: row
+[Think · 思考]{.kicker}
+
+[What is turning? How far does it turn? | 什么在转动？转了多远？]{.bi .lead}
+:::
+:::
+:::
+
+::: footer
+[2 · Building background · 背景知识]{.phase} · option: interest hook
+:::
+
+::: notes
+**When to choose it:** a new topic, or a class that needs a reason to care first. A hero picture, a 1-minute video or one big question, then straight on to the words. Keep it short: it opens the lesson, it isn't the lesson.
+
+**SIOP:** feature 7 (concepts linked to students' background experiences).
+
+**Pieces:** the media slide: `.cover .media`, a picture or `{{</* video URL */>}}` (here a placeholder), and a `.box` with the question. Swap the placeholder for `![](images/your-picture.jpg)` and credit it.
+:::
+
+## [Where do things turn? | 生活中什么东西会转动？]{.bi} {#background-life data-menu-title="2 · Connect to your life"}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.tiles style="--cols: 2"}
+::: placeholder
+[Picture: a door opening]
+:::
+
+::: placeholder
+[Picture: a folding fan]
+:::
+
+::: placeholder
+[Picture: scissors]
+:::
+
+::: placeholder
+[Picture: a clock]
+:::
+:::
+:::
+::: {.column width="50%"}
+::: {.box .plain}
+[Talk · 说一说]{.kicker}
+
+[What turns in your home? | 你家里有什么会转动？]{.bi .lead}
+
+{{< frame "GD-FRM-031" >}}
+:::
+:::
+::::
+
+::: footer
+[2 · Building background · 背景知识]{.phase} · option: connect to your life
+:::
+
+::: notes
+**When to choose it:** the topic feels far from students' lives. One question that links it to their own experience, with a frame so everyone can answer.
+
+**SIOP:** feature 7 (links to background experiences).
+
+**Pieces:** `.tiles` of pictures (here placeholders), a `.box` with a question and a frame (`{{</* frame "FRM-…" */>}}`, from the language list).
+:::
+
+## [Last lesson: the right angle | 上节课：直角]{.bi} {#background-before data-menu-title="2 · What we learned before"}
+
+:::: {.columns}
+::: {.column width="44%"}
+![](images/MTH-008.svg){fig-alt="A right angle, with a small square in its corner" style="width: 100%; max-height: 470px"}
+:::
+::: {.column width="56%"}
+::: {style="font-size: 0.9em; margin-top: 1.2em"}
+- [A right angle is a **square corner**. | 直角是一个**方方正正的角**。]{.bi}
+- [We found right angles in books, doors and windows. | 我们在书、门和窗户上找到了直角。]{.bi}
+- [**Today:** angles bigger and smaller than a right angle. | **今天：**比直角大和比直角小的角。]{.bi}
+:::
+:::
+::::
+
+::: footer
+[2 · Building background · 背景知识]{.phase} · option: what we learned before
+:::
+
+::: notes
+**When to choose it:** continuing a unit. One picture and three lines that link the last lesson to today. The last line says what's new.
+
+**SIOP:** feature 8 (links between past learning and new concepts).
+
+**Pieces:** `.columns`, a large picture and a short bilingual list (each line a `[English | 中文]{.bi}`).
+:::
+
+## [Language focus: comparing | 语言重点：比较]{.bi} {#background-language data-menu-title="2 · Language point"}
+
+::::: compare-rows
+::: {.box .plain}
+[>]{.sym}
+
+[bigger than | 比…大]{.bi .phrase}
+
+[A straight angle is **bigger than** a right angle. | 平角**比**直角**大**。]{.bi}
+:::
+
+::: {.box .plain}
+[<]{.sym}
+
+[smaller than | 比…小]{.bi .phrase}
+
+[An acute angle is **smaller than** a right angle. | 锐角**比**直角**小**。]{.bi}
+:::
+
+::: {.box .plain}
+[=]{.sym}
+
+[the same as | 和…一样]{.bi .phrase}
+
+[Two right angles are **the same as** one straight angle. | 两个直角**和**一个平角**一样大**。]{.bi}
+:::
+:::::
+
+::: footer
+[2 · Building background · 背景知识]{.phase} · option: language point
+:::
+
+::: notes
+**When to choose it:** the language objective is a form or a function (here: comparing), not only words. Teach it before the content, so students can use it while they learn. Say each example; students repeat it, then make their own.
+
+**SIOP:** feature 9, and features 2 and 24 (the language objective, taught and supported).
+
+**Pieces:** `::::: compare-rows` (`exemplar.css`): each `.box .plain` holds a symbol (`[>]{.sym}`), the phrase (`{.bi .phrase}`) and an example sentence, in three columns with room between them.
+:::
+
+## Shape words or turning words? {#background-sort data-menu-title="2 · Word sort"}
+
+::::: sort-big
+::: {.sort}
+- **Shape words**
+  - ![](images/MTH-001.svg) angle | An angle is a shape: two sides that meet.
+  - ![](images/MTH-002.svg) vertex | The vertex is the point where the sides meet.
+  - ![](images/MTH-003.svg) side | A side is one of the two lines of an angle.
+- **Turning words**
+  - ![](images/MTH-005.svg) rotate | To rotate is to turn around a point.
+  - ![](images/MTH-011.svg) full turn | A full turn goes all the way around.
+  - ![](images/clockwise.svg) clockwise | Clockwise means turning the way a clock's hands go.
+:::
+:::::
+
+::: footer
+[2 · Building background · 背景知识]{.phase} · option: word sort
+:::
+
+::: notes
+**When to choose it:** students already know some of the words. Sorting first shows what they know, and gets them thinking about meaning before you teach. English only: it's practice.
+
+**SIOP:** features 8–9.
+
+**Pieces:** `::: {.sort}`: each group a **bold** line, its items under it, a reason after the `|`. A picture before the word (`![](images/MTH-002.svg) vertex`) puts it on the card; `::::: sort-big` around it (`exemplar.css`) makes the picture cards bigger.
+:::
+
+# [An angle | 角]{.bi} {#input data-menu-title="3 · One idea + picture"}
+
+:::: {.columns}
+::: {.column width="45%"}
+![](images/MTH-001.svg){fig-alt="An angle: two sides that meet at a point"}
+:::
+::: {.column width="55%"}
+::: {.box .plain}
+[Key idea · 要点]{.kicker}
+
+An angle is two {{< vocab "side" text="sides" >}} that meet at a point.
+
+The point is the {{< vocab "vertex" >}}.
+:::
+:::
+::::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · default
+:::
+
+::: notes
+**The default.** One key idea in short sentences, beside a picture that shows it. Point to the picture as you say each word. The details (an angle is made by turning one side) go in what you say, not on the slide.
+
+**SIOP:** features 10–12 (speech students can follow, clear explanation, many ways to understand: picture, gesture, words).
+
+**Pieces:** `.columns`, a picture (alone in its column, it fills the column), a `.box` with a `.kicker`, and `{{</* vocab "vertex" */>}}` glosses (a pop-up with picture and 中文).
+:::
+
+## {#input-picture data-menu-title="3 · Picture only"}
+
+::: {.cover .media .bleed}
+![](images/full-angle.svg){fig-alt="A full angle: one side turned all the way around"}
+:::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: picture only
+:::
+
+::: notes
+**When to choose it:** the picture tells it best, and the teacher narrates. Here: a full angle. Say: *One side turns all the way around, back to where it started. That's a full angle.* Students show it with their arms.
+
+**SIOP:** feature 12 (a variety of techniques: here, a picture and gesture).
+
+**Pieces:** `.cover .media .bleed` with one picture: it fills the whole screen, top to bottom, with no box behind it (`full-angle.svg` is the full-angle drawing without its background). Everything else is in the notes.
+:::
+
+## [Turn it and watch | 旋转，仔细看]{.bi} {#input-model data-menu-title="3 · Model: turn and watch"}
+
+<iframe class="angle-frame" data-src="embeds/turning-angle.html" title="Turn an angle"></iframe>
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: model (interactive)
+:::
+
+::: notes
+**When to choose it:** skills and processes, where students need to see it happen. Press **▶ Turn**: one side turns all the way around, stopping at the right angle, the straight angle and the full angle. Ask students to call out each name before it shows.
+
+**SIOP:** features 11–12 (clear explanation, demonstration).
+
+**Pieces:** an interactive page in the deck's `embeds/` folder, in a frame: `<iframe class="angle-frame" data-src="embeds/turning-angle.html"></iframe>`. From Unit 5. It works without the internet.
+:::
+
+## [Read: angles that turn | 阅读：会转动的角]{.bi} {#input-text data-menu-title="3 · Short text with glosses"}
+
+::: {.tiles style="--cols: 2"}
+::: {.box .plain}
+[Part 1]{.kicker}
+
+An angle has a {{< vocab "vertex" >}} and two sides. When one side {{< vocab "rotate" text="turns" >}}, the angle changes. It gets bigger or smaller.
+:::
+
+::: {.box .plain}
+[Part 2]{.kicker}
+
+When the two sides make one straight line, it is a **straight angle**. When one side turns all the way around, it is a **full angle**.
+:::
+:::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: short text with glosses
+:::
+
+::: notes
+**When to choose it:** reading is part of the content goal. Chunk the text into short parts; read part 1 together, then students read part 2 with a partner. Hover or tap the dotted words for their meaning.
+
+**SIOP:** features 10 and 12 (adapted text, glosses), and reading as one of the four skills (feature 22).
+
+**Pieces:** `.tiles` of two `.box .plain`, each a chunk with a `.kicker`; `{{</* vocab "rotate" text="turns" */>}}` glosses a word in another form.
+:::
+
+## [Read: the big wheel | 阅读：摩天轮]{.bi} {#input-reading data-menu-title="3 · Longer reading, line by line"}
+
+::::: {.columns}
+::: {.column width="63%"}
+::: reading-scroll
+[A Ferris wheel is a very big wheel. It has seats all around it. | 摩天轮是一个非常大的轮子，四周都有座位。]{.bi}
+
+[The center of the wheel does not move. It is like a {{< vocab "vertex" >}}. | 轮子的中心不动，它就像一个**顶点**。]{.bi .fragment}
+
+[Long metal arms go out from the center. They are like the {{< vocab "side" text="sides" >}} of an angle. | 长长的金属臂从中心伸出来，就像角的**边**。]{.bi .fragment}
+
+[Look at two arms next to each other. They make a small {{< vocab "acute angle" >}}. | 看相邻的两根臂，它们组成一个小小的**锐角**。]{.bi .fragment}
+
+[The wheel turns slowly. Your seat {{< vocab "rotate" text="rotates" >}} around the center. | 轮子慢慢转动，你的座位绕着中心**旋转**。]{.bi .fragment}
+
+[After a quarter turn, you have turned a {{< vocab "right angle" >}}. | 转了四分之一圈，你就转过了一个**直角**。]{.bi .fragment}
+
+[After half a turn, you are at the top. You have turned a {{< vocab "straight angle" >}}. | 转了半圈，你就到了最高处。你转过了一个**平角**。]{.bi .fragment}
+
+[Look down! The people below look very small. | 往下看！下面的人看起来很小。]{.bi .fragment}
+
+[The wheel keeps turning. You go down the other side. | 轮子继续转动，你从另一边下来。]{.bi .fragment}
+
+[After one full turn, you are back where you started. | 转了一整圈，你又回到了起点。]{.bi .fragment}
+
+[You have turned a {{< vocab "full angle" >}}. That is four right angles! | 你转过了一个**周角**，也就是四个直角！]{.bi .fragment}
+
+[Next time you see a wheel, look for the angles. | 下次看到轮子时，找一找里面的角吧。]{.bi .fragment}
+:::
+:::
+::: {.column .hero width="37%"}
+![](images/photo-ferris-wheel.jpg){fig-alt="A colourful Ferris wheel in a blue sky. Its metal arms go out from the center."}
+:::
+:::::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: longer reading, line by line
+:::
+
+::: notes
+**When to choose it:** a longer text (a story, an article, instructions) that would crowd one slide. Every line is on the slide; the one being read is highlighted and stays in the middle, and each press of **→** scrolls the page up to the next one. The lines before and after stay in grey, so students can look back and ahead. Tap a dotted word for its card (picture, 中文, read aloud). Read each line aloud, then the class reads it with you. Turn 中文 off with the language switch when students are ready to read in English only.
+
+**SIOP:** features 10 and 12 (adapted text: short sentences, one idea per line, key words in bold), and reading as one of the four skills (feature 22). The picture gives the context before the first line.
+
+**Pieces:** `::: reading-scroll` (`exemplar.css`, and `reading-scroll.html` in the deck's `include-after-body`): one `[English | 中文]{.bi .fragment}` per paragraph (leave `.fragment` off the first line), with `{{</* vocab "vertex" */>}}` glosses inside the English. Beside it, a hero picture (`::: {.column .hero}`). The box also scrolls with the mouse wheel.
+:::
+
+## [Five angles | 五种角]{.bi} {#input-compare data-menu-title="3 · Compare"}
+
+::: {.tiles style="--cols: 5; --pic-fit: contain; --pic-height: 6.5em; font-size: 0.75em; text-align: center"}
+::: {.box .plain}
+![](images/MTH-007.svg){fig-alt="An acute angle"}
+
+[Acute | 锐角]{.bi}
+
+smaller than a right angle
+:::
+
+::: {.box .plain}
+![](images/MTH-008.svg){fig-alt="A right angle"}
+
+[Right | 直角]{.bi}
+
+a square corner
+:::
+
+::: {.box .plain}
+![](images/MTH-009.svg){fig-alt="An obtuse angle"}
+
+[Obtuse | 钝角]{.bi}
+
+bigger than a right angle
+:::
+
+::: {.box .plain}
+![](images/MTH-010.svg){fig-alt="A straight angle"}
+
+[Straight | 平角]{.bi}
+
+a straight line
+:::
+
+::: {.box .plain}
+![](images/MTH-011.svg){fig-alt="A full angle"}
+
+[Full | 周角]{.bi}
+
+all the way around
+:::
+:::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: compare
+:::
+
+::: notes
+**When to choose it:** content that's about differences, parts, or order. Side by side, students see what changes from one to the next.
+
+**SIOP:** feature 12 (visuals and graphic organizers).
+
+**Pieces:** `.tiles` with five columns (`--cols: 5`), each a `.box .plain` with a picture (`--pic-fit: contain` shows a drawing whole), a bilingual name and a short line.
+:::
+
+## [How clocks changed | 钟表的变化]{.bi} {#input-timeline data-menu-title="3 · Timeline"}
+
+::: {.timeline-interactive #clocks title="How clocks changed"}
+
+::: {.event date="1500 BC" title="Sundials" image="images/photo-sundial.jpg"}
+In ancient Egypt, people told the time from a shadow. The shadow turned as the sun moved.
+:::
+
+::: {.event date="AD 1300" title="Mechanical clocks" image="images/photo-salisbury-clock.jpg"}
+In Europe, the first clocks with gears were built in church towers. This one, in Salisbury, England, still works.
+:::
+
+::: {.event date="AD 1656" title="The pendulum clock" image="images/photo-huygens-clock.jpg"}
+Christiaan Huygens made a clock with a swinging pendulum. It was much more accurate. This is his first one, from 1656.
+:::
+
+::: {.event date="AD 1927" title="The quartz clock" image="images/photo-quartz-watch.jpg"}
+A small crystal that shakes very fast kept the time. Most watches today use one.
+:::
+
+::: {.event date="AD 1955" title="The atomic clock" image="images/photo-atomic-clock.jpg"}
+Atoms keep the time. These clocks are the most accurate in the world.
+:::
+
+:::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: timeline (interactive)
+:::
+
+::: notes
+**When to choose it:** content where *when* matters: history, science, a process over time. Tap an event to zoom in. Here the link to angles: a clock's hands turn, and the angle between them tells the time.
+
+**SIOP:** feature 12 (graphic organizers).
+
+**Pieces:** `::: {.timeline-interactive}` with one `::: {.event date="…" title="…" image="…"}` per event: every event has a photo (credited on the Credits slide). Events are sorted by date.
+:::
+
+## True or false? {#input-check data-menu-title="3 · Check for understanding"}
+
+::::: {style="font-size: 1.2em; margin-top: 0.8em"}
+::: {.poll type="truefalse" correct="false"}
+A straight angle is just a straight line. It is not an angle.
+:::
+:::::
+
+::: footer
+[3 · Input · 新知输入]{.phase} · option: check for understanding
+:::
+
+::: notes
+**When to choose it:** after every two or three input slides. Everyone answers, so you see who needs it again. False: a straight angle has a vertex and two sides, made by turning. Ask a student who voted "false" to explain.
+
+**SIOP:** feature 30 (assessment of understanding during the lesson) and feature 25 (students engaged).
+
+**Pieces:** `::: {.poll type="truefalse" correct="false"}`: two card buttons with badges drawn in SVG (in a `font-size: 1.2em` div to make them bigger). Also `type="choice"` with `options="…"`, and `type="smileys"`. Results collect on the Poll results slide (column 7).
+:::
+
+# [Let's do it together | 一起来做]{.bi} {#strategies data-menu-title="4 · We do together"}
+
+:::: {.columns}
+::: {.column width="40%"}
+![](images/clock-4.svg){fig-alt="A clock at 4:00" style="max-height: 420px"}
+:::
+::: {.column width="60%"}
+::: {.steps .stack}
+1. [Find the vertex. *It's the middle of the clock.* | 找到顶点。*在钟面中心。*]{.bi}
+2. [Compare with a right angle. Bigger or smaller? | 和直角比一比：大还是小？]{.bi}
+3. [Name it. | 说出它的名称。]{.bi}
+:::
+
+{{< frame "GD-FRM-032" >}}
+:::
+::::
+
+::: footer
+[4 · Strategies · 学习策略]{.phase} · default
+:::
+
+::: notes
+**The default.** After the model (I do), the class does one together (we do) before students work alone (you do). Step 1 is done for them, in italics; the class does steps 2 and 3 with you. At 4:00 the angle is obtuse.
+
+**SIOP:** feature 14 (scaffolding: the teacher does less each time) and feature 13 (a strategy students can reuse: compare with a right angle).
+
+**Pieces:** `.columns`, a picture, Chalkline's `.steps`, and a frame (`{{</* frame "FRM-…" */>}}`, from the language list).
+:::
+
+## [Fill in the chart | 填一填]{.bi} {#strategies-organizer data-menu-title="4 · Graphic organizer"}
+
+::: big-table
+| Angle | Compared with a right angle | An example |
+|:--|:--|:--|
+| [Acute \| 锐角]{.bi} | [smaller]{.fragment} | [a clock at 1:00]{.fragment} |
+| [Right \| 直角]{.bi} | [the same]{.fragment} | [a clock at 3:00]{.fragment} |
+| [Obtuse \| 钝角]{.bi} | [bigger]{.fragment} | [a clock at 5:00]{.fragment} |
+| [Straight \| 平角]{.bi} | [two right angles]{.fragment} | [a clock at 6:00]{.fragment} |
+
+: {tbl-colwidths="[26,40,34]"}
+:::
+
+::: footer
+[4 · Strategies · 学习策略]{.phase} · option: graphic organizer
+:::
+
+::: notes
+**When to choose it:** content with a structure students can see: compare, sequence, cause and effect. Students copy the chart and fill it in as you go; each click shows the next answer to check.
+
+**SIOP:** feature 14 (scaffolding) and feature 12 (graphic organizers).
+
+**Pieces:** a Markdown table inside `::: big-table` (`exemplar.css`: the table fills the slide's width, with bigger text); each answer a `.fragment`, so it appears on the next click.
+:::
+
+## [Drum kit: easy to hard | 架子鼓：由易到难]{.bi} {#strategies-easy-hard data-menu-title="4 · Easy to hard"}
+
+:::: {.columns style="font-size: 0.8em"}
+::: column
+### Part 1: two events per sprite
+
+::: row
+[1]{.num}
+
+![](images/drums/bass-drum.svg){.thumb fig-alt="A bass drum" style="object-fit: contain"}
+
+**Bass drum:** a loud low sound + smaller and bigger.
+:::
+
+::: row
+[2]{.num}
+
+![](images/drums/hi-hat.svg){.thumb fig-alt="A hi-hat" style="object-fit: contain"}
+
+**Hi-hat:** a high crash sound + smaller and bigger.
+:::
+
+::: row
+[3]{.num}
+
+![](images/drums/ride-cymbal.svg){.thumb fig-alt="A ride cymbal" style="object-fit: contain"}
+
+**Ride cymbal:** a medium crash sound + shake left and right.
+:::
+
+::: row
+[4]{.num}
+
+![](images/drums/stars.svg){.thumb fig-alt="Two stars" style="object-fit: contain"}
+
+**Stars:** appear and disappear, turn forever (opposite ways!).
+:::
+:::
+::: column
+### Part 2: three events per sprite
+
+::: row
+[5]{.num}
+
+![](images/drums/snare-drum.svg){.thumb fig-alt="A snare drum" style="object-fit: contain"}
+
+**Snare drum:** a sound + smaller and bigger + a fast jump.
+:::
+
+::: row
+[6]{.num}
+
+![](images/drums/tom.svg){.thumb fig-alt="A tom drum" style="object-fit: contain"}
+
+**Tom:** a sound + smaller and bigger + fast up and down.
+:::
+
+::: row
+[7]{.num}
+
+![](images/drums/floor-tom.svg){.thumb fig-alt="A floor tom" style="object-fit: contain"}
+
+**Floor tom:** the same sprite and code as the tom. Just add legs!
+:::
+
+::: row
+[8]{.num}
+
+![](images/drums/dancer.svg){.thumb fig-alt="A dancing cat" style="object-fit: contain"}
+
+**Dancing character:** dances forever, says "hee hee!", and gets bigger and smaller when touched. (Not only a cat!)
+:::
+:::
+::::
+
+::: footer
+[4 · Strategies · 学习策略]{.phase} · option: easy to hard
+:::
+
+::: notes
+**When to choose it:** mixed levels in one class. Everyone starts at 1 and goes as far as they can; nobody waits, nobody is lost. This example is from a coding class (ScratchJr): each challenge adds to the same project, a drum kit made of sprites, so students build it up step by step. For this lesson, the same shape works with angle challenges: *1. Find a right angle in the room … 6. Make a clock show an obtuse angle. Find two answers.*
+
+**SIOP:** feature 14 (scaffolding) and feature 15 (questions that move to higher-order thinking: the last challenges are open).
+
+**Pieces:** the drum kit slide: `.columns` with a `###` heading for each part; each challenge a `.row` with a `.num`, a small `.thumb` picture (`object-fit: contain` shows a whole drawing) and its words.
+:::
+
+## {#strategies-question data-menu-title="4 · Big question" .center}
+
+::: cover
+[Big question · 大问题]{.bi .kicker}
+
+[Is a straight angle really an angle? | 平角真的是角吗？]{.bi .big}
+
+{{< frame "GD-FRM-033" >}}
+:::
+
+::: footer
+[4 · Strategies · 学习策略]{.phase} · option: big question
+:::
+
+::: notes
+**When to choose it:** moving from facts to thinking. One question that has to be argued, with a frame for the reason. Give thinking time before anyone answers.
+
+**SIOP:** feature 15 (a variety of questions that promote higher-order thinking) and feature 18 (wait time).
+
+**Pieces:** `.cover` with a `.kicker`, `.big` text and a frame (`{{</* frame "FRM-…" */>}}`, from the language list).
+:::
+
+## [Strategy: check with a corner | 方法：用直角来比]{.bi} {#strategies-strategy data-menu-title="4 · Strategy reminder"}
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.steps .stack}
+1. [Fold a paper to make a square corner. | 把纸折出一个直角。]{.bi}
+2. [Put the corner on the vertex. | 把直角对准顶点。]{.bi}
+3. [Line up one side. | 对齐一条边。]{.bi}
+4. [Is the other side inside or outside? | 另一条边在里面还是外面？]{.bi}
+:::
+:::
+::: {.column width="45%"}
+::: {.placeholder style="min-height: 8.5em"}
+[Picture: a folded paper corner held against an angle | 图片：把折好的纸角放在一个角上比一比]{.bi}
+:::
+
+::: {.box .plain}
+[Use it when · 什么时候用]{.kicker}
+
+[You're not sure if an angle is acute or obtuse. | 不确定一个角是锐角还是钝角时。]{.bi}
+:::
+:::
+::::
+
+::: footer
+[4 · Strategies · 学习策略]{.phase} · option: strategy reminder
+:::
+
+::: notes
+**When to choose it:** teaching how to learn, not only what. Name the strategy, show it once, and say when to use it. Students keep the folded corner for the rest of the unit.
+
+**SIOP:** feature 13 (ample opportunities to use learning strategies).
+
+**Pieces:** `.columns`, `.steps`, a picture of the strategy in use (here a placeholder: a photo of a student's own folded corner works best), and a `.box` with "Use it when".
+:::
+
+## [Draw an angle: put the steps in order | 画角：排一排顺序]{.bi} {#strategies-order data-menu-title="4 · Put it in order"}
+
+::: {.put-in-order first="Start" last="Done"}
+- Draw a dot. | This is the vertex.
+- Draw a straight line from the dot. | This is the first side.
+- Turn, and draw a second line from the dot. | This is the second side.
+- Draw a small curve between the sides. | This marks the angle.
+:::
+
+::: footer
+[4 · Strategies · 学习策略]{.phase} · option: put it in order (interactive)
+:::
+
+::: notes
+**When to choose it:** any process with steps: drawing, solving, an experiment. Students put the steps in order; the reasons show when it's right. From the Unit 4 math slides.
+
+**SIOP:** feature 13 (strategies: a process students can follow again).
+
+**Pieces:** `::: {.put-in-order first="…" last="…"}`, one step per line, a reason after the `|`.
+:::
+
+# [Think · Pair · Share | 思考 · 结对 · 分享]{.bi} {#interaction data-menu-title="5 · Think-Pair-Share"}
+
+:::: {.columns}
+::: {.column width="46%"}
+::: {.box .plain style="font-size: 0.9em"}
+- [**Listen** to the question. | **听**问题。]{.bi}
+- [**Think** about your answer. | **想**一想你的答案。]{.bi}
+- [**Talk** to your partner (2×). | 和同伴**说**（两次）。]{.bi}
+- [**Share** with the whole class. | 和全班**分享**。]{.bi}
+:::
+
+::: {.tiles style="--pic-fit: contain; --pic-height: 3.6em; text-align: center"}
+::: {.box .plain}
+![](images/tps-knee.svg){fig-alt="Two students sitting side by side"}
+
+[1 · Knee to knee | 膝对膝]{.bi}
+:::
+
+::: {.box .plain}
+![](images/tps-face.svg){fig-alt="Two students facing each other at a table"}
+
+[2 · Face to face | 面对面]{.bi}
+:::
+
+::: {.box .plain}
+![](images/tps-class.svg){fig-alt="A teacher and the whole class"}
+
+[3 · Whole class | 全班]{.bi}
+:::
+:::
+:::
+::: {.column width="54%"}
+::: {.box}
+[Ask · 提问]{.kicker}
+
+[Where do you see a straight angle at home? | 你在家里哪里能看到平角？]{.bi}
+
+{{< frame "GD-FRM-034" >}}
+:::
+
+::: {.tiles style="font-size: 0.45em"}
+::: {.box .dark style="align-items: center"}
+[Think · 思考]{.kicker}
+
+{{< timer 1 >}}
+:::
+
+::: {.box .dark style="align-items: center"}
+[Share ×2 · 分享 ×2]{.kicker}
+
+{{< timer 2 >}}
+:::
+:::
+:::
+::::
+
+::: footer
+[5 · Interaction · 互动交流]{.phase} · default
+:::
+
+::: notes
+**The default.** Use it at least once every lesson. Every student thinks, then talks, before anyone answers to the class, so everyone gets time and practice. Each partner speaks once, with the frame.
+
+**SIOP:** features 16–18 (frequent structured interaction, a grouping that fits, wait time).
+
+**Pieces:** the Think-Pair-Share: a `.box` with the steps, `.tiles` of seating drawings, the question with a frame (`{{</* frame "FRM-…" */>}}`, from the language list), and two timers in `.dark` boxes.
+
+**No slide needed:** the classroom toolbox (**W**) has **Routines**: Think-Pair-Share and other routines, step by step in both languages, with the question and a timer for each step, on top of any slide.
+:::
+
+## [Jigsaw: expert groups | 拼图学习：专家组]{.bi} {#interaction-jigsaw data-menu-title="5 · Jigsaw"}
+
+:::: {.columns}
+::: {.column width="36%"}
+::: {.jigsaw-steps style="font-size: 0.5em; --pic-fit: contain; --pic-height: 4.4em; --pad: 0.3em 0.7em; --gap: 0.25em"}
+::: {.box .plain}
+![](images/jigsaw-home.svg){fig-alt="Four home groups, each with one A, B, C and D"}
+
+[1 · Home group | 原小组]{.bi .kicker}
+
+[Get a letter: A, B, C or D. | 每人领一个字母。]{.bi}
+:::
+
+::: {.box .plain}
+![](images/jigsaw-expert.svg){fig-alt="Four expert groups: all A, all B, all C, all D"}
+
+[2 · Expert group | 专家组]{.bi .kicker}
+
+[Do your piece. Agree on 3 key points. | 完成你的任务，总结3个要点。]{.bi}
+:::
+
+::: {.box .plain}
+[3 · Back home: teach | 回原小组：讲解]{.bi .kicker}
+
+[Teach your 3 points. Take notes. | 讲解3个要点，做笔记。]{.bi}
+:::
+
+:::
+
+::: {style="font-size: 0.72em"}
+{{< timer 8 layout="row" label="8 minutes for each step | 每步8分钟" >}}
+:::
+:::
+::: {.column width="64%"}
+::: puzzle
+::: {.box style="--piece: #FFE4C7; --strong: #FF8C0F"}
+::: row
+[A]{.num}
+
+![](images/MTH-007.svg){.thumb fig-alt="An acute angle"}
+
+[Acute angles | 锐角]{.bi}
+:::
+
+[Find three acute angles in the room. Draw them. | 在教室里找三个锐角，画下来。]{.bi}
+:::
+
+::: {.box style="--piece: #CDF6F3; --strong: #14D7CD"}
+::: row
+[B]{.num}
+
+![](images/MTH-009.svg){.thumb fig-alt="An obtuse angle"}
+
+[Obtuse angles | 钝角]{.bi}
+:::
+
+[Find three obtuse angles in the room. Draw them. | 在教室里找三个钝角，画下来。]{.bi}
+:::
+
+::: {.box style="--piece: #D3E8FF; --strong: #0087FF"}
+::: row
+[C]{.num}
+
+![](images/MTH-010.svg){.thumb fig-alt="A straight angle"}
+
+[Straight angles | 平角]{.bi}
+:::
+
+[When do clock hands make a straight angle? | 钟面上什么时候是平角？]{.bi}
+:::
+
+::: {.box style="--piece: #D5DEEB; --strong: #003477"}
+::: row
+[D]{.num}
+
+![](images/MTH-011.svg){.thumb fig-alt="A full angle"}
+
+[Full angles | 周角]{.bi}
+:::
+
+[What turns all the way around? Find three things. | 什么东西会转一整圈？找三个。]{.bi}
+:::
+:::
+:::
+::::
+
+::: footer
+[5 · Interaction · 互动交流]{.phase} · option: jigsaw
+:::
+
+::: notes
+**When to choose it:** a lot of content that splits into parts. Every student becomes an expert in one part and teaches it, so everyone has to speak.
+
+**SIOP:** features 16–17 (interaction, groupings that support the objectives).
+
+**Pieces:** the jigsaw: the three steps on the left (the group pictures large), one timer for steps 2 and 3 (press **Reset** between them), and `::: puzzle` with four `.box`es that lock together, each with its tint (`--piece`) and letter colour (`--strong`).
+:::
+
+## [Group roles | 小组分工]{.bi} {#interaction-roles data-menu-title="5 · Group roles"}
+
+::: {.tiles .roles style="--cols: 4; text-align: center"}
+::: {.box .plain .role-card}
+![](images/role-reader.svg){fig-alt="A student reading aloud from a book"}
+
+[**Reader** | **朗读员**]{.bi}
+
+[reads the task card aloud | 大声读任务卡]{.bi .small}
+
+[1]{.num}
+:::
+
+::: {.box .plain .role-card}
+![](images/role-writer.svg){fig-alt="A pencil writing on paper"}
+
+[**Writer** | **记录员**]{.bi}
+
+[writes the names on the poster | 把名称写在海报上]{.bi .small}
+
+[2]{.num}
+:::
+
+::: {.box .plain .role-card}
+![](images/role-checker.svg){fig-alt="A paper corner held against an angle, and a tick"}
+
+[**Checker** | **检查员**]{.bi}
+
+[checks each angle with a paper corner | 用纸角检查每个角]{.bi .small}
+
+[3]{.num}
+:::
+
+::: {.box .plain .role-card}
+![](images/role-reporter.svg){fig-alt="A student speaking to the class"}
+
+[**Reporter** | **汇报员**]{.bi}
+
+[presents the poster to the class | 向全班展示海报]{.bi .small}
+
+[4]{.num}
+:::
+:::
+
+::: {.box .plain style="font-size: 0.85em"}
+[Task · 任务]{.kicker}
+
+[Make an angle poster: find five angles in our classroom. Draw each one, name it and check it. | 制作角的海报：在教室里找五个角。画出每个角，写出名称，并检查。]{.bi}
+:::
+
+::: footer
+[5 · Interaction · 互动交流]{.phase} · option: group roles
+:::
+
+::: notes
+**When to choose it:** groups where some students do everything and others nothing. A role gives each student a job, and a reason to speak. Swap roles next time.
+
+**SIOP:** features 16–17, and feature 25 (all students engaged).
+
+**Pieces:** `.tiles .roles` with four columns; each role a `.box .plain .role-card` with a line drawing (`images/role-*.svg`, original), the role, what it does, and its `.num` (bottom right, `exemplar.css`); a `.box` for the task. The task needs every role: someone reads it, someone writes, someone checks, someone presents.
+:::
+
+## [Talk frames | 交流句型]{.bi} {#interaction-frames data-menu-title="5 · Speaking frames"}
+
+::: {.tiles style="--cols: 2; --gap: 0.3em"}
+::: {.box .plain}
+[Agree · 同意]{.kicker}
+
+{{< frame "GD-FRM-044" >}}
+:::
+
+::: {.box .plain}
+[Disagree · 不同意]{.kicker}
+
+{{< frame "GD-FRM-003" >}}
+:::
+
+::: {.box .plain}
+[Add on · 补充]{.kicker}
+
+{{< frame "GD-FRM-035" >}}
+:::
+
+::: {.box .plain}
+[Ask · 提问]{.kicker}
+
+{{< frame "GD-FRM-036" >}}
+:::
+:::
+
+::: footer
+[5 · Interaction · 互动交流]{.phase} · option: speaking frames
+:::
+
+::: notes
+**When to choose it:** discussions, debates, and giving feedback. Leave it up during any talk task, or print it for each table. Each frame has its 中文 under it, so students know what they're saying; turn 中文 off with the language switch once they know the frames.
+
+**SIOP:** feature 16 (interaction) and feature 24 (the language objective, supported).
+
+**Pieces:** `.tiles` with two columns; each frame a `.box .plain` with a `.kicker` and a bilingual frame, `[English [ ]{.gap} | 中文 [ ]{.gap}]{.bi}`.
+:::
+
+## [Think in any language, report in English | 用任何语言思考，用英语汇报]{.bi} {#interaction-languages data-menu-title="5 · Any language, report in English"}
+
+::: steps
+1. [**Think** in any language. | 用任何语言**思考**。]{.bi}
+2. [**Discuss** with your group in any language. | 用任何语言和小组**讨论**。]{.bi}
+3. [**Plan** your answer in English. Use the frame. | 用英语**准备**答案，用句型。]{.bi}
+4. [**Report** to the class in English. | 用英语向全班**汇报**。]{.bi}
+:::
+
+{{< frame "GD-FRM-037" >}}
+
+::: footer
+[5 · Interaction · 互动交流]{.phase} · option: discuss in any language, report in English
+:::
+
+::: notes
+**When to choose it:** new content that's hard. Students build the idea in the language they think in, then put it into English with a frame. Say clearly which language each step uses.
+
+**SIOP:** feature 19 (ample opportunity to clarify key concepts in the first language) and feature 24 (the language objective).
+
+**Pieces:** Chalkline's `.steps`, and a frame (`{{</* frame "FRM-…" */>}}`, from the language list).
+:::
+
+## [Draw an angle you can find at home | 画一个家里能找到的角]{.bi} {#interaction-board data-menu-title="5 · Live board"}
+
+::: {.live-board rooms="wbo"}
+Scan to draw with us. Then write its name.
+:::
+
+::: footer
+[5 · Interaction · 互动交流]{.phase} · option: live board
+:::
+
+::: notes
+**When to choose it:** students have devices, and you want everyone's ideas on the screen at once. Students scan the QR code and draw on a shared whiteboard; the drawings show up live on this slide.
+
+**SIOP:** feature 16 (interaction) and feature 25 (all students engaged).
+
+**Pieces:** `::: {.live-board rooms="wbo"}` (a WBO whiteboard, no login). For a Padlet wall: `::: {.live-board src="…" join="…"}`. Needs the internet. See the Live boards deck in Start here.
+:::
+
+# [Angle hunt | 找角游戏]{.bi} {#practice data-menu-title="6 · Task instructions"}
+
+:::: {.columns}
+::: {.column width="58%"}
+::: {.steps .stack style="font-size: 0.92em"}
+1. [Find 5 angles in the room. | 在教室里找5个角。]{.bi}
+2. [Draw each one. Mark the vertex. | 画下每个角，标出顶点。]{.bi}
+3. [Name it: acute, right, obtuse, straight. | 写出名称：锐角、直角、钝角、平角。]{.bi}
+4. [Write one sentence with *bigger than* or *smaller than*. | 用 *bigger than* 或 *smaller than* 写一句话。]{.bi}
+:::
+:::
+::: {.column width="42%"}
+{{< pdf-viewer "samples/angle-hunt.pdf" layout="gallery" title="Angle hunt" >}}
+
+{{< timer 10 layout="row" label="Work on your angle hunt | 完成找角任务" >}}
+:::
+::::
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · default
+:::
+
+::: notes
+**The default.** The lesson's main task: numbered steps, the time, and the worksheet on the screen. Step 4 is the language objective, so the task practices both objectives.
+
+**SIOP:** features 20–22 (hands-on, applying content and language, more than one skill: looking, drawing, writing, speaking) and feature 11 (clear task explanation).
+
+**Pieces:** `.columns`, `.steps`, `{{</* pdf-viewer "samples/angle-hunt.pdf" layout="gallery" */>}}`, and under it a timer in one row, `{{</* timer 10 layout="row" label="English | 中文" */>}}`: what to do, the time, and the buttons stacked: the worksheet's pages (here the guide's own `samples/angle-hunt.qmd`); tap one to open it large.
+:::
+
+## [Make a paper clock | 做一个纸钟]{.bi} {#practice-video data-menu-title="6 · Instructions + video"}
+
+:::: {.columns}
+::: {.column width="63%"}
+::: {.placeholder .video-slot}
+[Video: 1 minute, making a paper clock with two hands and a split pin | 视频：一分钟，用两根指针和一个两脚钉做纸钟]{.bi}
+:::
+:::
+::: {.column width="37%"}
+::: {.box .plain style="font-size: 0.7em"}
+[Instructions · 步骤]{.kicker}
+
+1. [Cut out the clock face and two hands. | 剪下钟面和两根指针。]{.bi}
+2. [Join them with a split pin. | 用两脚钉把它们连起来。]{.bi}
+3. [Make each angle: acute, right, obtuse, straight. | 做出每种角：锐角、直角、钝角、平角。]{.bi}
+:::
+
+::: {.gallery-slot}
+[Work gallery · 作品展示]{.kicker}
+
+{{< pdf-viewer "samples/angle-hunt.pdf" layout="gallery" title="Angle hunt" >}}
+:::
+:::
+::::
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · option: instructions + video + work gallery
+:::
+
+::: notes
+**When to choose it:** making or doing something new, where seeing it once saves ten questions. Play the video, then leave the steps up while students work. The work gallery shows the worksheet, or photos of finished work.
+
+**SIOP:** feature 20 (hands-on materials) and feature 11 (clear explanation).
+
+**Pieces:** the video gets most of the slide (a real one is 16:9: `{{</* video URL */>}}` in the wide column, here a `.placeholder .video-slot`); beside it a `.box` with the steps and `{{</* pdf-viewer … layout="gallery" */>}}` for the work gallery.
+:::
+
+## [Stations | 学习站]{.bi} {#practice-stations data-menu-title="6 · Stations"}
+
+:::: {.columns}
+::: {.column width="56%"}
+![](images/stations-map.svg){fig-alt="A map of the classroom: station 1 in the top left corner, station 2 in the bottom right corner, station 3 at a group of desks, station 4 in the hallway outside the door"}
+:::
+::: {.column width="44%"}
+::: {.station-list style="font-size: 0.74em"}
+::: {.row .st1}
+[1]{.num}
+
+[**Clock** · Make 4 angles with the paper clock. | **钟** · 用纸钟做出4个角。]{.bi}
+:::
+
+::: {.row .st2}
+[2]{.num}
+
+[**Draw** · Draw one of each angle. Label them. | **画** · 每种角画一个，标上名称。]{.bi}
+:::
+
+::: {.row .st3}
+[3]{.num}
+
+[**Hunt** · Find 3 angles in a picture book. | **找** · 在图画书里找3个角。]{.bi}
+:::
+
+::: {.row .st4}
+[4]{.num}
+
+[**Talk** · Compare two angles with a partner. Use the frames. | **说** · 和同伴比较两个角，用句型。]{.bi}
+:::
+:::
+
+{{< timer 6 layout="row" label="Then move to the next station | 然后换到下一站" >}}
+:::
+::::
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · option: stations
+:::
+
+::: notes
+**When to choose it:** several activities in one lesson, or students on different steps. Groups move when the timer ends. Station 4 practices the language objective.
+
+**SIOP:** features 20–22 (hands-on, all four skills across the stations) and feature 17 (grouping).
+
+**Pieces:** `.columns`: a map of the room (`images/stations-map.svg`, an original drawing: two stations in corners, one at a desk cluster, one in the hallway) beside the station list, each a `.row` with a coloured `.num` (`.st1` to `.st4`, the map's colours), and under them a timer in one row, `{{</* timer 6 layout="row" label="…" */>}}`: the instruction, the time, and the buttons stacked. Draw your own room's map, or photograph the room and put numbers on it.
+:::
+
+## [Make it on the clock | 在钟面上做角]{.bi} {#practice-clock data-menu-title="6 · Hands-on (interactive)"}
+
+<iframe class="angle-frame" data-src="embeds/turning-angle.html?mode=clock" title="Angles on a clock"></iframe>
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · option: hands-on (interactive)
+:::
+
+::: notes
+**When to choose it:** content you can touch and move. Students come up and drag the hour hand to make an angle you name; the class checks with their arms first. 3:00 and 9:00: right angles. 6:00: a straight angle. 1:00, 2:00, 10:00, 11:00: acute. 4:00, 5:00, 7:00, 8:00: obtuse.
+
+**SIOP:** feature 20 (hands-on) and feature 21 (applying content knowledge).
+
+**Pieces:** the angle explorer from Unit 5 in clock mode: `data-src="embeds/turning-angle.html?mode=clock"`.
+:::
+
+## [Write it | 写一写]{.bi} {#practice-write data-menu-title="6 · Write it"}
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.box .plain}
+[Model · 范例]{.kicker}
+
+At 4:00, the clock hands make an obtuse angle. It is **bigger than** a right angle, but **smaller than** a straight angle.
+:::
+
+{{< frame "GD-FRM-038" >}}
+:::
+::: {.column width="45%"}
+::: {.box .plain .cross-off}
+[Check · 检查]{.kicker}
+
+- [ ] I named the angle.
+- [ ] I compared it with a right angle.
+- [ ] I used *bigger than* or *smaller than*.
+- [ ] I started with a capital letter and ended with a full stop.
+:::
+:::
+::::
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · option: write it
+:::
+
+::: notes
+**When to choose it:** the language objective is about writing. Read the model together, write one with the frame, then students write their own and check it.
+
+**SIOP:** feature 22 (integrating all four skills: here, writing) and feature 24 (the language objective).
+
+**Pieces:** `.columns`, a model in a `.box`, a frame (`{{</* frame "FRM-…" */>}}`, from the language list), and a checklist (`- [ ]`) in a `.box .cross-off`: click a box and its line is crossed out. Read each check aloud and tick it to show students how.
+:::
+
+## Sort the clocks {#practice-sort data-menu-title="6 · Interactive: sort it"}
+
+::::: act-center
+::: {.sort}
+- **Acute**
+  - ![1:00](images/clock-1.svg) | At 1:00 the hands are close together: smaller than a right angle.
+  - ![2:00](images/clock-2.svg) | At 2:00 the opening is smaller than a right angle.
+  - ![10:00](images/clock-10.svg) | At 10:00 the hands are two hours apart: smaller than a right angle.
+- **Right**
+  - ![3:00](images/clock-3.svg) | At 3:00 the hands make a square corner.
+  - ![9:00](images/clock-9.svg) | At 9:00 the hands make a square corner too.
+- **Obtuse**
+  - ![4:00](images/clock-4.svg) | At 4:00 the opening is bigger than a right angle, smaller than a straight angle.
+  - ![5:00](images/clock-5.svg) | At 5:00 the hands are almost in a line, but not quite.
+  - ![8:00](images/clock-8.svg) | At 8:00 the hands are four hours apart: bigger than a right angle.
+- **Straight**
+  - ![6:00](images/clock-6.svg) | At 6:00 the two hands make one straight line.
+:::
+:::::
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · option: interactive (sort it)
+:::
+
+::: notes
+**When to choose it:** quick whole-class practice on the screen. Students come up and tap a clock, then its group. A wrong answer shows the reason. English only: it's practice. From Unit 5.
+
+**SIOP:** feature 21 (applying content knowledge) and feature 29 (feedback: the reasons).
+
+**Pieces:** `::: {.sort}` with pictures as items: `![1:00](images/clock-1.svg) | reason`, inside `::::: act-center` (`exemplar.css`): in the middle of the slide.
+:::
+
+## Label the angle {#practice-label data-menu-title="6 · Interactive: label it"}
+
+::::: act-center
+::: {.label-it image="images/MTH-001.svg"}
+- Vertex | 29,78 | The vertex is the point where the two sides meet.
+- Side | 75,78 | A side is one of the two lines.
+- Angle | 47,62 | The angle is the opening between the sides.
+:::
+:::::
+
+::: footer
+[6 · Practice and application · 练习与运用]{.phase} · option: interactive (label it)
+:::
+
+::: notes
+**When to choose it:** parts of a picture, a diagram or a map. Students drag each label to its dot; a wrong one shakes and shows why.
+
+**SIOP:** feature 21 (applying content and language knowledge) and feature 9 (key vocabulary).
+
+**Pieces:** `::: {.label-it image="…"}` inside `::::: act-center` (the picture bigger, in the middle of the slide), one line per label: the label, `|`, where its dot goes (`x,y` in percent: press **L** on the slide and tap the picture to find it), `|`, a reason.
+:::
+
+# [Did we do it? | 我们做到了吗？]{.bi} {#review data-menu-title="7 · Objectives check + exit ticket"}
+
+:::: {.columns}
+::: {.column width="50%"}
+::: {.box .plain}
+[Content objective · 内容目标]{.kicker}
+
+[I can name five kinds of angle. | 我能说出五种角的名称。]{.bi}
+:::
+
+::: {.box .plain}
+[Language objective · 语言目标]{.kicker}
+
+[I can compare two angles with *bigger than* and *smaller than*. | 我能用 *bigger than* 和 *smaller than* 比较两个角。]{.bi}
+:::
+
+[Show me: 1 to 5 fingers. | 用1到5根手指表示。]{.bi .small}
+:::
+::: {.column width="50%"}
+::: {.area .donow label="Exit ticket · 出门条"}
+1. Draw an obtuse angle. Mark the vertex.
+2. Finish the sentence: {{< frame "GD-FRM-045" zh=false >}}
+
+::: {.end style="align-self: center; font-size: 0.48em"}
+{{< timer 3 >}}
+:::
+:::
+:::
+::::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · default
+:::
+
+::: notes
+**The default.** Close every lesson where it started: read the two objectives again, students show 1–5 fingers for each, then answer two exit questions on paper: one for the content objective, one for the language objective. The exit questions are English only: they're assessment.
+
+**SIOP:** features 27–30 (review of vocabulary and concepts, feedback, assessment against the objectives).
+
+**Pieces:** `.columns`, two `.box .plain` with the objectives, and an `.area` for the exit ticket with a timer.
+:::
+
+## Angles quick-fire! {#review-quickfire data-menu-title="7 · Vocab review game"}
+
+::: {.trivia title="Angles quick-fire!" seconds="10"}
+- An angle smaller than a right angle | An acute angle
+- The two sides make one straight line. What angle is it? | A straight angle
+- One side turns all the way around, back to the start | A full angle
+- 1 straight angle = how many right angles? | 2
+- 1 full angle = how many right angles? | 4
+- At 3:00, the clock hands make… | A right angle
+- The point where the two sides of an angle meet | The vertex
+:::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: vocab review game
+:::
+
+::: notes
+**When to choose it:** many new words this lesson, and five minutes left. Point to a student, who answers out loud; press **Show the answer**, then **✓ Right** or **✗ Wrong**. English only: it's review.
+
+**SIOP:** feature 27 (review of key vocabulary).
+
+**Pieces:** `::: {.trivia title="…" seconds="10"}`, one question per line, the answer after the `|`. From Unit 5. Other games from the vocab list: `{{</* snowman unit=5 */>}}`, `{{</* matching unit=5 */>}}`, `{{</* memory unit=5 */>}}`: see the Review games deck in Unit 1.
+:::
+
+## Angles Jeopardy {#review-jeopardy data-menu-title="7 · Jeopardy"}
+
+::: {.jeopardy teams="2"}
+- **Names**
+  - Smaller than a right angle | acute
+  - A square corner | right
+  - Bigger than a right angle, smaller than a straight angle | obtuse
+  - One side turns all the way around | full
+- **Parts**
+  - The point where the sides meet | the vertex
+  - An angle has two of these | sides
+  - We measure angles in these | degrees
+  - The curve that marks an angle | an arc
+- **Clocks**
+  - The angle at 3:00 | a right angle
+  - The angle at 6:00 | a straight angle
+  - Name a time with an acute angle | 1:00, 2:00, 10:00 or 11:00
+  - Name a time with an obtuse angle | 4:00, 5:00, 7:00 or 8:00
+- **Compare**
+  - 2 right angles = 1 … | straight angle
+  - 4 right angles = 1 … | full angle
+  - 2 straight angles = 1 … | full angle
+  - Which is bigger: acute or obtuse? | obtuse
+:::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: Jeopardy
+:::
+
+::: notes
+**When to choose it:** a review day, or the end of a unit (20–30 minutes). Teams take turns choosing a category and a number; bigger numbers are harder. Mark each answer **✓ Right** or **✗ Wrong**; the turn passes either way.
+
+**SIOP:** features 27–28 (review of vocabulary and concepts) and feature 25 (engagement).
+
+**Pieces:** `::: {.jeopardy teams="2"}`: each category a **bold** line, one clue per line under it, the answer after the `|`. Or from the vocab list: `{{</* jeopardy unit=5 teams=3 */>}}`.
+:::
+
+## [Review: one question at a time | 复习：一题一题来]{.bi} {#review-set data-menu-title="7 · Review set"}
+
+::: {.big-table style="font-size: 0.82em"}
+| | Question | Answer |
+|:--|:--|:--|
+| 1 | What do we call the point where two sides meet? | [the vertex]{.fragment} |
+| 2 | Is an angle at 5:00 acute or obtuse? | [obtuse]{.fragment} |
+| 3 | How many right angles make a straight angle? | [two]{.fragment} |
+| 4 | Draw an angle smaller than a right angle. Name it. | [an acute angle]{.fragment} |
+| 5 | Which is bigger: a straight angle or a full angle? Why? | [a full angle: it turns all the way around]{.fragment} |
+
+: {tbl-colwidths="[6,56,38]"}
+:::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: review set
+:::
+
+::: notes
+**When to choose it:** before a test, or for a class that prefers calm, structured review. Read a question, give thinking time, take answers (whiteboards work well), then click to show the answer and explain it. English only: it's review.
+
+**SIOP:** features 27–29 (review of vocabulary and concepts, feedback).
+
+**Pieces:** a Markdown table in `::: big-table` (bigger text); each answer a `.fragment`, shown on the next click.
+:::
+
+## [Big idea | 核心概念]{.bi} {#review-bigidea data-menu-title="7 · Big idea summary"}
+
+::: {.cover style="height: auto; padding: 0.6em 0"}
+[An angle is a turn. | 角就是旋转。]{.bi .big style="text-align: center"}
+:::
+
+::: chain
+::: {.box .plain style="text-align: center"}
+[A quarter turn: right | 转四分之一圈：直角]{.bi}
+:::
+
+::: {.box .plain style="text-align: center"}
+[A half turn: straight | 转半圈：平角]{.bi}
+:::
+
+::: {.box .plain style="text-align: center"}
+[A full turn: full | 转一整圈：周角]{.bi}
+:::
+:::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: big idea summary
+:::
+
+::: notes
+**When to choose it:** closing a topic or a unit. One big idea students can say in one sentence, and what follows from it. Students say it together, then explain it to a partner.
+
+**SIOP:** feature 28 (review of key content concepts).
+
+**Pieces:** the big idea: `.big` for the claim and `.chain` (boxes with arrows) for what follows.
+:::
+
+## [Before you leave: self-check | 离开前：自我检查]{.bi} {#review-self data-menu-title="7 · Self-check (packet page)"}
+
+:::: {.columns}
+::: {.column .packet-page width="42%"}
+![](images/page-self-check.png){fig-alt="The Self-Check page in the packet: three I can lines with four stars each, a box to draw an angle, and a sentence frame"}
+:::
+::: {.column width="58%"}
+::: {.box .plain}
+[Before you leave · 离开教室前]{.kicker}
+
+::: {.steps .stack style="font-size: 0.82em"}
+1. [Open your packet to **Self-Check**. | 打开学习包，找到**自我检查**。]{.bi}
+2. [Colour the stars for each line. | 给每一行涂星星。]{.bi}
+3. [Draw and name an angle. Write one sentence. | 画一个角并写出名称，再写一句话。]{.bi}
+4. [Show your teacher at the door. | 在门口给老师看。]{.bi}
+:::
+:::
+
+[1 ★ = I need help · 4 ★ = I can teach it | 1 ★ = 我需要帮助 · 4 ★ = 我能教别人]{.bi .small}
+:::
+::::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: self-check (packet page)
+:::
+
+::: notes
+**When to choose it:** students need practice judging their own learning, or you want a record of it. The self-check is a page in the packet; students do it in the last five minutes and show it at the door. A 1 or 2 tells you who to see first next lesson. The next slide is the same check on the board, tap to rate.
+
+**SIOP:** feature 30 (assessment of student learning) and feature 29 (feedback).
+
+**Pieces:** `.columns`: a picture of the packet page (`images/page-self-check.png`, page 1 of `samples/self-check.qmd` in this guide; make yours from your own printable's PDF) in a `.packet-page` column (`exemplar.css`: paper with a shadow), and `.steps` in a `.box`.
+:::
+
+## [Rate yourself | 给自己打星]{.bi} {#review-stars data-menu-title="7 · Self-check (tap the stars)"}
+
+[Tap the stars for each line. Then the next student. | 每一行点星星，然后换下一位同学。]{.bi .lead}
+
+::::: at-bottom
+::: {.star-survey stars="4"}
+- [I can name five kinds of angle. | 我能说出五种角的名称。]{.bi}
+- [I can find angles around me. | 我能找到身边的角。]{.bi}
+- [I can compare angles with *bigger than* and *smaller than*. | 我能用 *bigger than* 和 *smaller than* 比较角。]{.bi}
+:::
+:::::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: self-check (tap the stars)
+:::
+
+::: notes
+**When to choose it:** the same check as the packet page, on the board, as students line up to leave. Each student taps 1 to 4 stars for each line; when all three are done it beeps, says thank you and clears for the next student. **Show results** graphs every answer: how many gave each number of stars, and the average for each line. Answers stay in this browser until you press **Reset**.
+
+**SIOP:** feature 30 (assessment) and feature 25 (all students engaged).
+
+**Pieces:** `::: {.star-survey stars="4"}` with one line per statement (Chalkline's poll code), inside `::::: at-bottom` (`exemplar.css`): low on the screen, so every student can reach it.
+:::
+
+## [How did you do? | 你学得怎么样？]{.bi} {#review-poll data-menu-title="7 · Exit poll"}
+
+::::: at-bottom
+::: {.poll type="smileys"}
+How well can you name a straight angle and a full angle?
+:::
+:::::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: exit poll
+:::
+
+::: notes
+**When to choose it:** a quick whole-class check instead of a paper exit ticket. Students tap a face; the next slide shows every poll's results from this lesson.
+
+**SIOP:** feature 30 (assessment).
+
+**Pieces:** `::: {.poll type="smileys"}`: three card buttons with faces drawn in SVG, inside `::::: at-bottom` (`exemplar.css`), low on the screen so every student can reach it.
+:::
+
+## Poll results {.poll-summary-slide data-menu-title="7 · Poll results"}
+
+::: {.poll-summary}
+:::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: poll results
+:::
+
+## [Homework and next time | 作业和下节课]{.bi} {#review-homework data-menu-title="7 · Homework and next lesson"}
+
+:::: {.columns}
+::: {.column width="55%"}
+::: {.box .plain .homework}
+[Homework · 作业]{.kicker}
+
+[Angle hunt at home: find and draw 5 angles. Name each one. | 在家找角：找出并画下5个角，写出名称。]{.bi}
+
+[Due: next lesson · Packet page: *Angle Hunt* | 下节课交 · 学习包：*找角*]{.bi .small}
+
+{{< pdf-viewer "samples/angle-hunt.pdf" layout="page" title="Angle Hunt" height="215px" >}}
+:::
+:::
+::: {.column width="45%"}
+::: {.box .plain .homework}
+[Next time · 下节课]{.kicker}
+
+[Measuring angles with a protractor | 用量角器量角]{.bi}
+
+![](images/photo-measuring.jpg){.next-photo fig-alt="A student measures an angle with a protractor tool"}
+:::
+:::
+::::
+
+::: footer
+[7 · Review and assessment · 复习与评价]{.phase} · option: homework and next lesson
+:::
+
+::: notes
+**When to choose it:** when homework is set. Show the packet page, so students know exactly which page to do, and say what's next, so they see where the lesson leads.
+
+**SIOP:** features 23–26 (lesson delivery).
+
+**Pieces:** `.columns` with two `.box .plain .homework`: the top of the packet page, `{{</* pdf-viewer "samples/angle-hunt.pdf" layout="page" height="215px" */>}}`: page 1 of the printable, drawn from its PDF; tap it to open the page large (the same window as the packet gallery's), and a photo for next time (`{.next-photo}`).
+:::
+
+## [Credits | 来源]{.bi} {#credits .credits}
+
+:::: columns
+::: column
+### Pictures
+
+- **Tower clock** (1.2): [*Custom House Tower Clock*](https://www.flickr.com/photos/22714323@N06/3296958273), Tony Fischer Photography, CC BY 2.0
+- **Open scissors** (1.5): [*Open Scissors*](https://www.flickr.com/photos/87316606@N00/3281279553), DaveCrosby, CC BY-SA 2.0
+- **Wall clock** (intro without a Do now): [*Early General Electric Colored Wall Clock*](https://www.flickr.com/photos/26354629@N02/2658021420), alexkerhead, CC BY 2.0
+- **Ferris wheel** (the big wheel reading): [*Ferris wheel*](https://www.flickr.com/photos/98846724@N04/37382751555), echilds41, CC BY 2.0
+- **Measuring angles** (next time): [*measuring angles*](https://www.flickr.com/photos/41928829@N00/2351367679), Nathan & Jenny, CC BY 2.0
+- **Sundial**: [*Sundial, Belle Meade Plantation*](https://www.flickr.com/photos/22711505@N05/6012220897), Ron Cogswell, CC BY 2.0 (cropped)
+- **Salisbury Cathedral clock**: [photo](https://www.flickr.com/photos/57868312@N00/32791885583), Matt From London, CC BY 2.0
+- **Huygens' first pendulum clock**, Boerhaave Museum: [photo](https://www.flickr.com/photos/38483926@N07/3775343287), koopmanrob, CC BY-SA 2.0 (cropped)
+- **Quartz watch**: [*Zenith TimeCommand*](https://www.flickr.com/photos/51764518@N02/8598831202), France1978, CC BY-SA 2.0
+- **Atomic clock**: [*Atomic Fountain*](https://www.flickr.com/photos/44124348109@N01/4403205290), Steve Jurvetson, CC BY 2.0
+- **Original drawings, made for Chalkline:** the angle and clock drawings, the vocab pictures, the group roles, the classroom map, the drum kit, the title picture, the Think-Pair-Share seating and the jigsaw groups. The packet pages are this guide's own printables. Full list: `images/CREDITS.md` in Chalkline's guide.
+:::
+
+::: column
+### Sources
+
+- **Activities and angle explorer:** adapted from the Chalkline sample's Unit 5, *Turning and Angles*, after a Grade 4 lesson plan, *旋转与角*.
+- **The eight SIOP components and 30 features:** Echevarría, Vogt and Short, *Making Content Comprehensible for English Learners: The SIOP Model*.
+- **Placeholders** (dashed boxes) mark pictures and videos still to find.
+:::
+::::
+
+::: notes
+Credits. Every deck that uses outside pictures or sources ends with a slide like this one (see `CLAUDE.md`). The photos are CC BY or CC BY-SA, so the credit is required: the photo, who took it, the license, and a link to where it came from.
+:::

@@ -16,6 +16,26 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-06: Faster publishing with the build cache
+- **Asked for:** "I do want the faster publishing, but I don't want to disrupt current files on local/live."
+- **Why:** each publish rebuilt every slide PDF and slide picture, even for decks that didn't change.
+- **Changed:** `.github/workflows/publish.yml`: keeps `.chalkline-cache` between GitHub builds (actions/cache) and sets `CHALKLINE_CACHE` for the student-site build, as upstream Chalkline v1.0.1 does. Builds on a computer are unchanged (the cache is off unless that variable is set).
+- **Who it helps:** this course; upstream already has it.
+- **AI assistant:** Claude
+
+## 2026-12-06: Merge the conflict-free part of upstream Chalkline v1.0.1
+- **Asked for:** "Merge the updates that don't cause conflicts then create a table with changes that I should manually approve."
+- **Why:** bring G6 up to date with John's Chalkline (insufficientdoubt/project-chalkline, v1.0.1, 10 Nov 2026) after an audit; G6 was at the 29 Oct 2026 tool.
+- **Changed:**
+  - `_extensions/chalkline/`: every new upstream file (the guide with the Template Library and example units, packet kit files, live boards, Routines, mood check-ins, frames, vocab gallery, slide overview labels, scheme picker, zoom, build cache, `update.py`) and every upstream update to files G6 had not changed (PDF viewer, games, styles, schemes, toolbox, `blocks.lua`, `chalkline.py`, …).
+  - Merged with G6's own changes, both kept: `shortcodes.lua`, `typst-template.typ`, `slide_pictures.py`, `vocab_terms.py` (clean merges); `filter.lua` (Routines added to G6's toolbox list); `catalog.py` (upstream packet code plus G6's summatives, test-unit groups and teacher-folder drafts).
+  - Packet kit held back: `classic-pdf: true` in `_quarto.yml` keeps every G6 PDF in the old layout (`typst-show.typ` and the table hook in `filter.lua` check it); `course/guide/_metadata.yml` turns it off for the guide only. `scripts/packets.py` stays G6's version (plus `vocab/` copied into the build folder).
+  - `_extension.yml`: upstream's, but G6 keeps the `slide-style` filter; version 1.0.1 with a note not to run `chalkline.py update`.
+  - `_quarto-teacher.yml`: "How to use Chalkline" (`auto: course/guide`) in the sidebar. `.gitignore`: the generated guide copy and build cache. `scripts/student_copies.py`: skips the guide.
+  - Not merged, waiting for approval: `countdown.html`, `brand/revealjs.scss`, `_quarto.yml`/`_quarto-student.yml` upstream changes, `.github/workflows/publish.yml`, `vocab/config.js`, `vocab/schema.yaml`, `brand/README.md`, the upstream deletions (slide-style experiment, `style.js`, a logo licence) and the VS Code "Update Chalkline" task.
+- **Who it helps:** this course (it tracks upstream Chalkline).
+- **AI assistant:** Claude
+
 ## 2026-12-04: Publish `layout: pdf` support ahead of the Egypt work
 - **Asked for:** "Push the recent updates to Indus to G6 Chalkline (live)", only the Indus commits.
 - **Why:** the Indus G6 handout uses `layout: pdf`. Without it, its printable PDF had a blank title page and the site header/footer over the packet pages.
