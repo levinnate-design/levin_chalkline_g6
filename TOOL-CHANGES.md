@@ -8,13 +8,6 @@ Newest entries first.
 
 <!-- Entries go below this line. Copy this template:
 
-## 2026-12-06: Visible "Style" button that remembers the slide theme
-- **Asked for:** "There's still no style button to use to set the slide theme."
-- **Why:** the colour-scheme palette was a faint icon, only on the teacher site, hidden under the clock, and forgot the choice on reload.
-- **Changed:** `_extensions/chalkline/scheme-picker.html`: labelled "Style" button above the clock; "Every slide" choices are remembered for the deck in this browser; new "Keep for all decks" makes a choice the default for every deck; Reset clears this deck's choice and the all-decks default. `_extensions/chalkline/filter.lua`: the palette shows on the student site too (still off with `palette: false`).
-- **Who it helps:** probably every Chalkline course (teachers who present from the public site).
-- **AI assistant:** Claude
-
 ## YYYY-MM-DD: short title
 - **Asked for:** what the teacher wanted, in their words if they gave them.
 - **Why:** the reason they gave, or "not given".
@@ -22,6 +15,13 @@ Newest entries first.
 - **Who it helps:** this course only, or probably every Chalkline course.
 - **AI assistant:** which one made the change.
 -->
+
+## 2026-12-06: Visible "Style" button that remembers the slide theme
+- **Asked for:** "There's still no style button to use to set the slide theme."
+- **Why:** the colour-scheme palette was a faint icon, only on the teacher site, hidden under the clock, and forgot the choice on reload.
+- **Changed:** `_extensions/chalkline/scheme-picker.html`: labelled "Style" button above the clock; "Every slide" choices are remembered for the deck in this browser; new "Keep for all decks" makes a choice the default for every deck; Reset clears this deck's choice and the all-decks default. `_extensions/chalkline/filter.lua`: the palette shows on the student site too (still off with `palette: false`).
+- **Who it helps:** probably every Chalkline course (teachers who present from the public site).
+- **AI assistant:** Claude
 
 ## 2026-12-06: Picture pop-out, slide fit, John's slide styles, slide formatting pass
 - **Asked for:** "Also add John's styling and also double check the formatting of slides, add a pop out function for images (so that they can be enlarged in an overlay over the slide text, such that their pane can be better fit into slide text so there isn't as much overflow)"
