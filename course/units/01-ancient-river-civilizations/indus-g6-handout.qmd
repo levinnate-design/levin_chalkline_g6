@@ -1,0 +1,15 @@
+---
+title: "Indus Valley Reading Packet 印度河流域阅读学习单"
+short-title: "Indus Valley Reading Packet (G6)"
+type: worksheet
+order: 11.5
+audience: [teacher, student]
+description: "3-page bilingual reading packet: Indus map, vocab list, 7 reading sections and 7 guiding questions with double-spaced writing lines. Matches the Indus G6 slides (GQ1–GQ7)."
+doc-type: Worksheet
+layout: pdf
+format:
+  html: default
+  typst: default
+---
+
+{{< pdf "indus-g6-reading-packet.pdf" title="Indus Valley Reading Packet 印度河流域阅读学习单" >}}
