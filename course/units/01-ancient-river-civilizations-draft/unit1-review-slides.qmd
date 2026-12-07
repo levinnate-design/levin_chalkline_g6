@@ -1,0 +1,441 @@
+---
+title: "Unit 1 Review: Three River Civilizations"
+subtitle: "第一单元复习：三大河流文明 · Structured Review & Exam Preview"
+short-title: "Unit 1 Review Slides (G6)"
+unit: "01-draft"
+type: slides
+order: 60
+audience: [teacher, student]
+description: "Review lesson before the Unit 1 exam: students copy a 3 × 5 graphic organizer onto the blank side of their Indus packet, answer 5 guiding questions in expert groups (Mesopotamia, Egypt, Indus), teach each other in home groups, then preview the exam format and possible paragraph questions."
+format:
+  revealjs:
+    slide-number: true
+    transition: slide
+    background-transition: fade
+title-slide-attributes:
+  data-background-color: "#003477"
+  data-background-image: images/river-valleys-overview.jpg
+  data-background-opacity: "0.2"
+---
+
+## Today We Will… 今天我们将…
+
+::: {.callout-note title="Learning Objective 学习目标"}
+[I can **{{< vocab "identify" text="identify" >}}** the main points of Mesopotamia, Egypt and the Indus Valley. | 我能够识别美索不达米亚、古埃及和印度河流域的要点。]{.bi}
+:::
+
+::: {.callout-tip title="Language Objective 语言目标"}
+[I can teach my group one civilization, using unit words and a sentence frame. | 我能够运用单元词汇和句型，向组员讲解一个文明。]{.bi}
+:::
+
+**Words 词汇:** {{< vocab "silt" >}} · {{< vocab "cuneiform" >}} · {{< vocab "pharaoh" >}} · {{< vocab "citadel" >}}
+
+::: notes
+Read both objectives aloud; students repeat the language objective. The four words are one per civilization plus silt (shared by Mesopotamia and Egypt). This lesson is Lesson 1 of exam week: Lesson 2 is individual review (games or Blooket), Lesson 3 is the exam.
+:::
+
+## Today's Plan 今日安排
+
+| Time 时间 | Step 步骤 |
+|:--|:--|
+| 5 min | **1 · Find your packets and copy the organizer** 找学习单，画表格 |
+| 15 min | **2 · Expert groups:** answer one civilization's questions 专家小组 |
+| 15 min | **3 · Home groups:** teach each other, fill every box 回原小组互教 |
+| 10 min | **4 · Exam preview:** parts, rules, practice 考试预览 |
+| 5 min | **5 · Check:** show your organizer to your teacher 检查 |
+
+: {tbl-colwidths="[15,85]"}
+
+::: notes
+Point to each step. Stress: the organizer you make today is your study guide for the exam. Students who did not finish a packet can finish it during Step 2.
+:::
+
+## Step 1: Find Your Packets 找学习单
+
+:::: {.columns}
+::: {.column width="60%"}
+
+**1. Take out all 3 packets 拿出三份学习单**
+[Mesopotamia booklet · Egypt booklet · Indus packet | 美索不达米亚 · 古埃及 · 印度河]{.bi}
+
+**2. Turn to the blank side 翻到空白页**
+[Use the blank A4 side of your Indus packet. | 在印度河学习单的空白A4页上画。]{.bi}
+
+**3. Copy the organizer 照着画表格**
+[Use a ruler. Make the boxes big! | 用尺子，格子画大一点！]{.bi}
+
+:::
+::: {.column width="40%"}
+
+{{< timer 5 >}}
+
+:::
+::::
+
+::: notes
+5 minutes. Students who lost a packet: give a spare copy, or pair them with a partner to share. The blank side is the back of Indus packet page 3. The organizer is on the next slide; leave it on the board while they draw.
+:::
+
+## Copy This Organizer 画表格
+
+| Topic 主题 | Mesopotamia 美索不达米亚 | Egypt 古埃及 | Indus 印度河 |
+|:--|:--|:--|:--|
+| **1 · River & Geography** 河流与地理 | &nbsp; | &nbsp; | &nbsp; |
+| **2 · Government & People** 政府与社会 | &nbsp; | &nbsp; | &nbsp; |
+| **3 · Writing & Sources** 文字与史料 | &nbsp; | &nbsp; | &nbsp; |
+| **4 · Achievements** 成就 | &nbsp; | &nbsp; | &nbsp; |
+| **5 · Problems & Solutions** 挑战与对策 | &nbsp; | &nbsp; | &nbsp; |
+
+: {tbl-colwidths="[28,24,24,24]"}
+
+::: {.callout-important title="★ Bottom box 最下面一格"}
+[Which civilization achieved the most? Why? | 哪个文明的成就最大？为什么？]{.bi}
+:::
+
+::: notes
+4 columns × 5 rows, plus one wide box across the bottom for the ★ question. Students write short notes, not full sentences. Rows match the exam: Rows 1, 2 and 5 → vocabulary and multiple choice; Row 3 → source questions (Hammurabi, Rosetta Stone, Mohenjo-Daro); Row 4 and ★ → the paragraph.
+:::
+
+## Step 2: Expert Groups 专家小组 {background-color="#003477"}
+
+[Become an expert on ONE civilization. | 成为一个文明的专家。]{.bi}
+
+## How Expert Groups Work 怎么做
+
+:::: {.columns}
+::: {.column width="62%"}
+
+1. [Choose ONE civilization. Join its group. | 选择一个文明，加入该小组。]{.bi}
+2. [Use your packet to answer its 5 questions. | 用学习单回答5个问题。]{.bi}
+3. [Write notes in that column only. | 只写在那一列。]{.bi}
+4. [Not finished your packet? Finish it now! | 学习单没完成？现在完成！]{.bi}
+
+[AI: HALT (no AI) | 禁止使用AI]{.bi}
+
+:::
+::: {.column width="38%"}
+
+{{< timer 15 >}}
+
+:::
+::::
+
+::: notes
+Students choose their own expert group. Aim for roughly equal numbers in each civilization so every home group gets at least one expert of each. Put the three question slides (next) on the board in turn, or leave the one for the largest group up; groups can also use the printed packets' guiding questions. Circulate: check that each expert can say every answer, not just write it.
+:::
+
+## Model: Fill One Box 示范：填一格
+
+:::: {.columns}
+::: {.column width="55%"}
+
+**Mesopotamia · Row 1 · River & Geography**
+
+- [Tigris + Euphrates rivers | 底格里斯河 + 幼发拉底河]{.bi}
+- [Wild floods → rich {{< vocab "silt" >}} | 洪水泛滥 → 肥沃淤泥]{.bi}
+- [Flat land, no mountains | 平原，没有天然屏障]{.bi}
+
+:::
+::: {.column width="45%"}
+
+::: {.callout-tip title="Short notes 简短笔记"}
+[Key words + arrows. No full sentences. | 关键词加箭头，不用写完整句子。]{.bi}
+:::
+
+:::
+::::
+
+::: notes
+I do: think aloud while writing this box on the board. Then everyone writes it in their own Mesopotamia Row 1, even non-Mesopotamia experts, so they see the style. Check: "What did the floods leave behind?" (silt).
+:::
+
+## Mesopotamia Experts 两河专家 {.smaller}
+
+1. **River:** [**{{< vocab "identify" text="Identify" >}}** the two rivers. What did their floods leave behind? | 两条河叫什么？洪水留下了什么？]{.bi}
+2. **Government:** [Who ruled the city-states? **{{< vocab "list" text="List" >}}** the 3 social classes. | 谁统治城邦？列出三个社会阶层。]{.bi}
+3. **Writing:** [What is {{< vocab "cuneiform" >}}? How do Laws §196 and §199 treat people differently? | 什么是楔形文字？第196和199条如何区别对待人？]{.bi}
+4. **Achievements:** [**List** 2 achievements and the problem each solved. | 列出两项成就及其解决的问题。]{.bi}
+5. **Problems:** [Floods, no barriers, few resources: how did Sumerians solve each? | 洪水、无屏障、缺资源：苏美尔人如何解决？]{.bi}
+
+**Use 用词:** {{< vocab "silt" >}} · {{< vocab "polytheism" >}} · {{< vocab "ziggurat" >}} · {{< vocab "Code of Hammurabi" >}}
+
+::: notes
+ANSWERS (Mesopotamia booklet). 1 · Tigris and Euphrates; violent, unpredictable floods from melting snow left rich silt; Fertile Crescent; flat plains, no natural barriers. 2 · Kings and priests ruled independent city-states (Ur, Uruk); classes: kings & priests → farmers, artisans & traders → enslaved people. Sargon of Akkad built the first empire; Hammurabi of Babylon united Mesopotamia. 3 · Cuneiform = first writing, wedge marks pressed into wet clay tablets. §196: free man who blinds a free man loses his eye; §199: blind a slave → pay half the slave's value in silver. Not equal: slaves treated as property. Stele shows Shamash (sun god of justice) giving Hammurabi the laws → power from the gods. 4 · Irrigation canals (floods/drought), ziggurats (temples to please the gods), mud-brick city walls (defence), written laws (order), the wheel. 5 · Floods → irrigation canals; no barriers → mud-brick walls; few stone/wood/metal → barter trade of grain and cloth.
+:::
+
+## Egypt Experts 古埃及专家 {.smaller}
+
+1. **River:** [Why was Egypt the "Gift of the Nile"? Name the 3 Nile seasons. | 为什么称埃及为"尼罗河的赠礼"？写出尼罗河三季。]{.bi}
+2. **Government:** [What is a {{< vocab "pharaoh" >}}? A {{< vocab "theocracy" >}}? **{{< vocab "list" text="List" >}}** the 4 social tiers. | 什么是法老？神权政治？列出四个社会阶层。]{.bi}
+3. **Writing:** [**{{< vocab "describe" text="Describe" >}}** {{< vocab "hieroglyphics" >}}. Why was the {{< vocab "Rosetta Stone" >}} important? | 描述象形文字。罗塞塔石碑为什么重要？]{.bi}
+4. **Achievements:** [**List** 2 achievements and the problem each solved. | 列出两项成就及其解决的问题。]{.bi}
+5. **Problems:** [Flood timing, lost farm borders, invaders: how did Egyptians solve each? | 洪水时间、农田边界、外敌：如何解决？]{.bi}
+
+**Use 用词:** {{< vocab "silt" >}} · {{< vocab "delta" >}} · {{< vocab "mummification" >}} · {{< vocab "papyrus" >}}
+
+::: notes
+ANSWERS (Egypt booklet). 1 · The Nile flooded predictably every summer and left rich black silt (Herodotus); flows north to the Mediterranean; seasons: Inundation (Akhet, Jul–Oct) → Emergence (Peret, Nov–Feb) → Harvest (Shemu, Mar–Jun). Deserts and cataracts protected Egypt. 2 · Pharaoh = ruler worshipped as a living god; theocracy = ruler has political and religious power; Narmer united Upper and Lower Egypt c. 3000 B.C. Tiers: pharaoh & royal family → priests, nobles & officials → merchants & artisans → peasant farmers & labourers (largest). 3 · Hieroglyphics = picture-writing by scribes, carved on stone or written on papyrus (reed paper). Rosetta Stone (found 1799): same message in hieroglyphics, demotic and Greek; scholars read the Greek, so Champollion unlocked hieroglyphics in 1822. 4 · Pyramids (Great Pyramid of Khufu), 365-day solar calendar, mummification, geometry/surveying, papyrus. 5 · Flood timing → 365-day solar calendar (star Sirius); erased borders → geometry and surveying; invaders → natural barriers (deserts, cataracts). Smaller later pyramids show the pharaohs' power declined.
+:::
+
+## Indus Experts 印度河专家 {.smaller}
+
+1. **River:** [Where and when? Name the 2 biggest cities. How did mountains and rivers shape it? | 何时何地？两座最大城市？山脉与河流如何塑造它？]{.bi}
+2. **Government:** [What do planned cities and plumbing tell us about the government? | 规划城市和排水系统说明政府有什么特点？]{.bi}
+3. **Writing:** [What were seals for? Why can we still not read the writing? | 印章有什么用？为什么至今读不懂文字？]{.bi}
+4. **Achievements:** [**{{< vocab "list" text="List" >}}** 2 achievements and the problem each solved. | 列出两项成就及其解决的问题。]{.bi}
+5. **Problems:** [How did monsoons help and hurt? What may have caused the decline? | 季风如何既有益又有害？衰落的可能原因？]{.bi}
+
+**Use 用词:** {{< vocab "subcontinent" >}} · {{< vocab "monsoon" >}} · {{< vocab "citadel" >}} · {{< vocab "grid system" >}}
+
+::: notes
+ANSWERS (Indus packet, GQ 1–7). 1 · c. 2500 B.C. on the Indian subcontinent (today Pakistan and NW India); Harappa and Mohenjo-Daro; Himalayas/Hindu Kush wall it off; snow-fed Indus and Ganges leave silt on the Indo-Gangetic Plain (GQ 1–2). 2 · Grid streets, standard bricks and city-wide plumbing need planning → a strong, organised central government (GQ 4–5). 3 · Stone seals with animals and about 400 symbols marked goods; seals found in Sumer prove long-distance trade; no bilingual stone like the Rosetta Stone, so the script is undeciphered (GQ 6). 4 · Grid streets (90°), standard oven-baked bricks, citadel on a raised platform, Great Bath, bathrooms and underground sewers with manholes, cotton cloth. 5 · Summer monsoon brings rain for crops; too little → drought, too much → floods (GQ 3). Decline c. 1750 B.C.: earthquakes and floods moved the Indus and dried up the Saraswati, soil exhaustion, Aryan migration c. 1500 B.C.; historians still debate (GQ 7).
+:::
+
+## Step 3: Home Groups 原小组 {background-color="#003477"}
+
+[Teach your group. Learn from your group. | 教组员，也向组员学习。]{.bi}
+
+## Teach Each Other 互相讲解
+
+:::: {.columns}
+::: {.column width="62%"}
+
+1. [Sit with experts from all 3 civilizations. | 和三个文明的专家坐在一起。]{.bi}
+2. [Each expert teaches their column (about 4 min). | 每位专家讲解自己那一列（约4分钟）。]{.bi}
+3. [Everyone fills in every box. | 每个人填满所有格子。]{.bi}
+4. [Together, answer the ★ box. | 一起回答★格。]{.bi}
+
+:::
+::: {.column width="38%"}
+
+{{< timer 15 >}}
+
+:::
+::::
+
+::: notes
+Groups of about 4 (the double tables). Teacher sets home groups so each has at least one Mesopotamia, one Egypt and one Indus expert; extra students join any group. Time each teaching turn: about 4 minutes per civilization, then 3 minutes for the ★ box. Listeners must ask at least one question.
+:::
+
+## Talk Frames 讨论句型 {.smaller}
+
+:::: {.columns}
+::: {.column width="50%"}
+
+**Teach 讲解**
+[In \_\_\_, people \_\_\_ because \_\_\_. | 在\_\_\_，人们\_\_\_，因为\_\_\_。]{.bi}
+
+**Ask 提问**
+[Can you **{{< vocab "explain" text="explain" >}}** \_\_\_ again? | 你能再解释一下\_\_\_吗？]{.bi}
+
+:::
+::: {.column width="50%"}
+
+**Add on 补充**
+[I want to add that \_\_\_. | 我想补充\_\_\_。]{.bi}
+
+**★ Decide 决定**
+[I think \_\_\_ achieved the most because \_\_\_. | 我认为\_\_\_成就最大，因为\_\_\_。]{.bi}
+
+:::
+::::
+
+::: notes
+Think in any language, report in English. The ★ frame is the first sentence (claim) of the exam paragraph. Strong English speakers: ask them to add "Someone might say \_\_\_, but \_\_\_" (the counter-argument from the exam).
+:::
+
+## Step 4: Exam Preview 考试预览 {background-color="#003477"}
+
+[Unit 1 Exam · Lesson 3 this week | 第一单元考试 · 本周第3节课]{.bi}
+
+## Exam Rules 考试规则
+
+:::: {.columns}
+::: {.column width="50%"}
+
+- [**50 minutes · 100 points** | 50分钟 · 满分100分]{.bi}
+- [Every question is in English and 中文. | 每道题都有英文和中文。]{.bi}
+- [Answer in English or Chinese. Same points! | 可用英文或中文作答，得分相同！]{.bi}
+
+:::
+::: {.column width="50%"}
+
+- [Dictionaries are allowed. | 可以使用词典。]{.bi}
+- [AI: HALT (no AI) | 禁止使用AI]{.bi}
+- [Write on the Answer Sheet, not the question paper. | 答案写在答题卡上，不要写在试卷上。]{.bi}
+
+:::
+::::
+
+::: notes
+English is preferred, but both languages get the same points. Check: "Can you answer in Chinese?" (Yes, same points.) "Where do you write?" (Answer Sheet.)
+:::
+
+## Four Parts 四个部分
+
+| Part 部分 | What you do 任务 | Points 分 | Time 时间 |
+|:--|:--|:-:|:-:|
+| **I · Vocabulary** 词汇 | Define and explain 5 of 7 words 7选5 | 10 | 5 min |
+| **II · Multiple choice** 选择题 | 5 questions 5道题 | 10 | 5 min |
+| **III · Sources** 史料题 | 3 source questions 3道史料题 | 30 | 15 min |
+| **IV · Paragraph** 段落 | 1 paragraph 1段话 | 50 | 20 min |
+| Check 检查 | Check your answers 检查答案 | | 5 min |
+
+::: notes
+Ask: "Which part is worth the most?" (Paragraph, 50 points: half the exam.) "So which part needs the most time?" (Paragraph, 20 minutes.) Advise: do not spend more than 5 minutes on Part I.
+:::
+
+## Part I: Vocabulary 词汇
+
+:::: {.columns}
+::: {.column width="50%"}
+
+[Choose **5 of 7** words. | 从7个词中选5个。]{.bi}
+
+[Define it + **{{< vocab "explain" text="explain" >}}** why it was important. 2 points each. | 定义它，并解释它为什么重要。每词2分。]{.bi}
+
+:::
+::: {.column width="50%"}
+
+::: {.callout-tip title="Practice 练习: citadel 城堡"}
+[A {{< vocab "citadel" >}} is \_\_\_. | 城堡的意思是\_\_\_。]{.bi}
+
+[It was important because \_\_\_. | 它很重要，因为\_\_\_。]{.bi}
+:::
+
+:::
+::::
+
+::: notes
+Practice word only (not one of the 7 exam words). Model answer: "A citadel is a fortified raised platform in the center of an Indus city. It was important because it protected the Great Bath and the granary." 1 point for the meaning, 1 point for why it was important. The exam words come from the vocabulary lists in the three packets: study your organizer's "Use" words.
+:::
+
+## Part II: Multiple Choice 选择题
+
+[Practice 练习: What did Harappan merchants use to mark their goods? | 哈拉帕商人用什么标记货物？]{.bi}
+
+:::: {.columns}
+::: {.column width="50%"}
+A. [Clay tablets | 泥板]{.bi}
+
+B. [Stone seals | 石印章]{.bi}
+:::
+::: {.column width="50%"}
+C. [Papyrus scrolls | 纸莎草卷]{.bi}
+
+D. [Ziggurats | 塔庙]{.bi}
+:::
+::::
+
+::: {.callout-tip title="Tip 技巧"}
+[Read all 4 answers. Cross out the wrong ones first. | 读完4个选项，先划掉错误的。]{.bi}
+:::
+
+::: notes
+Answer: B, stone seals (Indus packet section 6). Think aloud the elimination: clay tablets = Mesopotamia (cuneiform); papyrus = Egypt; ziggurats = Mesopotamian temples, not for marking goods. Exam: 5 questions × 2 points; questions mix all three civilizations.
+:::
+
+## Part III: Sources 史料题 {.smaller}
+
+:::: {.columns}
+::: {.column width="33%"}
+![Hammurabi's Code · 汉谟拉比法典 (§196, §199)](images/meso-g6/stele-of-hammurabi-top.jpg){height="150px"}
+:::
+::: {.column width="33%"}
+![The Rosetta Stone · 罗塞塔石碑](images/egypt-g6/packet_p5_img1_896x1200.jpeg){height="190px"}
+:::
+::: {.column width="33%"}
+![Mohenjo-Daro city plan · 摩亨佐-达罗](indus-g6-images/citadel.png){height="190px"}
+:::
+::::
+
+[(a) **{{< vocab "identify" text="Identify" >}}** or **{{< vocab "describe" text="describe" >}}**: 4 points · (b) your opinion + evidence: 6 points | (a) 识别或描述：4分 · (b) 观点加证据：6分]{.bi}
+
+::: notes
+These are the three sources on the exam (Row 3 of the organizer). Do not show the questions. Review quickly: Who is in the picture at the top of the stele? (Hammurabi and Shamash.) Why was the Rosetta Stone important? (Same text in 3 scripts; Greek unlocked hieroglyphics.) What does the city plan show? (Grid streets, citadel, planning → strong government.) Each part (b) asks for an opinion and one piece of evidence; some compare two points of view.
+:::
+
+## Answering Part (b) 如何回答(b)题
+
+1. [**Main point:** Source \_\_\_ shows \_\_\_. | 要点：史料\_\_\_表明\_\_\_。]{.bi}
+2. [**Opinion:** In my opinion, \_\_\_ because \_\_\_. | 观点：我认为\_\_\_，因为\_\_\_。]{.bi}
+3. [**Evidence:** For example, the source says \_\_\_. | 证据：例如，史料中说\_\_\_。]{.bi}
+
+::: {.callout-note title="Point of view A vs B 视角 A 与 B"}
+[Some questions ask how two groups were treated or seen differently. Name both! | 有些题问两类人有何不同，两边都要写！]{.bi}
+:::
+
+::: notes
+Criterion D 批判性思维 Thinking Critically: identify the main point, give an opinion, support it with one piece of evidence from the source. Write 2–3 complete sentences. Strong English speakers: add "However, \_\_\_" for the other point of view.
+:::
+
+## Part IV: Paragraph 段落题 {.smaller}
+
+**Possible questions 可能的题目:** [One will be on the exam. Be ready for all four! | 考试会出其中一道，四道都要准备！]{.bi}
+
+1. [Which river civilization achieved the most, and why? | 哪个大河文明取得的成就最大？为什么？]{.bi}
+2. [Which river helped its people the most: the Tigris and Euphrates, the Nile, or the Indus? | 哪条河对人们帮助最大：两河、尼罗河还是印度河？]{.bi}
+3. [Which civilization had the strongest government, and why? | 哪个文明的政府最强大？为什么？]{.bi}
+4. [Which invention from the river civilizations is most important today, and why? | 哪项大河文明的发明对今天最重要？为什么？]{.bi}
+
+::: notes
+Do not say which one is on the exam: it is #1. All four can be answered with the organizer: Row 1 (rivers), Row 2 (government), Row 4 (achievements).
+:::
+
+## Plan the Paragraph 段落怎么写 {.smaller}
+
+1. [**Claim:** Choose ONE civilization. | 观点：选择一个文明。]{.bi}
+2. [**Evidence 1 + 2:** Two achievements. How did each solve a problem? | 证据：两项成就，各自解决了什么问题？]{.bi}
+3. [**Other view:** Someone who chose \_\_\_ might say \_\_\_. | 另一种观点：选择\_\_\_的人可能会说\_\_\_。]{.bi}
+4. [**Disagree:** But I still think \_\_\_ because \_\_\_. | 反驳：但我仍然认为\_\_\_，因为\_\_\_。]{.bi}
+5. [**Conclusion:** Restate your claim. | 结论：重申你的观点。]{.bi}
+
+[About 6 sentences. Underline 3 unit words. 50 points. | 约6句话，至少画线3个单元词汇。50分。]{.bi}
+
+::: notes
+This structure fits all four possible questions. On the exam, sentence starters are printed on the Answer Sheet. Scoring is by Criterion A 认知与理解 (accurate facts and unit words), C 交流表达 (clear, organised paragraph) and D 批判性思维 (claim, evidence, other view). Point back to the organizer: the ★ box is the claim, Row 4 is the evidence.
+:::
+
+## Your Study Guide 复习提纲
+
+:::: {.columns}
+::: {.column width="55%"}
+
+- [Rows 1, 2, 5 → **Parts I & II** | 第1、2、5行 → 词汇与选择题]{.bi}
+- [Row 3 → **Part III sources** | 第3行 → 史料题]{.bi}
+- [Row 4 + ★ → **Part IV paragraph** | 第4行和★ → 段落写作]{.bi}
+
+:::
+::: {.column width="45%"}
+
+::: {.callout-tip title="Next lesson 下节课"}
+[Individual review games. Finish all packets first! | 个人复习游戏。先完成所有学习单！]{.bi}
+:::
+
+:::
+::::
+
+::: notes
+Lesson 2 = individual review (games or Blooket); Lesson 3 = exam. Students who did not finish their organizer finish it for homework.
+:::
+
+## Did We Do It? 我们做到了吗？
+
+[I can **identify** the main points of all three river civilizations. | 我能够识别三大河流文明的要点。]{.bi}
+
+[I can teach my group one civilization with unit words. | 我能够用单元词汇向组员讲解一个文明。]{.bi}
+
+::: {.callout-important title="Show your teacher 给老师检查"}
+[15 boxes + ★ box filled? Hold up 1–4 fingers: how ready are you? | 15格和★格都填好了吗？举1–4根手指：你准备得怎样？]{.bi}
+:::
+
+::: notes
+Completion check: walk the room and check each organizer (all 15 boxes + ★). Fingers: 1 = not ready, 4 = ready to teach someone else. Note students at 1–2 for extra support in Lesson 2.
+:::
+
+## Credits 图片来源 {.smaller}
+
+- River valleys overview: Unit 1 Review Deck collage.
+- Top of the Stele of Hammurabi: Louvre Museum, photo via Wikimedia Commons.
+- Rosetta Stone: British Museum photo, from the G6 Ancient Egypt reading booklet.
+- Mohenjo-Daro citadel plan: McDougal Littell, *World History: Patterns of Interaction* (as in the Indus slides).
