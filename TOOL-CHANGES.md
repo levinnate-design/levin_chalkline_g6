@@ -23,6 +23,13 @@ Newest entries first.
 - **AI assistant:** which one made the change.
 -->
 
+## 2026-12-07: On-screen slide buttons (back, overview, next)
+- **Asked for:** "Add functional slide buttons that advance slides (arrow key functions) as well as a central overview button (O function)".
+- **Why:** not given.
+- **Changed:** new `_extensions/chalkline/slide-nav.html`: three round buttons at the bottom centre of every deck: back (same as ←), overview (same as O), next (same as →). The bouncing ↓ and the timer's small box move up to sit above them. Hidden in PDFs, speaker-view previews and the All slides pictures. `_extensions/chalkline/filter.lua`: adds it to every deck; `slide-nav: false` turns it off.
+- **Who it helps:** probably every Chalkline course (classroom touchscreens, clickers, students on phones).
+- **AI assistant:** Claude
+
 ## 2026-12-06: Hide Unit 2 too; fix where the page-button cleanup runs
 - **Asked for:** "Also hide unit 2 on the live site from students/families." Then: the live Unit 1 "should no longer be called "DRAFT" and the one that is hidden can be renamed to "OLD"".
 - **Why:** not given.

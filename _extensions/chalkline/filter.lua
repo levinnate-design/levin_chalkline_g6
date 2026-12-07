@@ -413,6 +413,9 @@ local function Meta(meta)
     local pp, sf = meta["picture-popout"], meta["slide-fit"]
     if not (pp ~= nil and pandoc.utils.stringify(pp) == "false") then include_once("picture-popout.html") end
     if not (sf ~= nil and pandoc.utils.stringify(sf) == "false") then include_once("slide-fit.html") end
+    -- G6: back / overview (O) / next buttons at the bottom centre (`slide-nav: false` turns them off)
+    local sn = meta["slide-nav"]
+    if not (sn ~= nil and pandoc.utils.stringify(sn) == "false") then include_once("slide-nav.html") end
   end
   -- Slides: colour schemes (styles/schemes.scss) painted behind the slide; `slide-scheme: night` for a whole deck.
   if quarto.doc.is_format("revealjs") then

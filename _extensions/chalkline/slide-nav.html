@@ -1,0 +1,67 @@
+<!--
+  G6 (2026-12-07): on-screen slide buttons, bottom centre: ‹ back, ▦ overview, next ›.
+  Back and next do exactly what the ← and → keys do (fragments included); the middle button is the O key
+  (the overview of every slide; press it again, or click a slide, to leave). In the overview the
+  arrows move the highlighted slide, like the keys. The bouncing ↓ and the timer's small box move up
+  to sit above the buttons. Not in the PDF, the speaker view previews or the All slides pictures.
+  Added to every deck by filter.lua; turn off for a deck, or the course, with `slide-nav: false`.
+-->
+<style>
+  .slide-nav {
+    position: fixed; left: 50%; bottom: 8px; z-index: 46; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 6px; padding: 4px;
+    border-radius: 999px; background: rgba(255, 255, 255, 0.82);
+    box-shadow: 0 2px 10px rgba(0, 52, 119, 0.18);
+    opacity: 0.75; transition: opacity 0.15s;
+  }
+  .slide-nav:hover, .slide-nav:focus-within { opacity: 1; }
+  .slide-nav button {
+    all: unset; box-sizing: border-box; display: grid; place-items: center;
+    width: 38px; height: 38px; border-radius: 50%; cursor: pointer;
+    color: var(--brand-navy, #003477); background: transparent;
+  }
+  .slide-nav button.sn-overview { background: var(--brand-navy, #003477); color: #fff; }
+  .slide-nav button:hover { background: rgba(0, 52, 119, 0.1); }
+  .slide-nav button.sn-overview:hover { background: var(--brand-blue, #0087ff); }
+  .slide-nav button:focus-visible { outline: 2px solid #0087ff; outline-offset: 1px; }
+  .slide-nav button:disabled { opacity: 0.3; cursor: default; background: transparent; }
+  .slide-nav button svg { width: 22px; height: 22px; }
+  /* the bouncing ↓ (down-arrow.html) and the running timer's box (countdown.html) go above the buttons */
+  body:has(.slide-nav) #down-hint { bottom: 62px; }
+  body:has(.slide-nav) #cd-mini { bottom: 62px; }
+  body:has(.slide-nav):has(#down-hint:not([hidden])) #cd-mini { bottom: 116px; }
+  html.print-pdf .slide-nav { display: none; }
+  @media print { .slide-nav { display: none; } }
+</style>
+<script>
+(function () {
+  if (/[?&](print-pdf|receiver)/.test(location.search) || !window.Reveal || document.querySelector(".slide-nav")) return;
+  function svg(d) {
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" ' +
+      'stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
+  }
+  var nav = document.createElement("nav");
+  nav.className = "slide-nav";
+  nav.setAttribute("aria-label", "Slide buttons");
+  nav.innerHTML =
+    '<button type="button" class="sn-prev" title="Back (←)" aria-label="Previous slide">' + svg('<path d="M15 5l-7 7 7 7"/>') + '</button>' +
+    '<button type="button" class="sn-overview" title="All slides (O)" aria-label="Slide overview">' +
+      svg('<rect x="4" y="4" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.2"/>' +
+          '<rect x="4" y="13.5" width="6.5" height="6.5" rx="1.2"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.2"/>') + '</button>' +
+    '<button type="button" class="sn-next" title="Next (→)" aria-label="Next slide">' + svg('<path d="M9 5l7 7-7 7"/>') + '</button>';
+  document.body.appendChild(nav);
+  var prev = nav.querySelector(".sn-prev"), next = nav.querySelector(".sn-next"), ov = nav.querySelector(".sn-overview");
+  // blur after each click so the keyboard (arrows, space) goes back to the slides
+  prev.addEventListener("click", function () { prev.blur(); Reveal.prev(); });
+  next.addEventListener("click", function () { next.blur(); Reveal.next(); });
+  ov.addEventListener("click", function () { ov.blur(); Reveal.toggleOverview(); });
+  function update() {
+    prev.disabled = Reveal.isFirstSlide() && !(Reveal.availableFragments().prev);
+    next.disabled = Reveal.isLastSlide() && !(Reveal.availableFragments().next);
+    ov.setAttribute("aria-pressed", Reveal.isOverview() ? "true" : "false");
+    ov.title = Reveal.isOverview() ? "Back to the slide (O)" : "All slides (O)";
+  }
+  ["ready", "slidechanged", "fragmentshown", "fragmenthidden", "overviewshown", "overviewhidden"].forEach(function (e) { Reveal.on(e, update); });
+  if (Reveal.isReady()) update();
+})();
+</script>
