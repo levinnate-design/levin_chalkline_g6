@@ -1,0 +1,305 @@
+---
+title: "Unit Exam Review & Reflection"
+subtitle: "单元考试讲评与反思 · Mastering Command Terms · Grade 6 Mingwan Social Studies"
+type: slides
+description: "Post-exam walkthrough breaking down Q1–Q14 with bilingual PR vs. DE exemplars aligned to all 6 Command Term posters, a Mingwan criterion conversion guide, and instructions for Reflection Sheet v2, the Toddle oral recording on future learning goals, and the Ancient Greece early-finisher check."
+order: 35
+audience: [teacher, student]
+format: revealjs
+bilingual:
+  primary: en
+  show: both
+title-slide-attributes:
+  data-background-color: "#003477"
+  data-background-image: images/river-valleys-overview.jpg
+  data-background-opacity: "0.32"
+---
+
+## [Today’s Objectives & Flow | 今日目标与流程]{.bi}
+
+:::: {.columns}
+::: {.column width="58%"}
+::: {.callout-note title="Learning & Language Objectives · 学习与语言目标" icon=false}
+- [I can {{< vocab "identify" >}} which command terms I met on the exam and upgrade one answer. | 我能识别自己在考试中是否达到指令词要求，并升级一道题。]{.bi}
+- [I can {{< vocab "explain" >}} my goals for **future learning** orally on Toddle using **Point → Reason → Cause & Effect**. | 我能在 Toddle 上用“观点→原因→因果”三步口头解释我的未来学习目标。]{.bi}
+:::
+:::
+::: {.column width="42%"}
+1. [**20 min:** Exam breakdown & exemplars | **20分钟：**试卷讲评与范例]{.bi}
+2. [**15 min:** Reflection Sheet v2 | **15分钟：**反思单（第二版）]{.bi}
+3. [**10 min:** Oral recording on **Toddle** | **10分钟：**Toddle 口头录音]{.bi}
+4. [**Early Finishers:** Ancient Greece Check | **提前完成：**古希腊课前小测]{.bi}
+:::
+::::
+
+::: notes
+SIOP Intro: Hand back marked Answer Sheets and Reflection Sheet v2 (double-sided). Point to the 6 Command Term posters on the board (Define, Identify, List, Describe, Explain, Compare). You can toggle EN / 中文 / Both in the top-right corner at any time.
+:::
+
+## [Board Posters: What Command Terms Demand | 指令词海报速览]{.bi} {.smaller}
+
+| [Command Term \| 指令词]{.bi} | [What It Demands \| 海报核心要求]{.bi} | [Questions \| 对应题号]{.bi} |
+|---|---|---|
+| **{{< vocab "define" text="Define" >}}** *(定义)* | [Category + 1–2 key features \| 类别 + 1–2个核心特征]{.bi} | Q1–Q5 |
+| **{{< vocab "identify" text="Identify" >}}** *(识别)* | [Name the exact fact clearly \| 明确指出关键事实]{.bi} | Q6–Q10, Q11–Q13 |
+| **{{< vocab "list" text="List" >}}** *(列举)* | [Exact number of brief items \| 看清数量，简短列举]{.bi} | Q13(a) |
+| **{{< vocab "describe" text="Describe" >}}** *(描述)* | [Give clear facts/details — *what* \| 写出清晰细节（是什么）]{.bi} | Q11(a), Q12(a), Q13(a), Q14 |
+| **{{< vocab "explain" text="Explain" >}}** *(解释)* | [Give reasons + cause & effect — *why* \| 说明原因与因果（为什么）]{.bi} | Q1–Q5, Q14, **Toddle** |
+| **{{< vocab "compare" text="Compare" >}}** *(比较)* | [Mention **both** + linking words \| 同时提及两者并使用连接词]{.bi} | Q12(b), Q14 |
+
+::: notes
+SIOP Building Background (3 min): Click any command term to show its Chalkline definition pop-up, and point to the matching board poster. Highlight the #1 exam gap: stopping at "Describe" (what) when the prompt asked to "Explain" (why) or "Compare" (both).
+:::
+
+## [Part I & II · Vocabulary & Multiple Choice | 第一、二部分：词汇与选择题]{.bi} {background-color="#003477"}
+
+[**Questions 1–5** (Define + Explain) · **Questions 6–10** (Identify) | **第1–5题**（定义+解释）· **第6–10题**（识别）]{.bi}
+
+::: notes
+Transition to Parts I and II. Remind students to check their own Answer Sheet as we go through each part.
+:::
+
+## [Part I · Vocabulary (Q1–Q5): Define + Explain | 第一部分：词汇（第1–5题）]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+[**2 pts each:** 1 pt {{< vocab "define" >}} + 1 pt {{< vocab "explain" >}} importance. | **每题2分：**1分准确定义 + 1分解释重要性。]{.bi}
+
+- **{{< vocab "silt" >}}** *(淤泥)* — [fertile flood mud → food surplus | 肥沃淤泥 → 粮食剩余]{.bi}
+- **{{< vocab "cuneiform" >}}** *(楔形文字)* — [wedge writing → laws/trade | 泥板楔形文字 → 法律贸易]{.bi}
+- **{{< vocab "ziggurat" >}}** *(塔庙)* — [stepped temple → pray to gods | 阶梯神庙 → 祭祀祈福]{.bi}
+- **{{< vocab "theocracy" >}}** *(神权政治)* — [god-king rule → obedience | 法老神权 → 统治建金字塔]{.bi}
+- **{{< vocab "mummification" >}}** *(木乃伊)* — [70-day preservation → afterlife | 70天防腐 → 来世信仰]{.bi}
+- **{{< vocab "monsoon" >}}** *(季风)* — [seasonal wind → summer crop rain | 季风 → 夏季降雨灌溉]{.bi}
+- **{{< vocab "subcontinent" >}}** *(次大陆)* — [mountain-walled land → protection | 高山环绕 → 天然屏障]{.bi}
+:::
+::: {.column width="48%"}
+::: {.callout-tip title="Strong (2/2) · 优秀范例" icon=false}
+[*"**Silt** is rich, fertile mud left by river floods. It was important **because** it helped farmers grow a food surplus so cities could grow."* | “**淤泥**是河流泛滥后留下的肥沃泥沙。它很重要，**因为**它帮助农民种出多余的粮食，从而让城市得以发展。”]{.bi}
+:::
+
+::: {.callout-warning title="Too Vague (1/2) · 太模糊" icon=false}
+[*"Silt is mud in the river."* *(Missing **why** it mattered!)* | “淤泥是河里的泥。”（漏掉了**为什么**重要！）]{.bi}
+:::
+:::
+::::
+
+::: notes
+Model how Define + Explain requires TWO parts: category/features (Define poster) AND cause & effect (Explain poster). Ask students to check if they lost 1 point per word for skipping "It was important because…".
+:::
+
+## [Part II · Multiple Choice Key (Q6–Q10): Identify | 第二部分：选择题答案（第6–10题）]{.bi} {.smaller}
+
+| Q# | [Ans \| 答案]{.bi} | [Key Fact to {{< vocab "identify" text="Identify" >}} \| 关键史实]{.bi} |
+|---|---|---|
+| **Q6** | **C** | [Mesopotamia had no natural barriers → **thick mud-brick walls** \| 美索不达米亚没有天然屏障 → 修建**厚厚的泥砖城墙**]{.bi} |
+| **Q7** | **B** | [Belief in many gods controlling nature = **{{< vocab "polytheism" >}}** \| 相信许多掌控自然的神 = **多神信仰**]{.bi} |
+| **Q8** | **D** | ["Gift of the Nile" → annual floods left **rich {{< vocab "silt" >}}** for farming \| “尼罗河的赠礼” → 每年泛滥留下**肥沃淤泥**供耕种]{.bi} |
+| **Q9** | **A** | [365-day solar calendar → **predict Nile floods** & planting times \| 365天太阳历 → **预测尼罗河泛滥**与播种时间]{.bi} |
+| **Q10** | **C** | [Indus decline → **earthquakes/floods shifted rivers**; Saraswati dried up \| 印度河衰落 → **地震洪水改变河道**，萨拉斯瓦蒂河干涸]{.bi} |
+
+::: notes
+Quick check (2 min): Reveal answers Q6–Q10. Pause only on whichever item most students missed in your class.
+:::
+
+## [Part III · Short Answer Breakdown | 第三部分：简答题讲评]{.bi} {background-color="#003477"}
+
+[**Questions 11–13** · Source Evidence & Command Terms | **第11–13题** · 史料证据与指令词]{.bi}
+
+::: notes
+Transition to Part III (30 points). Remind students: (a) checks Criterion A (facts/description), while (b) checks Criterion D (linking evidence to an opinion or comparison).
+:::
+
+## [Q11 · Hammurabi’s Code | 第11题：汉谟拉比法典]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+[**11(a) {{< vocab "identify" text="Identify" >}} + {{< vocab "describe" text="Describe" >}} (4 pts · A):** King {{< vocab "Hammurabi" >}} (left) receives laws from **Shamash**, Sun God of Justice (right) → his power came from the gods. | **11(a) 识别+描述（4分）：**左边是汉谟拉比，右边是正义之神沙马什 → 说明他的法律与权力来自神明。]{.bi}
+
+::: {.callout-tip title="11(b) PR Exemplar (6/6 · D) · PR 范例" icon=false}
+[*"Law §196 says a free man loses an eye for hurting a free man, **but** Law §199 says hurting a slave only costs half the slave’s value in silver. **This was unfair because** slaves were treated like property."* | “第196条规定自由民弄瞎自由民的眼要以眼还眼，**但**第199条规定弄瞎奴隶的眼只需赔偿半数身价的银子。**这不公平，因为**奴隶被当作财产而非人。”]{.bi}
+:::
+
+::: {.callout-warning title="11(b) DE Sample (3/6 · D) · DE 范例" icon=false}
+[*"The laws are different. It is not fair because slaves are poor."* *(No law cited!)* | “法律对两人不同，不公平因为奴隶很穷。”（未引用具体法条作证据！）]{.bi}
+:::
+:::
+::: {.column width="34%"}
+![](images/stele-of-hammurabi.png){fig-alt="Stele of Hammurabi" height="230px"}
+:::
+::::
+
+::: notes
+Point out the difference between PR (6/6) and DE (3/6) on 11(b): PR cites the specific law (§196 / §199) AND links it to fairness with "because".
+:::
+
+## [Q12 · The Rosetta Stone | 第12题：罗塞塔石碑]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+[**12(a) {{< vocab "describe" text="Describe" >}} (4 pts · A):** Egyptian picture-writing ({{< vocab "hieroglyphics" >}}) written by **scribes** on light reed **{{< vocab "papyrus" >}}** and temple walls. | **12(a) 描述（4分）：**古埃及象形文字是图画文字，由**书吏**写在轻便的**纸莎草纸**和神庙墙上。]{.bi}
+
+::: {.callout-tip title="12(b) PR Exemplar (6/6 · D) · PR 范例" icon=false}
+[*"The {{< vocab "Rosetta Stone" >}} had the **same message in 3 scripts**, so Champollion used Greek to unlock hieroglyphics. **In contrast**, Indus seals cannot be read because **no bilingual stone** has been found."* | “罗塞塔石碑用**三种文字刻写同一内容**，商博良借助希腊文破解了象形文字。**相比之下**，印度河印章至今无法破译，因为尚未发现类似的**双语对照石碑**。”]{.bi}
+:::
+
+::: {.callout-warning title="12(b) DE Sample (3/6 · D) · DE 范例" icon=false}
+[*"It helped read hieroglyphics. We cannot read Indus writing because it is very hard."* | “它帮助读懂象形文字。我们读不懂印度河文字因为它太难了。”（太模糊！）]{.bi}
+:::
+:::
+::: {.column width="34%"}
+![](images/rosetta-stone.png){fig-alt="The Rosetta Stone" height="230px"}
+:::
+::::
+
+::: notes
+Highlight the Compare poster on the board: Q12(b) required mentioning BOTH Egypt (Rosetta Stone) and Indus Valley (seals) with a clear reason why one is deciphered and the other is not.
+:::
+
+## [Q13 · Indus Valley Planned Cities | 第13题：印度河规划城市]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="66%"}
+[**13(a) {{< vocab "list" text="List" >}} + {{< vocab "describe" text="Describe" >}} (4 pts · A):** List **2 features** (grid streets, standard baked bricks, {{< vocab "citadel" >}}, underground sewers) + describe **1** clearly. | **13(a) 列举+描述（4分）：**列出**2个特点**（网格街道、标准烘烧砖、高台城堡、地下下水道）并详细描述其中**1个**。]{.bi}
+
+::: {.callout-tip title="13(b) PR Exemplar (6/6 · D) · PR 范例" icon=false}
+[*"Standard-size bricks and city-wide underground sewers **show that** Harappans had a **strong, organized government** that planned clean, healthy cities."* | “全市统一的标准砖和地下下水道**说明**哈拉帕拥有一个**强大且有组织的政府**，能够规划干净健康的城市。”]{.bi}
+:::
+
+::: {.callout-warning title="13(b) DE Sample (3/6 · D) · DE 范例" icon=false}
+[*"The Harappans had good cities with sewers. I think they were clean."* *(No link to government!)* | “哈拉帕的城市有下水道，我觉得很干净。”（未联系到政府！）]{.bi}
+:::
+:::
+::: {.column width="34%"}
+![](images/mohenjo-daro-citadel-plan.png){fig-alt="Mohenjo-Daro Citadel Plan" height="230px"}
+:::
+::::
+
+::: notes
+Emphasize the link phrase "this shows that…": evidence alone is DE; linking city evidence to what it tells us about the government earns PR.
+:::
+
+## [Part IV · Paragraph Writing Breakdown | 第四部分：段落写作讲评]{.bi} {background-color="#003477"}
+
+[**Question 14** · *"Which river civilization achieved the most, and why?"* | **第14题** · “哪个大河文明取得的成就最大？为什么？”]{.bi}
+
+::: notes
+Transition to Question 14 (50 points — Criteria A, C & D).
+:::
+
+## [Q14 · Paragraph Exemplar: PR vs. DE | 第14题段落范例对比]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="54%"}
+::: {.callout-tip title="PR Exemplar (A 7 · C 15 · D 15) · PR 范例" icon=false}
+[*"In my opinion, **Ancient Egypt** achieved the most because its inventions helped people live with the Nile. **First**, their 365-day calendar helped farmers predict floods and rich **silt**. **Second**, the Great Pyramid shows the **pharaoh** in Egypt’s **theocracy** organized thousands of workers. **Some people may say** Mesopotamia achieved more with **cuneiform**. **However**, Egypt also had **hieroglyphics** on **papyrus**, and its monuments lasted. **In conclusion**, Egypt solved real problems."* | “我认为**古埃及**成就最大，因为它的发明帮助人们适应尼罗河。**首先**，365天太阳历帮农民预测泛滥与**淤泥**。**其次**，大金字塔说明**神权政治**下的**法老**能组织数千工人。**有人会说**美索不达米亚有**楔形文字**。**但**埃及也有**纸莎草纸**上的**象形文字**，且建筑流传至今。**总之**，古埃及解决了实际问题。”]{.bi}
+:::
+:::
+::: {.column width="46%"}
+::: {.callout-warning title="DE Sample (A 4 · C 9 · D 9) · DE 范例" icon=false}
+[*"I think Indus Valley achieved the most. They have sewers and grid. The sewers is good for clean. Mesopotamia have the wheel but Indus is better. In conclusion Indus is the best."* | “我认为印度河成就最大。他们有下水道和网格，下水道很干净。美索不达米亚有车轮但印度河更好。总之印度河最好。”]{.bi}
+:::
+
+- [**{{< vocab "explain" text="Explain" >}}:** Links *each* achievement to a problem solved. | **解释：**每项成就都要说明如何解决问题。]{.bi}
+- [**{{< vocab "compare" text="Compare" >}}:** Answers *why* after *"However"*. | **比较：**在“但是”后必须给出理由回应。]{.bi}
+:::
+::::
+
+::: notes
+Have students compare their own Q14 paragraph against these two models. Toggle Chinese or keep both visible so ELLs can see the exact Claim → Evidence → Other View → Response → Conclusion structure.
+:::
+
+## [Scores, Reflection & Toddle Oral Task | 分数转换、反思与口头录音]{.bi} {background-color="#003477"}
+
+[Convert your criterion points → Complete Reflection v2 → Record on Toddle | 查看明湾等级 → 完成反思单 → Toddle 口头录音]{.bi}
+
+::: notes
+Transition from exam exemplars to the Mingwan Criterion Conversion Guide (Slide 14) and reflection instructions (Slides 15–16).
+:::
+
+## [Step 1 · Complete Reflection Sheet v2 (Page 1) | 第一步：完成反思单正面]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="52%"}
+[Use your **Answer Sheet** and the **Board Posters** to complete **Page 1**: | 对照你的**答题卡**和**黑板海报**完成第1页：]{.bi}
+
+1. [**Part 1:** Fill in your scores and circle *Met / Partly / Missed* for each command term. | **第一部分：**填写分数并圈出每个指令词是否达标。]{.bi}
+2. [**Part 2:** Tick which command terms were hardest and what you missed. | **第二部分：**勾选最难的指令词和考试中漏掉的要点。]{.bi}
+3. [**Part 3:** Pick **ONE** answer to upgrade using all **3 steps** from its board poster. | **第三部分：**选**一道题**，对照海报全部3个步骤重写升级。]{.bi}
+
+::: {.small-note}
+[Not graded · Be honest! English or Chinese is fine on Page 1. | 本页不计分，请诚实反思！第1页可用英文或中文作答。]{.bi}
+:::
+:::
+::: {.column width="48%"}
+{{< timer 15 >}}
+
+| [Strand \| 等级]{.bi} | A (/42) | C (/20) | D (/38) |
+|---|---|---|---|
+| **NE** *(0)* | 0 | 0 | 0 |
+| **EM** *(1–2)* | 1–12 | 1–5 | 1–11 |
+| **DE** *(3–4)* | 13–25 | 6–11 | 12–22 |
+| **PR** *(5–6 ★)* | **26–42** | **12–20** | **23–38** |
+| **EX** *(7–8)* | [Judge* \| 评定*]{.bi} | [Judge* \| 评定*]{.bi} | [Judge* \| 评定*]{.bi} |
+
+::: {.small-note}
+[★ **PR** = G6 target (目标) · *EX requires Q14 beyond G6 (超越六年级标准). | ★ **PR** = 六年级目标等级 · *EX 需第14题达到超越六年级标准。]{.bi}
+:::
+:::
+::::
+
+::: notes
+Circulate during the 15-minute work block. Students can use the Mingwan Strand table under the timer to convert their Criterion A (/42), C (/20), and D (/38) points on Page 4 of their Answer Sheet into NE, EM, DE, PR, or EX. Coach students on Part 3 by pointing them to the exact 3 steps on the matching board poster.
+:::
+
+## [Step 2 · EXPLAIN Future Learning Goals on Toddle | 第二步：在 Toddle 口头解释未来学习目标]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="60%"}
+[Flip to **Page 2** to plan your **30–60 second** oral recording on **Toddle**: | 翻到第2页，先规划要点，再在 **Toddle** 录制 **30–60秒** 语音或视频：]{.bi}
+
+1. [**State the Point:** Name 1–2 goals for **future learning** (at least 1 command term). | **提出观点：**说出1–2个**未来学习**目标（至少含1个指令词）。]{.bi}
+2. [**Give Reasons:** *"This is important because on the exam I…"* | **说明原因：**“这很重要，因为在这次考试中我……”]{.bi}
+3. [**Show Cause & Effect:** *"To improve, I will… As a result, this will help me…"* | **展现因果：**“为了进步，我会……因此，这将帮助我……”]{.bi}
+
+::: {.callout-note title="How to Submit on Toddle · Toddle 提交步骤" icon=false}
+[Open **Toddle** → **Unit Exam Reflection (Oral)** → record **30–60s** → check all 3 boxes on Page 2 → **Submit**! | 打开 **Toddle** → 进入考试反思口头任务 → 录制 **30–60秒** → 完成第2页自查 → **提交**！]{.bi}
+:::
+:::
+::: {.column width="40%"}
+{{< timer 10 >}}
+
+::: {.callout-tip title="EXPLAIN Poster Check · 解释海报核对" icon=false}
+- [**Point** (Goal) | **观点**（目标）]{.bi}
+- [**Reason** (*because…*) | **原因**（因为……）]{.bi}
+- [**Cause & Effect** (*As a result…*) | **因果**（因此……）]{.bi}
+:::
+:::
+::::
+
+::: notes
+Point directly to the EXPLAIN poster on the board! Students are practicing the command term EXPLAIN orally as they set goals for future learning. English is preferred, bilingual is welcome.
+:::
+
+## [Finished Early? Ancient Greece Check & Wrap-Up | 提前完成任务与总结]{.bi} {.smaller}
+
+:::: {.columns}
+::: {.column width="56%"}
+::: {.callout-tip title="Ancient Greece: Prior Knowledge Check · 古希腊课前小测" icon=false}
+[Done with Reflection v2 and Toddle? Pick up the **1-page Ancient Greece** sheet! Answer **5 short open-ended questions** using the cartoon clues in the margins. **Not graded**—smart guesses welcome! | 提前完成了吗？请领取**1页古希腊课前小测**！借助页边漫画提示回答5道开放题，**不计分**，欢迎大胆猜测！]{.bi}
+:::
+:::
+::: {.column width="44%"}
+::: {.callout-note title="Did We Do It? · 目标达成自查" icon=false}
+[Show **1–4 fingers**: Can you {{< vocab "identify" >}} each command term and {{< vocab "explain" >}} your goals for **future learning**? | 用 **1–4根手指**自评：你能识别每个指令词并解释未来学习目标吗？]{.bi}
+:::
+
+::: {.small-note}
+*Credits: River Valleys Overview (Chalkline archive); Stele of Hammurabi (Louvre); Rosetta Stone & Mohenjo-Daro Plan (McDougal Littell / HMH World History).*
+:::
+:::
+::::
+
+::: notes
+Place the stack of one-sided Ancient Greece: Prior Knowledge Check sheets (in your G6 Ancient Greece folder) at the front table. Collect Reflection Sheet v2 for 3-Way Conference portfolios.
+:::
